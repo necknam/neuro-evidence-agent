@@ -20,15 +20,13 @@ Set the fields you do not use to null."""
 ANSWER = COMMON_RULES + CITATION_RULES
 
 
-def run(llm, db, question: str) -> dict:
-    limits = llm.cfg["limits"]
-    evidence = Evidence(db, llm.rec, limits)
+def gather(llm, evidence, question: str, max_steps: int) -> str:
+    """검색과 읽기를 고르며 근거를 모은 기록. 방식 C의 검색 담당도 이 함수를 쓴다."""
     log = [f"Question: {question}"]
-    for step in range(limits["max_steps"]):
-        if llm.tokens >= limits["question_tokens"]:
+    for step in range(max_steps):
+        if llm.tokens >= llm.cfg["limits"]["question_tokens"]:
             break
-        left = limits["max_steps"] - step
-        a = llm.json("act", ACT, "\n\n".join(log) + f"\n\nActions left: {left}", ACTION_SCHEMA)
+        a = llm.json("act", ACT, "\n\n".join(log) + f"\n\nActions left: {max_steps - step}", ACTION_SCHEMA)
         if a["action"] == "answer":
             break
         if a["action"] == "search" and a["query"]:
@@ -37,4 +35,10 @@ def run(llm, db, question: str) -> dict:
             log.append(f"read: {a['pmcid']}#{a['position']}\n\n{evidence.read(a['pmcid'], a['position'])}")
         else:
             log.append(f"{a['action']}: missing arguments.")
-    return llm.json("answer", ANSWER, "\n\n".join(log), ANSWER_SCHEMA)
+    return "\n\n".join(log)
+
+
+def run(llm, db, question: str) -> dict:
+    limits = llm.cfg["limits"]
+    log = gather(llm, Evidence(db, llm.rec, limits), question, limits["max_steps"])
+    return llm.json("answer", ANSWER, log, ANSWER_SCHEMA)

@@ -4,7 +4,7 @@ import os
 import tomllib
 from pathlib import Path
 
-from .agents import closed_book, single
+from .agents import closed_book, multi, single
 from .corpus import build, quotes, store
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
@@ -12,7 +12,7 @@ from .tracing.recorder import Recorder
 CORPUS = Path("data/corpus")
 DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
-AGENTS = {"A": closed_book.run, "B": single.run}
+AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run}
 
 
 def _load_env(path=Path(".env")) -> None:
