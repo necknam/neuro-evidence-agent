@@ -19,3 +19,8 @@ COMMON_RULES = """Answer the neuroscience question in English.
 - Do not turn an association into a cause.
 - Do not present animal or cell results as effects in humans.
 - If you cannot support an answer, set status to "insufficient_evidence" and return no claims."""
+
+CITATION_RULES = """
+- Use only the passages shown to you, not your own memory.
+- Support every claim with one quote. Set pmcid to the paper's ID, for example PMC123.
+- Copy the quote word for word from a single passage: one or two full sentences, no ellipsis, no edits."""

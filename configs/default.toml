@@ -3,6 +3,11 @@ name = "gpt-6-luna"
 reasoning_effort = "low"
 max_output_tokens = 4000
 
+[limits]           # 논문을 찾는 방식(B, C)에 똑같이 적용한다.
+search_results = 6
+max_steps = 8              # 방식 B가 검색, 읽기를 고르는 횟수
+question_tokens = 60000    # 질문 하나에 쓴 토큰이 이 값에 닿으면 모은 근거로 바로 답한다.
+
 [price]            # 100만 토큰당 달러. 실행 전에 OpenAI 가격표에서 다시 확인한다.
 input = 0.10
 output = 0.50

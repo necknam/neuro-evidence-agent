@@ -4,7 +4,7 @@ import os
 import tomllib
 from pathlib import Path
 
-from .agents import closed_book
+from .agents import closed_book, single
 from .corpus import build, quotes, store
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
@@ -12,7 +12,7 @@ from .tracing.recorder import Recorder
 CORPUS = Path("data/corpus")
 DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
-AGENTS = {"A": closed_book.run}
+AGENTS = {"A": closed_book.run, "B": single.run}
 
 
 def _load_env(path=Path(".env")) -> None:
@@ -42,7 +42,7 @@ def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS) -
     for c in out["claims"]:
         c["quote_position"] = (quotes.find_quote(db, c["pmcid"], c["quote"])
                                if db is not None and c["pmcid"] and c["quote"] else None)
-    rec.log("final", output=out)
+    rec.log("final", output=out, tokens=llm.tokens)
     return {"run_id": rec.run_id, **out}
 
 
@@ -76,7 +76,9 @@ def main(argv=None) -> None:
         if not os.environ.get("OPENAI_API_KEY"):
             raise SystemExit(".env에 OPENAI_API_KEY를 넣어 주세요.")
         from openai import OpenAI
-        db = store.connect(DB) if DB.exists() else None
+        if not DB.exists():
+            raise SystemExit("papers.db가 없습니다. 먼저 nea build를 실행해 주세요.")
+        db = store.connect(DB)
         client = OpenAI()
         for q in _questions(a.split)[:a.limit]:
             out = run_one(a.agent, q, cfg, client, db)

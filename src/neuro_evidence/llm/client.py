@@ -45,6 +45,7 @@ class Ledger:
 class LLM:
     def __init__(self, client, cfg: dict, ledger: Ledger, recorder):
         self.client, self.cfg, self.ledger, self.rec = client, cfg, ledger, recorder
+        self.tokens = 0  # 이 질문에 쓴 입력과 출력 토큰
 
     def json(self, step: str, system: str, user: str, schema: dict) -> dict:
         """schema에 맞는 JSON 하나를 받는다."""
@@ -55,6 +56,7 @@ class LLM:
             model=m["name"], instructions=system, input=user,
             max_output_tokens=m["max_output_tokens"], reasoning={"effort": m["reasoning_effort"]},
             text={"format": {"type": "json_schema", "name": step, "schema": schema, "strict": True}}, store=False)
+        self.tokens += r.usage.input_tokens + r.usage.output_tokens
         usd = self.ledger.add(self.rec.run_id, r.model, r.usage.input_tokens, r.usage.output_tokens)
         self.rec.log("llm", step=step, model=r.model, system=system, user=user, output=r.output_text,
                      status=r.status, tokens_in=r.usage.input_tokens, tokens_out=r.usage.output_tokens,
