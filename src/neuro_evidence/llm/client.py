@@ -12,6 +12,18 @@ class BadOutput(RuntimeError):
     """응답이 비었거나, 잘렸거나, JSON이 아님."""
 
 
+def parse_object(text: str) -> tuple[dict, int]:
+    """JSON 객체와 반복 횟수. 모델이 같은 객체를 이어서 여러 번 보낼 때가 있어 똑같은 반복만 받아들인다."""
+    decoder, found, pos = json.JSONDecoder(), [], 0
+    while pos < len(text):
+        obj, end = decoder.raw_decode(text, pos)
+        found.append(obj)
+        pos = end + len(text[end:]) - len(text[end:].lstrip())
+    if not found or any(obj != found[0] for obj in found):
+        raise ValueError("서로 다른 JSON이 섞임" if found else "빈 응답")
+    return found[0], len(found)
+
+
 class Ledger:
     """모든 실행이 함께 쓰는 누적 비용 기록."""
 
@@ -64,6 +76,9 @@ class LLM:
         if r.status != "completed":
             raise BadOutput(f"{step}: 응답 상태 {r.status}")
         try:
-            return json.loads(r.output_text)
-        except json.JSONDecodeError as e:
-            raise BadOutput(f"{step}: JSON 아님") from e
+            out, copies = parse_object(r.output_text)
+        except ValueError as e:
+            raise BadOutput(f"{step}: {e}") from e
+        if copies > 1:
+            self.rec.log("repeated_output", step=step, copies=copies)
+        return out

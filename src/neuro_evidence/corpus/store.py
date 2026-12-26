@@ -1,4 +1,5 @@
 """papers.db: 논문과 문단, 키워드 검색."""
+import hashlib
 import re
 import sqlite3
 from pathlib import Path
@@ -27,6 +28,14 @@ def create(path: Path | str) -> sqlite3.Connection:
     db = connect(path)
     db.executescript(SCHEMA)
     return db
+
+
+def fingerprint(db) -> str:
+    """모든 문단의 지문. 실행끼리 같은 자료를 봤는지 확인한다."""
+    h = hashlib.sha256()
+    for r in db.execute("SELECT pmcid, position, text FROM passages ORDER BY pmcid, position"):
+        h.update(f"{r['pmcid']}#{r['position']}\n{r['text']}\n".encode())
+    return h.hexdigest()[:16]
 
 
 def add_paper(db, *, pmcid, article, disease, topic, license, xml_sha256) -> None:

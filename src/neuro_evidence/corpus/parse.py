@@ -52,9 +52,12 @@ def _paragraph(p) -> str:
         for el in list(p.iter(tag)):
             if el is not p:
                 _drop(el)
-    for x in list(p.iter("xref")):
-        if x.get("ref-type") == "bibr":
-            _drop(x)
+    cites = [x for x in p.iter("xref") if x.get("ref-type") == "bibr"]
+    for x in cites:  # 인용 번호 사이의 쉼표와 붙임표는 번호와 함께 지운다
+        if x.getnext() in cites and not re.search(r"[^\s,;–—-]", x.tail or ""):
+            x.tail = ""
+    for x in cites:
+        _drop(x)
     return _clean("".join(p.itertext()))
 
 

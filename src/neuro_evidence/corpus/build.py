@@ -76,6 +76,7 @@ def build(manifest: Path, raw_dir: Path, db_path: Path, log=print) -> None:
         store.add_paper(db, pmcid=r["pmcid"], article=parse_article(xml), disease=r["disease"],
                         topic=r["topic"], license=r["license"], xml_sha256=r["xml_sha256"])
     n = db.execute("SELECT count(*) FROM passages").fetchone()[0]
+    mark = store.fingerprint(db)
     db.close()
     tmp.replace(db_path)
-    log(f"논문 {len(rows)}편, 문단 {n}개 → {db_path}")
+    log(f"논문 {len(rows)}편, 문단 {n}개, 지문 {mark} → {db_path}")

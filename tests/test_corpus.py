@@ -11,7 +11,7 @@ XML = """<article article-type="research-article" xml:lang="en"><front><article-
 <abstract abstract-type="graphical"><p>This graphical abstract text must never be included in the passages.</p></abstract>
 </article-meta></front><body>
 <sec><title>2. Results</title><sec><title>Plasma</title>
-<p>Plasma p-tau217 levels were higher in the amyloid-positive group [<xref ref-type="bibr">12</xref>,<xref ref-type="bibr">13</xref>], and the effect<table-wrap><p>TABLE CELL TEXT THAT SHOULD NOT APPEAR ANYWHERE IN THE PASSAGE</p></table-wrap> remained after adjustment.</p></sec></sec>
+<p>Plasma p-tau217 levels were higher in the amyloid-positive group<sup><xref ref-type="bibr">7</xref>,<xref ref-type="bibr">9</xref>–<xref ref-type="bibr">11</xref></sup> [<xref ref-type="bibr">12</xref>,<xref ref-type="bibr">13</xref>], and the effect<table-wrap><p>TABLE CELL TEXT THAT SHOULD NOT APPEAR ANYWHERE IN THE PASSAGE</p></table-wrap> remained after adjustment.</p></sec></sec>
 <sec><title>Funding</title><p>This work was supported by a grant from a foundation that funds many projects.</p></sec>
 </body></article>""".encode()
 

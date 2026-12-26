@@ -30,12 +30,13 @@ def _questions(split: str) -> list[dict]:
 
 def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS) -> dict:
     rec = Recorder(runs_dir, agent=agent, question_id=q["question_id"], split=q["split"],
-                   question=q["question"], config=cfg)
+                   question=q["question"], config=cfg,
+                   corpus=store.fingerprint(db) if db is not None else None)
     llm = LLM(client, cfg, Ledger(runs_dir / "ledger.jsonl", cfg["price"], cfg["budget"]["max_usd"]), rec)
     try:
         out = AGENTS[agent](llm, db, q["question"])
     except (BadOutput, BudgetExceeded) as e:
-        rec.log("failed", kind=type(e).__name__, message=str(e))
+        rec.log("failed", kind=type(e).__name__, message=str(e), tokens=llm.tokens)
         if isinstance(e, BudgetExceeded):
             raise
         return {"run_id": rec.run_id, "failed": str(e)}
