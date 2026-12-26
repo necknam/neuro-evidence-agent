@@ -1,0 +1,11 @@
+[model]
+name = "gpt-6-luna"
+reasoning_effort = "low"
+max_output_tokens = 4000
+
+[price]            # 100만 토큰당 달러. 실행 전에 OpenAI 가격표에서 다시 확인한다.
+input = 0.10
+output = 0.50
+
+[budget]
+max_usd = 1.80     # 누적 비용이 이 값을 넘길 수 있으면 호출하지 않는다.

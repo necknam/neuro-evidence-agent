@@ -1,0 +1,49 @@
+# 질환마다 per_disease편. 주제를 돌아가며 한 편씩 골라 한 주제에 쏠리지 않게 한다.
+per_disease = 50
+candidates_per_topic = 60
+since = 2018
+licenses = ["CC0", "CC BY"]
+
+[diseases.alzheimer]
+topics = [
+  "plasma p-tau217 diagnostic accuracy",
+  "sleep amyloid human study",
+  "tau PET cognitive decline",
+  "anti-amyloid antibody randomized trial",
+  "microglia neuroinflammation mouse model",
+  "physical activity dementia cohort",
+  "APOE4 lipid metabolism",
+]
+
+[diseases.parkinson]
+topics = [
+  "alpha-synuclein seed amplification assay",
+  "gut microbiome composition",
+  "REM sleep behavior disorder prodromal",
+  "LRRK2 kinase inhibitor",
+  "deep brain stimulation outcome",
+  "exercise randomized trial motor symptoms",
+  "dopaminergic neuron mouse model",
+]
+
+[diseases.depression]
+topics = [
+  "inflammatory markers CRP interleukin-6 major depressive disorder",
+  "ketamine esketamine randomized trial",
+  "default mode network functional connectivity",
+  "chronic stress mouse model depressive-like behavior",
+  "transcranial magnetic stimulation response",
+  "gut microbiota major depressive disorder",
+  "hippocampal volume major depressive disorder",
+]
+
+[diseases.schizophrenia]
+topics = [
+  "cognitive impairment meta-analysis",
+  "NMDA receptor hypofunction",
+  "dopamine synthesis capacity PET",
+  "polygenic risk score",
+  "first-episode psychosis antipsychotic trial",
+  "parvalbumin interneuron mouse model",
+  "negative symptoms treatment",
+]

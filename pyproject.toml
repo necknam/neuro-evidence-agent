@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro-evidence-agent"
+version = "0.1.0"
+description = "뇌과학 논문 근거 에이전트: 단일 에이전트와 멀티에이전트를 같은 조건에서 비교"
+requires-python = ">=3.11"
+dependencies = ["lxml>=5", "openai>=2", "langgraph>=1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+nea = "neuro_evidence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
