@@ -53,4 +53,4 @@ def test_budget_stops_before_calling(tmp_path):
 def test_identical_repeat_is_accepted_and_recorded(tmp_path):
     out = run_one("A", Q, CFG, Fake(text=GOOD + "\n" + GOOD), None, tmp_path)
     assert out["status"] == "answered"
-    assert [e["event"] for e in events(tmp_path, out["run_id"])] == ["start", "llm", "repeated_output", "final"]
+    assert [e["event"] for e in events(tmp_path, out["run_id"])] == ["start", "llm", "extra_output", "final"]

@@ -57,3 +57,20 @@ def test_limits_force_an_answer(tmp_path, db, limits, tokens, acts):  # noqa: F8
     s = Script([act("search", "sleep")] * 9, answer(QUOTE), tokens)
     run_one("B", Q, cfg(**limits), s, db, tmp_path)
     assert s.steps == ["act"] * acts + ["answer"]
+
+
+@pytest.mark.parametrize("extra", [json.dumps(act("answer")), " garbage {"])
+def test_only_the_first_action_runs(tmp_path, db, extra):  # noqa: F811
+    s = Script([act("search", "sleep"), act("answer")], answer(QUOTE))
+    plain = s.create
+
+    def create(**kw):
+        r = plain(**kw)
+        if len(s.steps) == 1:
+            r.output_text += extra
+        return r
+
+    s.create = create
+    out = run_one("B", Q, cfg(), s, db, tmp_path)
+    assert s.steps == ["act", "act", "answer"] and out["status"] == "answered"
+    assert [e["kind"] for e in events(tmp_path, out["run_id"]) if e["event"] == "extra_output"] == ["discarded"]

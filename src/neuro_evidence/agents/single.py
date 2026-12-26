@@ -26,7 +26,8 @@ def gather(llm, evidence, question: str, max_steps: int) -> str:
     for step in range(max_steps):
         if llm.tokens >= llm.cfg["limits"]["question_tokens"]:
             break
-        a = llm.json("act", ACT, "\n\n".join(log) + f"\n\nActions left: {max_steps - step}", ACTION_SCHEMA)
+        a = llm.json("act", ACT, "\n\n".join(log) + f"\n\nActions left: {max_steps - step}",
+                     ACTION_SCHEMA, one_step=True)
         if a["action"] == "answer":
             break
         if a["action"] == "search" and a["query"]:

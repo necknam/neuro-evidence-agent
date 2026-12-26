@@ -12,16 +12,22 @@ class BadOutput(RuntimeError):
     """응답이 비었거나, 잘렸거나, JSON이 아님."""
 
 
-def parse_object(text: str) -> tuple[dict, int]:
-    """JSON 객체와 반복 횟수. 모델이 같은 객체를 이어서 여러 번 보낼 때가 있어 똑같은 반복만 받아들인다."""
-    decoder, found, pos = json.JSONDecoder(), [], 0
-    while pos < len(text):
-        obj, end = decoder.raw_decode(text, pos)
-        found.append(obj)
-        pos = end + len(text[end:]) - len(text[end:].lstrip())
-    if not found or any(obj != found[0] for obj in found):
-        raise ValueError("서로 다른 JSON이 섞임" if found else "빈 응답")
-    return found[0], len(found)
+def first_object(text: str) -> tuple[dict, str]:
+    """맨 앞의 JSON 객체와 그 뒤에 남은 글."""
+    text = text.strip()
+    obj, end = json.JSONDecoder().raw_decode(text)
+    return obj, text[end:].strip()
+
+
+def _only_repeats(obj: dict, rest: str) -> bool:
+    while rest:
+        try:
+            again, rest = first_object(rest)
+        except ValueError:
+            return False
+        if again != obj:
+            return False
+    return True
 
 
 class Ledger:
@@ -59,8 +65,12 @@ class LLM:
         self.client, self.cfg, self.ledger, self.rec = client, cfg, ledger, recorder
         self.tokens = 0  # 이 질문에 쓴 입력과 출력 토큰
 
-    def json(self, step: str, system: str, user: str, schema: dict) -> dict:
-        """schema에 맞는 JSON 하나를 받는다."""
+    def json(self, step: str, system: str, user: str, schema: dict, *, one_step: bool = False) -> dict:
+        """schema에 맞는 JSON 하나를 받는다.
+
+        모델이 객체를 여러 개 이어 보낼 때가 있다. 똑같은 반복은 하나로 본다. one_step이면 첫 객체만 쓴다:
+        다음 행동을 고르는 단계에서 뒤의 행동은 앞 행동의 결과를 보기 전에 쓴 것이라 버린다.
+        """
         m = self.cfg["model"]
         self.ledger.check(len(system) + len(user) + len(json.dumps(schema)), m["max_output_tokens"])
         t = time.monotonic()
@@ -76,9 +86,12 @@ class LLM:
         if r.status != "completed":
             raise BadOutput(f"{step}: 응답 상태 {r.status}")
         try:
-            out, copies = parse_object(r.output_text)
+            out, rest = first_object(r.output_text)
         except ValueError as e:
             raise BadOutput(f"{step}: {e}") from e
-        if copies > 1:
-            self.rec.log("repeated_output", step=step, copies=copies)
+        if rest:
+            repeats = _only_repeats(out, rest)
+            if not repeats and not one_step:
+                raise BadOutput(f"{step}: JSON 뒤에 다른 내용이 있음")
+            self.rec.log("extra_output", step=step, kind="repeat" if repeats else "discarded", text=rest)
         return out
