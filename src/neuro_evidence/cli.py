@@ -6,12 +6,14 @@ from pathlib import Path
 
 from .agents import closed_book, multi, single
 from .corpus import build, quotes, store
+from .evaluation import pairs
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
 
 CORPUS = Path("data/corpus")
 DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
+LABELS = Path("data/labels")
 AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run}
 
 
@@ -58,6 +60,11 @@ def main(argv=None) -> None:
     r.add_argument("agent", choices=AGENTS)
     r.add_argument("--split", choices=["dev", "test"], default="dev")
     r.add_argument("--limit", type=int)
+    t = sub.add_parser("pairs", help="채점할 주장과 인용 문장 뽑기")
+    t.add_argument("name", help="쌍 이름 앞부분이자 파일 이름. 예: practice")
+    t.add_argument("--split", choices=["dev", "test"], default="dev")
+    t.add_argument("--per-agent", type=int, required=True)
+    t.add_argument("--seed", type=int, required=True)
     sub.add_parser("cost", help="지금까지 쓴 비용")
     a = p.parse_args(argv)
     cfg = tomllib.loads(Path("configs/default.toml").read_text("utf-8"))
@@ -72,6 +79,16 @@ def main(argv=None) -> None:
     elif a.cmd == "cost":
         spent = Ledger(RUNS / "ledger.jsonl", cfg["price"], 0).spent()
         print(f"${spent:.4f} / 한도 ${cfg['budget']['max_usd']:.2f}")
+    elif a.cmd == "pairs":
+        out = LABELS / a.name / "pairs.jsonl"
+        if out.exists():
+            raise SystemExit(f"{out}가 이미 있습니다. 채점한 쌍이 바뀌지 않게 덮어쓰지 않습니다.")
+        rows = pairs.sample(RUNS, store.connect(DB), a.split, a.per_agent, a.seed, a.name)
+        out.parent.mkdir(parents=True)
+        out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), "utf-8")
+        blind = json.dumps(pairs.for_labeler(rows), ensure_ascii=False, indent=1)
+        (out.parent / "screen.json").write_text(blind + "\n", "utf-8")
+        print(f"{len(rows)}쌍: {out}")
     elif a.cmd == "run":
         _load_env()
         if not os.environ.get("OPENAI_API_KEY"):

@@ -1,0 +1,382 @@
+[
+ {
+  "pair_id": "practice-001",
+  "question_id": "dev-005",
+  "question": "What do gut microbiome studies in Parkinson's disease agree and disagree on?",
+  "claim": "Findings for taxa associated with disease progression are inconsistent across methods and timepoints, although one cohort showed indications of altered enterotype distribution and lower Prevotella in faster-progressing patients.",
+  "pmcid": "PMC12681464",
+  "quote": "Differences in taxa associated with disease progression were inconsistent across methods and timepoints; however, there were indications of altered enterotype distribution and a lower abundance of Prevotella in patients with faster disease progression.",
+  "quote_context": "To assess whether alterations in the gut microbiome persist over time, a Finnish study by Aho et al. (n = 128) compared PD patients with healthy controls, as well as PD patients with stable disease vs. those with a faster disease progression. Significant differences in microbiota composition were found between patients and controls—but not between timepoints. Bacterial taxa that consistently differed between PD patients and controls at baseline and 2 years later included Roseburia, Prevotella, and Bifidobacterium. Differences in taxa associated with disease progression were inconsistent across methods and timepoints; however, there were indications of altered enterotype distribution and a lower abundance of Prevotella in patients with faster disease progression. These results suggest that gut microbiota alterations persist even after 2 years in PD patients compared to healthy individuals.",
+  "quote_span": [
+   520,
+   772
+  ],
+  "section": "Results > Alterations of the gut microbiome in correlation with clinical symptoms > Factors influencing the progression of Parkinson’s disease",
+  "title": "The role of the gut microbiome in the progression of Parkinson’s disease: a systematic review of patient cohorts",
+  "year": 2025,
+  "article_type": "review-article",
+  "claim_ko": "질병 진행과 관련된 균 분류군 결과는 방법과 시점에 따라 일관되지 않다. 다만 한 코호트에서는 빠르게 진행하는 환자에게서 장내 세균 유형 분포의 변화와 더 낮은 Prevotella의 조짐이 보였다.",
+  "quote_ko": "질병 진행과 관련된 균 분류군의 차이는 방법과 시점에 따라 일관되지 않았다. 그러나 질병이 더 빨리 진행하는 환자에게서 장내 세균 유형 분포의 변화와 더 낮은 Prevotella 비율의 조짐이 있었다."
+ },
+ {
+  "pair_id": "practice-002",
+  "question_id": "dev-004",
+  "question": "In which cognitive domains do studies of schizophrenia report similar findings?",
+  "claim": "The studies assessed comparable domains: working memory, verbal memory, processing speed, attention, and executive functioning.",
+  "pmcid": "PMC12546101",
+  "quote": "Although the two studies used different cognitive batteries and symptom rating scales, the assessed domains were largely comparable. Both studies evaluated key areas of cognitive function, including working memory, verbal memory, processing speed, attention, and executive functioning.",
+  "quote_context": "Although the two studies used different cognitive batteries and symptom rating scales, the assessed domains were largely comparable. Both studies evaluated key areas of cognitive function, including working memory, verbal memory, processing speed, attention, and executive functioning. However, there were some differences. The three trials of the HVLT used here assess immediate word learning and do not include recognition or delayed recall components, unlike the Logical Memory subtest from the Wechsler Memory Scale used in our previous study. This is why we renamed C1 to emphasize the learning aspect of the HVLT. Furthermore, all attention tests that loaded onto C2 were based on visual stimuli with speeded motor responses, and we chose a new name for this component to reflect that as well.",
+  "quote_span": [
+   0,
+   285
+  ],
+  "section": "Discussion",
+  "title": "A multisite study of the overlap between symptoms and cognition in schizophrenia: Une étude multicentrique sur le chevauchement entre les symptômes et les troubles cognitifs chez les personnes atteintes de schizophrénie",
+  "year": 2025,
+  "article_type": "research-article",
+  "claim_ko": "연구들은 비슷한 영역, 즉 작업 기억, 언어 기억, 처리 속도, 주의, 실행 기능을 평가했다.",
+  "quote_ko": "두 연구는 서로 다른 인지 검사 묶음과 증상 평가 척도를 썼지만, 평가한 영역은 대체로 비슷했다. 두 연구 모두 작업 기억, 언어 기억, 처리 속도, 주의, 실행 기능을 포함한 주요 인지 기능 영역을 평가했다."
+ },
+ {
+  "pair_id": "practice-003",
+  "question_id": "dev-006",
+  "question": "What did human studies of sleep and amyloid in Alzheimer's disease measure?",
+  "claim": "A review reports that sleep quality and duration were primarily evaluated using questionnaires, with PET among the other assessment methods.",
+  "pmcid": "PMC11348879",
+  "quote": "Several aspects of sleep, such as disturbances, quality, duration, medication, and disorders, were primarily evaluated using questionnaires. Other assessments were carried out using wrist actigraphy, positron emission tomography (PET) scans, EEG, and magnetic resonance imaging (MRI).",
+  "quote_context": "This review presents various prevalence ranges of sleep disturbances, cognitive impairment, and AD. Several aspects of sleep, such as disturbances, quality, duration, medication, and disorders, were primarily evaluated using questionnaires. Other assessments were carried out using wrist actigraphy, positron emission tomography (PET) scans, EEG, and magnetic resonance imaging (MRI).",
+  "quote_span": [
+   100,
+   384
+  ],
+  "section": "DISCUSSION",
+  "title": "The association between sleep and Alzheimer's disease: a systematic review",
+  "year": 2024,
+  "article_type": "research-article",
+  "claim_ko": "한 리뷰는 수면의 질과 시간을 주로 설문지로 평가했고, 다른 평가 방법 중에 PET가 있었다고 보고한다.",
+  "quote_ko": "수면 장애, 질, 시간, 약물, 질환 같은 수면의 여러 측면은 주로 설문지로 평가됐다. 다른 평가는 손목 활동 기록기, 양전자 방출 단층촬영(PET), 뇌파(EEG), 자기공명영상(MRI)으로 이루어졌다."
+ },
+ {
+  "pair_id": "practice-004",
+  "question_id": "dev-004",
+  "question": "In which cognitive domains do studies of schizophrenia report similar findings?",
+  "claim": "The schizophrenia study assessed attention, memory, fluency, language, and visuospatial skills; all five domains had mean scores below the normative lower limit.",
+  "pmcid": "PMC9670486",
+  "quote": "All five cognitive domains assessed in this study (attention, memory, fluency, language, and visuospatial skills) showed lower mean scores than the lower limit of normative values.",
+  "quote_context": "All five cognitive domains assessed in this study (attention, memory, fluency, language, and visuospatial skills) showed lower mean scores than the lower limit of normative values. The fact that the cognitive domains are equally impaired, or some domains are disproportionately affected in schizophrenia is a matter of debate in the scientific community. For example, Bilder et al., 2002 reported that verbal memory and executive functions are more severely affected in schizophrenia than other cognitive domains while Blanchard JJ, Neale JM. 1994 failed to detect a disproportionate impairment between domains when a group of 28 patients with schizophrenia were compared with matched normal subjects using a battery of neuropsychological tests. In our study sample, memory was the most widely affected domain with 65.7% of the patients scoring below the lower limit whereas fluency was the least affected with 55.0% of patients scoring below the lower limit. However, the results of the Poisson log-linear analysis concluded that the differences noted between the domains in terms of the percentage of affected patients were not statistically significant. This supports the view that cognitive impairment in schizophrenia is more likely to be generalized rather than disproportionate across different cognitive domains.",
+  "quote_span": [
+   0,
+   180
+  ],
+  "section": "Discussion",
+  "title": "Prevalence and correlates of cognitive impairment in schizophrenia: a cross-sectional study from a teaching hospital southern Sri Lanka",
+  "year": 2022,
+  "article_type": "research-article",
+  "claim_ko": "그 조현병 연구는 주의, 기억, 유창성, 언어, 시공간 능력을 평가했다. 다섯 영역 모두 평균 점수가 정상 범위 하한보다 낮았다.",
+  "quote_ko": "이 연구에서 평가한 다섯 인지 영역(주의, 기억, 유창성, 언어, 시공간 능력)은 모두 평균 점수가 정상 기준값의 하한보다 낮았다."
+ },
+ {
+  "pair_id": "practice-005",
+  "question_id": "dev-005",
+  "question": "What do gut microbiome studies in Parkinson's disease agree and disagree on?",
+  "claim": "Findings for taxa linked to disease progression have been inconsistent across methods and timepoints.",
+  "pmcid": "PMC12681464",
+  "quote": "Differences in taxa associated with disease progression were inconsistent across methods and timepoints; however, there were indications of altered enterotype distribution and a lower abundance of Prevotella in patients with faster disease progression.",
+  "quote_context": "To assess whether alterations in the gut microbiome persist over time, a Finnish study by Aho et al. (n = 128) compared PD patients with healthy controls, as well as PD patients with stable disease vs. those with a faster disease progression. Significant differences in microbiota composition were found between patients and controls—but not between timepoints. Bacterial taxa that consistently differed between PD patients and controls at baseline and 2 years later included Roseburia, Prevotella, and Bifidobacterium. Differences in taxa associated with disease progression were inconsistent across methods and timepoints; however, there were indications of altered enterotype distribution and a lower abundance of Prevotella in patients with faster disease progression. These results suggest that gut microbiota alterations persist even after 2 years in PD patients compared to healthy individuals.",
+  "quote_span": [
+   520,
+   772
+  ],
+  "section": "Results > Alterations of the gut microbiome in correlation with clinical symptoms > Factors influencing the progression of Parkinson’s disease",
+  "title": "The role of the gut microbiome in the progression of Parkinson’s disease: a systematic review of patient cohorts",
+  "year": 2025,
+  "article_type": "review-article",
+  "claim_ko": "질병 진행과 연결된 균 분류군 결과는 방법과 시점에 따라 일관되지 않았다.",
+  "quote_ko": "질병 진행과 관련된 균 분류군의 차이는 방법과 시점에 따라 일관되지 않았다. 그러나 질병이 더 빨리 진행하는 환자에게서 장내 세균 유형 분포의 변화와 더 낮은 Prevotella 비율의 조짐이 있었다."
+ },
+ {
+  "pair_id": "practice-006",
+  "question_id": "dev-007",
+  "question": "Is the finding of elevated inflammatory markers in depression consistent across studies?",
+  "claim": "After Bonferroni adjustment in that meta-analysis, only IL-6 remained significantly higher in depression.",
+  "pmcid": "PMC6089986",
+  "quote": "After Bonferroni adjustment, only IL-6 remained significantly higher in depression.",
+  "quote_context": "We carried out systematic review and meta-analysis to evaluate whether peripheral levels of pro-inflammatory markers including Interleukin-1 beta (IL-1β), Interleukin-6 (IL-6), Tumor Necrosis Factor-α (TNF- α) and C-Reactive Protein (CRP) are significantly higher in elderly with depression and Alzheimer’s disease. We searched Pubmed, PsycINFO and Embase, and thirty-four relevant studies (2609 with Depression, 1645 with Alzheimer’s disease and 14363 Controls) were included. Compared with controls, IL-1β (pooled standardized mean difference [SMD]: 0.642; 95% confidence interval [CI]: 0.078–1.206; significant heterogeneity: I2 = 86.28%) and IL-6 (pooled SMD: 0.377; 95% CI: 0.156–0.598; significant heterogeneity: I2 = 88.75%) were significantly elevated in depression. There was no difference in TNF-α (p = 0.351) and CRP (p = 0.05) between those with depression and controls. Compared with controls, IL-1β (pooled SMD: 1.37, 95% CI: 0.06–2.68, significant heterogeneity: I2 = 96.01%) was significantly elevated in Alzheimer’s disease. There were no differences in IL-6 (p = 0.138), TNF-α (p = 0.451) and CRP (p = 0.07) between elderly with Alzheimer’s disease and controls. After Bonferroni adjustment, only IL-6 remained significantly higher in depression. Elderly with depression have higher IL-6 than controls, while those with Alzheimer’s disease did not have higher peripheral inflammatory markers.",
+  "quote_span": [
+   1181,
+   1264
+  ],
+  "section": "Abstract",
+  "title": "IL-1β, IL-6, TNF- α and CRP in Elderly Patients with Depression or Alzheimer’s disease: Systematic Review and Meta-Analysis",
+  "year": 2018,
+  "article_type": "research-article",
+  "claim_ko": "그 메타분석에서 본페로니 보정 후에는 IL-6만 우울증에서 유의하게 더 높았다.",
+  "quote_ko": "본페로니 보정 후에는 IL-6만 우울증에서 유의하게 더 높았다."
+ },
+ {
+  "pair_id": "practice-007",
+  "question_id": "dev-009",
+  "question": "Does changing the gut microbiome prevent Parkinson's disease in people?",
+  "claim": "The available human microbiome intervention evidence described here concerns treatment or symptoms in people who already have Parkinson’s, not prevention of disease onset.",
+  "pmcid": "PMC11585879",
+  "quote": "These human studies, once complete, will greatly inform the continued study of common antibiotic interventions to improve symptoms in PD.",
+  "quote_context": "The cephalosporin antibiotic, ceftriaxone, was able to protect against MPTP induced neurodegeneration in rats. Neuroprotection in these cases was attributed to a marked reduction in oxidative stress, inflammation, and excitotoxicity in ceftriaxone treated mice. While ceftriaxone is known to impact the gut microbiome, these particular studies examining neuroprotection to MPTP did not directly assess the microbiome composition. To our knowledge, at least three clinical trials evaluating antibiotics for PD are underway. A Phase 2 clinical trial, which began in 2019, is testing whether cognitive function can be improved in PD patients given ceftriaxone (NCT03413384). Erythromycin is being evaluated to improve levodopa absorption and improve motor outcomes (NCT02005029). A third is evaluating rifaximin, which is gut-restricted, to investigate its ability to reduce levodopa metabolizing bacteria and improve pharmacological efficacy (NCT03575195). These human studies, once complete, will greatly inform the continued study of common antibiotic interventions to improve symptoms in PD. Beyond single antibiotics, broad-spectrum cocktails have also been assessed for their ability to prevent microbial dysbiosis and limit PD pathologies. In one experimental study, the administration of a cocktail containing ampicillin, neomycin, and metronidazole for 14 days prior to MPTP exposure, prevented neurodegeneration in mice. In the Thy1-hSNCA alpha-synuclein overexpression mouse model, a cocktail of ampicillin, neomycin, vancomycin, gentamycin, and erythromycin limited pathologies and motor deficits, although in the A53T mouse model, this same cocktail had no significant effects on motor outcomes. It should be noted that in these animal studies, the use of chronic, broad-spectrum antibiotics is used to deplete the microbiome, rather than mirror the known microbiome perturbations to humans following a therapeutic course of antibiotic treatment.",
+  "quote_span": [
+   955,
+   1092
+  ],
+  "section": "Antibiotic Treatments and Other Emerging Methodologies for Therapeutic Microbiome Manipulation",
+  "title": "Microbiome-based therapeutics for Parkinson's disease",
+  "year": 2024,
+  "article_type": "review-article",
+  "claim_ko": "여기에 서술된 사람 대상 마이크로바이옴 개입 근거는 이미 파킨슨병이 있는 사람의 치료나 증상에 관한 것이지, 발병 예방에 관한 것이 아니다.",
+  "quote_ko": "이 사람 대상 연구들이 완료되면, 파킨슨병 증상을 개선하기 위한 일반 항생제 개입을 계속 연구하는 데 큰 도움이 될 것이다."
+ },
+ {
+  "pair_id": "practice-008",
+  "question_id": "dev-007",
+  "question": "Is the finding of elevated inflammatory markers in depression consistent across studies?",
+  "claim": "After Bonferroni adjustment, peripheral IL-6 levels remained statistically significant, while peripheral IL-1β levels did not.",
+  "pmcid": "PMC6089986",
+  "quote": "Bonferroni adjustment for multiple testing produced a rejection p-value of 0.0125. This would mean that the outcome involving peripheral levels of IL-1β was no longer statistically significant. However, the outcome involving peripheral levels of IL-6 remained statistically significant.",
+  "quote_context": "Bonferroni adjustment for multiple testing produced a rejection p-value of 0.0125. This would mean that the outcome involving peripheral levels of IL-1β was no longer statistically significant. However, the outcome involving peripheral levels of IL-6 remained statistically significant.",
+  "quote_span": [
+   0,
+   286
+  ],
+  "section": "Results > Meta-Analysis for Elderly with and without Depression",
+  "title": "IL-1β, IL-6, TNF- α and CRP in Elderly Patients with Depression or Alzheimer’s disease: Systematic Review and Meta-Analysis",
+  "year": 2018,
+  "article_type": "research-article",
+  "claim_ko": "본페로니 보정 후 말초 IL-6 수치는 통계적으로 유의했지만 말초 IL-1β 수치는 그렇지 않았다.",
+  "quote_ko": "다중 검정에 대한 본페로니 보정으로 기각 p값은 0.0125가 됐다. 이에 따르면 말초 IL-1β 수치 결과는 더 이상 통계적으로 유의하지 않다. 그러나 말초 IL-6 수치 결과는 여전히 통계적으로 유의했다."
+ },
+ {
+  "pair_id": "practice-009",
+  "question_id": "dev-008",
+  "question": "Which findings support the NMDA receptor hypofunction hypothesis of schizophrenia, and which do not fit it?",
+  "claim": "Reported supporting brain findings include cortical glutamatergic-neuron dendritic changes, decreased synaptophysin, and reduced hippocampal NMDA receptor binding in medication-free patients compared with healthy volunteers.",
+  "pmcid": "PMC7466074",
+  "quote": "The hypothesis of NMDA receptor hypofunction in schizophrenia is supported by findings of morphological changes in glutamatergic neuron dendrites of the cerebral cortex in patients with schizophrenia and of decreased levels of synaptophysin, which is an axon bouton marker. An imaging study using the novel NMDA receptor single-photon emission computed tomography (SPECT) tracer, [123I]CNS-1261, found the first evidence of reduced hippocampal NMDA receptor binding in medication-free patients with schizophrenia but not in patients receiving antipsychotics compared to healthy volunteers.",
+  "quote_context": "There is an abundance of data that support the hypothesis that NMDA receptor hypofunction contributes to the pathophysiology of schizophrenia. This NMDA receptor hypofunction hypothesis was derived from clinical findings. Dissociative anesthetic agents, such as phencyclidine (PCP) and ketamine, are known to induce schizophrenic-like symptoms with positive and negative symptoms, as well as cognitive impairment, in healthy humans, and ketamine is known to worsen symptoms in patients with schizophrenia. It was demonstrated that PCP and ketamine are NMDA receptor antagonists. MK-801 (dizocilpine) was originally developed as a more refined compound, and it was considerably more potent than PCP in producing antagonist activity at NMDA receptors. However, MK-801 was not fully studied for human use, because it produced significant mental side effects during its early clinical trials as an anticonvulsant, and it appeared to have the same psychotomimetic properties as PCP in humans based on behavioral studies using a variety of species, including rhesus monkeys. Thus, it was proposed that schizophrenia could result from hypofunction of NMDA receptors. The chemical structures of memantine and other NMDA receptor antagonists are represented in Figure 1. The hypothesis of NMDA receptor hypofunction in schizophrenia is supported by findings of morphological changes in glutamatergic neuron dendrites of the cerebral cortex in patients with schizophrenia and of decreased levels of synaptophysin, which is an axon bouton marker. An imaging study using the novel NMDA receptor single-photon emission computed tomography (SPECT) tracer, [123I]CNS-1261, found the first evidence of reduced hippocampal NMDA receptor binding in medication-free patients with schizophrenia but not in patients receiving antipsychotics compared to healthy volunteers. After the finding, the NMDA receptor hypofunction was supported by 1H magnetic resonance spectroscopy and positron emission tomography/SPECT studies. Furthermore, certain genetic-association studies revealed that NMDA receptor function may involve schizophrenia risk genes, such as D-amino acid oxidase, G72, neuregulin 1, and dysbindin. Individuals with anti-NMDA receptor encephalitis, which is caused by antibodies against the extracellular epitopes on the amino-terminal domain of the GluN1 subunit, initially exhibit schizophrenia-like symptoms. The antibodies are considered to induce the internalization of postsynaptic NMDA receptor clusters, thereby causing NMDA receptor downregulation to induce the hypofunction. In animals also, some data support the hypothesis that NMDA receptor hypofunction contributes to the pathophysiology of schizophrenia. In pharmacologically induced models, treatment of animals with NMDA receptor antagonists, such as PCP, ketamine, and MK-801, leads to neurochemical, morphological, and cognitive deficits similar to those observed in schizophrenia. Studies on genetic animal models have also provided abundant data suggesting that decreased NMDA receptor activity may induce changes in the brain and behavior similar to those reported in schizophrenia.",
+  "quote_span": [
+   1262,
+   1851
+  ],
+  "section": "2. NMDA Receptor Hypofunction in Schizophrenia",
+  "title": "Is Memantine Effective as an NMDA Receptor Antagonist in Adjunctive Therapy for Schizophrenia?",
+  "year": 2020,
+  "article_type": "review-article",
+  "claim_ko": "보고된 뒷받침 뇌 소견에는 대뇌피질 글루탐산 신경세포의 가지돌기 변화, 시냅토피신 감소, 그리고 건강한 지원자와 비교해 약을 먹지 않는 환자의 해마 NMDA 수용체 결합 감소가 있다.",
+  "quote_ko": "조현병의 NMDA 수용체 기능저하 가설은 조현병 환자 대뇌피질의 글루탐산 신경세포 가지돌기의 형태 변화와, 축삭 종말 표지자인 시냅토피신 수치 감소라는 소견으로 뒷받침된다. 새로운 NMDA 수용체 SPECT 추적자 [123I]CNS-1261을 쓴 영상 연구는 건강한 지원자와 비교해 약을 먹지 않는 조현병 환자에게서 해마 NMDA 수용체 결합이 줄었다는 첫 증거를 찾았고, 항정신병약을 먹는 환자에게서는 찾지 못했다."
+ },
+ {
+  "pair_id": "practice-010",
+  "question_id": "dev-007",
+  "question": "Is the finding of elevated inflammatory markers in depression consistent across studies?",
+  "claim": "A systematic review of eight studies reported increased serum IL-6 in melancholic depression compared with controls and non-melancholic depression groups.",
+  "pmcid": "PMC7139933",
+  "quote": "A recent systematic review of eight studies also showed that serum IL-6 values increased in melancholic depression group in comparison to controls and non-melancholic depression groups, confirming the findings previously mentioned.",
+  "quote_context": "Melancholic depression, a relatively homogenous MDD subtype, is typified by features of psychomotor retardation, anxiety, appetite loss and sleep changes. In 1993, Mae et al. have first demonstrated that IL-6 activity was significantly higher in melancholic depression than in healthy control subjects, and in patients with minor depression or non-melancholic depression. Melancholic depressed patients had significantly higher baseline IL-6 levels that did not normalize despite clinical response to electroconvulsive therapy (ECT) in a study done by Rush et al., when compared with normal controls. A recent systematic review of eight studies also showed that serum IL-6 values increased in melancholic depression group in comparison to controls and non-melancholic depression groups, confirming the findings previously mentioned.",
+  "quote_span": [
+   601,
+   832
+  ],
+  "section": "4. Clinical Study of IL-6 in Depression > 4.2. IL-6 and Depression Subtypes",
+  "title": "Role of Interleukin-6 in Depressive Disorder",
+  "year": 2020,
+  "article_type": "review-article",
+  "claim_ko": "연구 8편을 모은 체계적 문헌고찰은 멜랑콜리아형 우울증에서 대조군과 비멜랑콜리아형 우울증 집단보다 혈청 IL-6이 높았다고 보고했다.",
+  "quote_ko": "최근 연구 8편을 모은 체계적 문헌고찰도 멜랑콜리아형 우울증 집단의 혈청 IL-6 값이 대조군과 비멜랑콜리아형 우울증 집단보다 높았음을 보여, 앞서 언급한 결과를 확인했다."
+ },
+ {
+  "pair_id": "practice-011",
+  "question_id": "dev-002",
+  "question": "Which biological samples have been used in alpha-synuclein seed amplification assays in Parkinson's disease?",
+  "claim": "Brain tissue, including human brain tissue, has been tested in α-synuclein seed amplification assays in Parkinson’s disease.",
+  "pmcid": "PMC11804046",
+  "quote": "In contrast, studies conducted by van der Perren et al. (2020) and Luan et al. (2022) demonstrated similar fluorescence intensities for PD and MSA patient-derived α-Syn from human brain tissue and saliva, respectively.",
+  "quote_context": "Studies using SAAs to identify different proteoforms between PD and MSA have been scarce. For instance, Shahnawaz et al. (2020) found distinct α-Syn profiles for PD and MSA in cerebrospinal fluid (CSF) samples, highlighting differences in fluorescence intensity and resistance to proteolytic digestion. In contrast, studies conducted by van der Perren et al. (2020) and Luan et al. (2022) demonstrated similar fluorescence intensities for PD and MSA patient-derived α-Syn from human brain tissue and saliva, respectively. Rossi et al. (2020) reported that RT-QuIC effectively detected pathological α-Syn in CSF samples from PD and dementia with Lewy bodies but not from MSA patients. To add a further layer of complexity, the seeding activity of aggregated α-Syn has been shown to vary across different regions of the human brain with PD and MSA. This variability highlights the challenge of consistently differentiating α-synucleinopathies with SAAs and underscores the need to finetune/standardise assay methodologies.",
+  "quote_span": [
+   303,
+   521
+  ],
+  "section": "Introduction",
+  "title": "Refining α-synuclein seed amplification assays to distinguish Parkinson’s disease from multiple system atrophy",
+  "year": 2025,
+  "article_type": "research-article",
+  "claim_ko": "파킨슨병에서 사람 뇌 조직을 포함한 뇌 조직이 알파시누클레인 씨앗 증폭 검사로 시험됐다.",
+  "quote_ko": "반대로 van der Perren 등(2020)과 Luan 등(2022)의 연구는 각각 사람 뇌 조직과 침에서 얻은 파킨슨병(PD) 환자와 다계통위축증(MSA) 환자 유래 알파시누클레인의 형광 세기가 비슷함을 보였다."
+ },
+ {
+  "pair_id": "practice-012",
+  "question_id": "dev-003",
+  "question": "Which inflammatory markers are commonly measured in studies of major depressive disorder?",
+  "claim": "IL-1β is also assessed in studies of depression, alongside IL-6.",
+  "pmcid": "PMC6089986",
+  "quote": "Since then, multiple studies demonstrated increased levels of acute phase proteins and cytokines such as C-reactive protein (CRP), IL-1β and IL6 in depression.",
+  "quote_context": "Inflammation has long been thought to play a vital role in the pathophysiology of psychiatric disorders in general adults. In depression, the inflammatory response system (IRS) activates the hypothalamic-pituitary-adrenal (HPA) axis, leading to production of corticotropin-releasing hormone (CRH) and adrenocorticotropic hormone (ACTH), as well as increase in turnover of serotonin and catecholamines. The IRS is driven by pro-inflammatory cytokines that are produced by macrophages, T cells and Natural Killer cells in response to immune activation. The psycho-neuro-inflammatory theory was supported by previous studies which showed that stimulation of the HPA-axis resulted in the release of CRH by pro-inflammatory cytokines such as interleukin (IL)-1, IL-6 and tumor necrosis factor (TNF-α). Since then, multiple studies demonstrated increased levels of acute phase proteins and cytokines such as C-reactive protein (CRP), IL-1β and IL6 in depression. Elevation in peripheral inflammatory cytokines were also seen in other psychiatric disorders such as: IL-6, TNF-α and TGF-β in acute psychosis; IL-2R and IL-6 in schizophrenia; IL-1β, IL-6 and TNF-α in panic disorders; IL-1β and TNF-α in obsessive compulsive disorders, and IL-1β, IL-6 and TNF-α in post-traumatic stress disorder (PTSD). The elevation of peripheral IL-1β, IL-6 and TNF-α could be a potential biomarker of vulnerability for psychiatric disorders in adults but their roles remain unknown for elderly.",
+  "quote_span": [
+   797,
+   956
+  ],
+  "section": "Introduction",
+  "title": "IL-1β, IL-6, TNF- α and CRP in Elderly Patients with Depression or Alzheimer’s disease: Systematic Review and Meta-Analysis",
+  "year": 2018,
+  "article_type": "research-article",
+  "claim_ko": "우울증 연구에서는 IL-6과 함께 IL-1β도 평가된다.",
+  "quote_ko": "그 뒤로 여러 연구가 우울증에서 C반응단백(CRP), IL-1β, IL6 같은 급성기 단백질과 사이토카인 수치가 높아졌음을 보였다."
+ },
+ {
+  "pair_id": "practice-013",
+  "question_id": "dev-001",
+  "question": "Which diagnostic reference standards has plasma p-tau217 been evaluated against in Alzheimer's disease?",
+  "claim": "Plasma p-tau217 has been evaluated for association with tau tangles measured at autopsy; the passage describes comparisons of its associations with autopsy pathology, not direct diagnostic validation against neuropathology.",
+  "pmcid": "PMC10960791",
+  "quote": "Antemortem plasma p-tau217 had stronger associations with the amounts of Aβ plaques and tau tangles at autopsy, compared with p-tau181 and p-tau231.",
+  "quote_context": "In head-to-head comparison studies, plasma p-tau217 has often demonstrated higher accuracies for both Aβ and tau pathology than p-tau181 and p-tau231 both for baseline and longitudinal applications, especially when focusing on cognitively unimpaired participants some of whom might have subthreshold deposition of Aβ aggregates in defined brain regions characteristic of AD. In contrast, two recent studies showed that p-tau231 is significantly increased at an earlier stage of AD with lower amounts of amyloid pathology as compared with p-tau217 and p-tau181. Antemortem plasma p-tau217 had stronger associations with the amounts of Aβ plaques and tau tangles at autopsy, compared with p-tau181 and p-tau231. One study suggested that plasma p-tau217 – but not p-tau181 or p-tau231 – had equivalent accuracies as CSF p-tau217 to identify participants with increased levels of brain Aβ and tau aggregates assessed by positron emission tomography (PET). A recent study reported that plasma p-tau217 showed the best performances to track longitudinal changes in brain Aβ levels, despite the levels of other p-tau forms also increasing according to Aβ-PET uptake at baseline; thus, p-tau217 could be advantageous as a positive outcome predictor for anti-Aβ therapies. Yet, several studies have reported that plasma p-tau217 has poor analytical sensitivity in groups with low levels of these biomarkers (i.e., cognitively unimpaired) with up to 50% samples below the LLOQ. Further investigation is needed to understand if other p-tau epitopes may have similarly high – or even superior – performances to p-tau217.",
+  "quote_span": [
+   561,
+   709
+  ],
+  "section": "Introduction",
+  "title": "Plasma p-tau212 antemortem diagnostic performance and prediction of autopsy verification of Alzheimer’s disease neuropathology",
+  "year": 2024,
+  "article_type": "research-article",
+  "claim_ko": "혈장 p-tau217은 부검에서 측정한 타우 엉킴과의 관련성으로 평가됐다. 이 문단은 부검 병리와의 관련성을 비교한 것이지, 신경병리를 기준으로 진단을 직접 검증한 것은 아니다.",
+  "quote_ko": "생전 혈장 p-tau217은 p-tau181, p-tau231과 비교해 부검 때의 아밀로이드 베타 판과 타우 엉킴의 양과 더 강한 관련성을 보였다."
+ },
+ {
+  "pair_id": "practice-014",
+  "question_id": "dev-002",
+  "question": "Which biological samples have been used in alpha-synuclein seed amplification assays in Parkinson's disease?",
+  "claim": "Nasal swabs and serum are among the patient-derived biosamples used in seed amplification assays.",
+  "pmcid": "PMC11804046",
+  "quote": "To this end, seed amplification assays have become increasingly utilised to interrogate the presence of aggregated α-Syn in various patient-derived biosamples, including CSF (reviewed in), nasal swabs, skin biopsies, and serum.",
+  "quote_context": "Amplification and subsequent PK digestion of patient-derived α-Syn from brain samples provides crucial insights into the differential seeding propensities and conformational structures of α-Syn in different post-mortem brain regions. The accessibility of patient-derived biofluids during a patient’s lifetime confers several advantages, including the potential to be used in early diagnostics and the ability to monitor seeding and conformational properties throughout the duration of the disease. To this end, seed amplification assays have become increasingly utilised to interrogate the presence of aggregated α-Syn in various patient-derived biosamples, including CSF (reviewed in), nasal swabs, skin biopsies, and serum.",
+  "quote_span": [
+   498,
+   725
+  ],
+  "section": "Results > α-Syn seed amplification from patient-derived CSF",
+  "title": "Refining α-synuclein seed amplification assays to distinguish Parkinson’s disease from multiple system atrophy",
+  "year": 2025,
+  "article_type": "research-article",
+  "claim_ko": "코 면봉 검체와 혈청은 씨앗 증폭 검사에 쓰이는 환자 유래 검체에 속한다.",
+  "quote_ko": "이를 위해 씨앗 증폭 검사는 뇌척수액, 코 면봉 검체, 피부 생검, 혈청을 포함한 여러 환자 유래 검체에서 응집된 알파시누클레인이 있는지 알아보는 데 점점 더 많이 쓰이고 있다."
+ },
+ {
+  "pair_id": "practice-015",
+  "question_id": "dev-001",
+  "question": "Which diagnostic reference standards has plasma p-tau217 been evaluated against in Alzheimer's disease?",
+  "claim": "Plasma p-tau217 has been evaluated against CSF-defined Alzheimer’s pathology, including CSF amyloid status.",
+  "pmcid": "PMC9107269",
+  "quote": "Baseline plasma p-tau217 levels from both assays were compared between CSF-Aβ+ and CSF-Aβ− participants as well as between amyloid-PET+ and amyloid-PET− participants.",
+  "quote_context": "Baseline plasma p-tau217 levels from both assays were compared between CSF-Aβ+ and CSF-Aβ− participants as well as between amyloid-PET+ and amyloid-PET− participants. Both plasma p-tau217+Janssen and plasma p-tau217Lilly were higher in CSF-Aβ+ subjects with a mean fold increase (mean CSF-Aβ+ minus mean CSF-Aβ− divided by mean CSF-Aβ−) of 2.1 (Cohen’s d [95%CI] = 1.44 [0.81–2.10]) and 0.8 (d = 1.35 [0.73–1.97]) for plasma p-tau217+Janssen and plasma p-tau217Lilly, respectively. The AUC for plasma p-tau217+Janssen to distinguish CSF-Aβ+ from CSF-Aβ− was AUC (95%CI) = 0.91 (0.84–0.99), and the corresponding AUC for plasma p-tau217Lilly was 0.89 (0.80–0.98), and these AUCs were not significantly different (z = 0.50, p = 0.620). In cohort 1, baseline plasma p-tau217 levels from both assays were also higher in amyloid-PET+ subjects (plasma p-tau217+Janssen, 2.1-fold increase, Cohen’s d [95%CI] = 1.42 [0.74–2.10], between amyloid-Aβ− and amyloid-Aβ+; plasma p-tau217Lilly, 0.8-fold increase, d = 1.36 [0.68–2.03]). The AUC for plasma p-tau217+Janssen to distinguish amyloid-PET+ from amyloid-PET− was AUC (95%CI) = 0.91(0.83–1.00), and the corresponding AUC for plasma p-tau217Lilly was 0.90 (0.81–1.00), and these were not significantly different (z = 0.34, p = 0.736; Fig. 2).",
+  "quote_span": [
+   0,
+   166
+  ],
+  "section": "Results > Plasma p-tau217 between Aβ+ and Aβ− subjects > Cohort 1",
+  "title": "Diagnostic and prognostic performance to detect Alzheimer’s disease and clinical progression of a novel assay for plasma p-tau217",
+  "year": 2022,
+  "article_type": "research-article",
+  "claim_ko": "혈장 p-tau217은 뇌척수액 아밀로이드 상태를 포함해, 뇌척수액으로 정의한 알츠하이머 병리와 비교해 평가됐다.",
+  "quote_ko": "두 검사법으로 잰 기저 시점 혈장 p-tau217 수치를 뇌척수액 아밀로이드 베타 양성과 음성 참가자 사이에서, 그리고 아밀로이드 PET 양성과 음성 참가자 사이에서 비교했다."
+ },
+ {
+  "pair_id": "practice-016",
+  "question_id": "dev-006",
+  "question": "What did human studies of sleep and amyloid in Alzheimer's disease measure?",
+  "claim": "The amyloid measures included CSF Aβ42 and CSF Aβ40.",
+  "pmcid": "PMC7037733",
+  "quote": "Specifically, diminished N3 slow wave oscillations were associated with elevated CSF Aβ42, and slow wave activity disruption during polysomnogram induced increases of CSF Aβ 40.",
+  "quote_context": "Studies in healthy elderly adults found that both diminished SWA and SWA disruption were associated with elevated CSF Aβ. Likewise, Mander and colleagues (2015) observed that NREM sleep SO correlated with the deposits of Aβ. Given that the association between amyloid pathology and NREM sleep disturbances occurred not only in MCI and AD, but also in older subjects in the preclinical phase, the authors proposed that a reduction of < 1 Hz slow oscillatory activity index in NREM sleep may constitute a new biomarker of preclinical AD. Specifically, diminished N3 slow wave oscillations were associated with elevated CSF Aβ42, and slow wave activity disruption during polysomnogram induced increases of CSF Aβ 40. The aforementioned work by Osorio and colleagues (2014) provided useful objective measures in the search for biomarkers by combining polysomnography and CSF measures, studying cognitively normal elderly subjects. They found a significant inverse correlation between CSF Aβ42 levels, SWS duration and other SWS parameters. In particular, total SWA in the frontal electrodes was the best predictor of reduced CSF Aβ42 levels when controlling for age and ApoE status. Remarkably, they did not find correlation between CSF Aβ42 with total sleep time or time in N1, N2, or REM sleep. Therefore, reduced and fragmented SWS correlated with higher levels of CSF Aβ42. On the light of their findings, the authors suggest that disturbed deep sleep might have a causal relationship to the pathogenesis because of an increase in soluble Aβ levels prior to amyloid deposition.",
+  "quote_span": [
+   536,
+   713
+  ],
+  "section": "7. Sleep-Related Proposed Biomarkers in AD > 7.2. SWA in NREM",
+  "title": "Is Sleep Disruption a Cause or Consequence of Alzheimer’s Disease? Reviewing Its Possible Role as a Biomarker",
+  "year": 2020,
+  "article_type": "review-article",
+  "claim_ko": "아밀로이드 측정값에는 뇌척수액 Aβ42와 뇌척수액 Aβ40이 포함됐다.",
+  "quote_ko": "구체적으로, N3 서파 진동의 감소는 뇌척수액 Aβ42 상승과 관련이 있었고, 수면다원검사 중 서파 활동을 방해하자 뇌척수액 Aβ40이 증가했다."
+ },
+ {
+  "pair_id": "practice-017",
+  "question_id": "dev-009",
+  "question": "Does changing the gut microbiome prevent Parkinson's disease in people?",
+  "claim": "The review reports that no study had followed at-risk individuals over time through conversion to a Parkinson’s diagnosis, limiting conclusions about microbiome changes and disease onset.",
+  "pmcid": "PMC11585879",
+  "quote": "However, these data are recent and while others have begun to link prodromal PD phenotypes to particular microbiome compositions, to our knowledge, no study to date has followed the microbiome of at-risk individuals, for instance with known genetic links (e.g. LRRK2, SNCA) or phenotypes (e.g. RBD, IBD) through conversion to PD diagnosis.",
+  "quote_context": "To begin understanding how and when the microbiome may first shift in association with disease, longitudinal human observational studies are necessary. Given the protracted pre-diagnosed phase of PD, assessing the microbiome of individuals at high risk over time would allow a determination of which features arise first. The question of whether the microbiome composition begins to shift prior to PD diagnosis or during disease is essential in placing the microbiome in an etiological context. Some early data in individuals with REM Behavioral Disorder (RBD), who have high likelihood of a later PD diagnosis, indicates that a few PD-associated bacterial species are different in RBD compared to unaffected controls. Adding to this is an observation that constipation, a known risk factor for PD, is associated with depletion of certain taxa that are also depleted in PD (with or without constipation), particularly fiber fermenting species. This suggests that the microbiome may begin to shift during the pre-diagnosis period, prior to manifesting the robust alterations observed in those diagnosed with PD. However, these data are recent and while others have begun to link prodromal PD phenotypes to particular microbiome compositions, to our knowledge, no study to date has followed the microbiome of at-risk individuals, for instance with known genetic links (e.g. LRRK2, SNCA) or phenotypes (e.g. RBD, IBD) through conversion to PD diagnosis.",
+  "quote_span": [
+   1111,
+   1450
+  ],
+  "section": "Microbiome Associations to Parkinson's Disease",
+  "title": "Microbiome-based therapeutics for Parkinson's disease",
+  "year": 2024,
+  "article_type": "review-article",
+  "claim_ko": "이 리뷰는 위험군을 파킨슨병 진단으로 넘어갈 때까지 시간에 따라 추적한 연구가 없었다고 보고하며, 이 때문에 마이크로바이옴 변화와 발병에 관한 결론이 제한된다.",
+  "quote_ko": "그러나 이 자료는 최근 것이다. 다른 연구자들이 전구기 파킨슨병 표현형을 특정 마이크로바이옴 구성과 연결하기 시작했지만, 우리가 아는 한 알려진 유전적 연관(예: LRRK2, SNCA)이나 표현형(예: RBD, IBD)이 있는 위험군의 마이크로바이옴을 파킨슨병 진단으로 넘어갈 때까지 추적한 연구는 지금까지 없다."
+ },
+ {
+  "pair_id": "practice-018",
+  "question_id": "dev-005",
+  "question": "What do gut microbiome studies in Parkinson's disease agree and disagree on?",
+  "claim": "Studies do not converge on a single set of altered taxa; one review reports different taxa as recurring findings, while another reports a broader, partly different pattern.",
+  "pmcid": "PMC12681464",
+  "quote": "Bacterial taxa that consistently differed between PD patients and controls at baseline and 2 years later included Roseburia, Prevotella, and Bifidobacterium.",
+  "quote_context": "To assess whether alterations in the gut microbiome persist over time, a Finnish study by Aho et al. (n = 128) compared PD patients with healthy controls, as well as PD patients with stable disease vs. those with a faster disease progression. Significant differences in microbiota composition were found between patients and controls—but not between timepoints. Bacterial taxa that consistently differed between PD patients and controls at baseline and 2 years later included Roseburia, Prevotella, and Bifidobacterium. Differences in taxa associated with disease progression were inconsistent across methods and timepoints; however, there were indications of altered enterotype distribution and a lower abundance of Prevotella in patients with faster disease progression. These results suggest that gut microbiota alterations persist even after 2 years in PD patients compared to healthy individuals.",
+  "quote_span": [
+   362,
+   519
+  ],
+  "section": "Results > Alterations of the gut microbiome in correlation with clinical symptoms > Factors influencing the progression of Parkinson’s disease",
+  "title": "The role of the gut microbiome in the progression of Parkinson’s disease: a systematic review of patient cohorts",
+  "year": 2025,
+  "article_type": "review-article",
+  "claim_ko": "연구들은 변화한 균 분류군의 한 가지 묶음으로 모이지 않는다. 한 리뷰는 반복되는 결과로 다른 분류군을 보고하고, 다른 리뷰는 더 넓고 일부 다른 양상을 보고한다.",
+  "quote_ko": "기저 시점과 2년 뒤에 파킨슨병 환자와 대조군 사이에서 일관되게 차이가 난 세균 분류군에는 Roseburia, Prevotella, Bifidobacterium이 있었다."
+ },
+ {
+  "pair_id": "practice-019",
+  "question_id": "dev-003",
+  "question": "Which inflammatory markers are commonly measured in studies of major depressive disorder?",
+  "claim": "Some MDD studies also assay IL-10 and IL-18.",
+  "pmcid": "PMC9968963",
+  "quote": "Marker assays included brain-derived neurotrophic factor precursor (proBDNF), brain-derived neurotrophic factor (BDNF), hypersensitive C-reactive protein (hs-CRP), high mobility group protein 1 (HMGB1), tumor necrosis factor-α (TNF-α), interleukin 4 (IL-4), interleukin 6 (IL-6), interleukin 10 (IL-10), interleukin 18 (IL-18), and interleukin 23(IL-23).",
+  "quote_context": "5-6 ml of fasting venous blood was collected from study subjects at week 0 and week 6, blood samples were centrifuged at 3500 r/min for 10 min. The supernate was separated, extracted, and placed at -80°C for measurement. Marker assays included brain-derived neurotrophic factor precursor (proBDNF), brain-derived neurotrophic factor (BDNF), hypersensitive C-reactive protein (hs-CRP), high mobility group protein 1 (HMGB1), tumor necrosis factor-α (TNF-α), interleukin 4 (IL-4), interleukin 6 (IL-6), interleukin 10 (IL-10), interleukin 18 (IL-18), and interleukin 23(IL-23).",
+  "quote_span": [
+   221,
+   575
+  ],
+  "section": "Methods > Specimen collection, storage, and testing",
+  "title": "Association between inflammatory cytokines and symptoms of major depressive disorder in adults",
+  "year": 2023,
+  "article_type": "research-article",
+  "claim_ko": "일부 주요우울장애 연구는 IL-10과 IL-18도 측정한다.",
+  "quote_ko": "측정한 표지자는 proBDNF, BDNF, 고감도 C반응단백(hs-CRP), HMGB1, TNF-α, IL-4, IL-6, IL-10, IL-18, IL-23이었다."
+ },
+ {
+  "pair_id": "practice-020",
+  "question_id": "dev-008",
+  "question": "Which findings support the NMDA receptor hypofunction hypothesis of schizophrenia, and which do not fit it?",
+  "claim": "A SPECT imaging study found reduced hippocampal NMDA receptor binding in medication-free patients with schizophrenia compared with healthy volunteers, but not in patients receiving antipsychotics.",
+  "pmcid": "PMC7466074",
+  "quote": "An imaging study using the novel NMDA receptor single-photon emission computed tomography (SPECT) tracer, [123I]CNS-1261, found the first evidence of reduced hippocampal NMDA receptor binding in medication-free patients with schizophrenia but not in patients receiving antipsychotics compared to healthy volunteers.",
+  "quote_context": "There is an abundance of data that support the hypothesis that NMDA receptor hypofunction contributes to the pathophysiology of schizophrenia. This NMDA receptor hypofunction hypothesis was derived from clinical findings. Dissociative anesthetic agents, such as phencyclidine (PCP) and ketamine, are known to induce schizophrenic-like symptoms with positive and negative symptoms, as well as cognitive impairment, in healthy humans, and ketamine is known to worsen symptoms in patients with schizophrenia. It was demonstrated that PCP and ketamine are NMDA receptor antagonists. MK-801 (dizocilpine) was originally developed as a more refined compound, and it was considerably more potent than PCP in producing antagonist activity at NMDA receptors. However, MK-801 was not fully studied for human use, because it produced significant mental side effects during its early clinical trials as an anticonvulsant, and it appeared to have the same psychotomimetic properties as PCP in humans based on behavioral studies using a variety of species, including rhesus monkeys. Thus, it was proposed that schizophrenia could result from hypofunction of NMDA receptors. The chemical structures of memantine and other NMDA receptor antagonists are represented in Figure 1. The hypothesis of NMDA receptor hypofunction in schizophrenia is supported by findings of morphological changes in glutamatergic neuron dendrites of the cerebral cortex in patients with schizophrenia and of decreased levels of synaptophysin, which is an axon bouton marker. An imaging study using the novel NMDA receptor single-photon emission computed tomography (SPECT) tracer, [123I]CNS-1261, found the first evidence of reduced hippocampal NMDA receptor binding in medication-free patients with schizophrenia but not in patients receiving antipsychotics compared to healthy volunteers. After the finding, the NMDA receptor hypofunction was supported by 1H magnetic resonance spectroscopy and positron emission tomography/SPECT studies. Furthermore, certain genetic-association studies revealed that NMDA receptor function may involve schizophrenia risk genes, such as D-amino acid oxidase, G72, neuregulin 1, and dysbindin. Individuals with anti-NMDA receptor encephalitis, which is caused by antibodies against the extracellular epitopes on the amino-terminal domain of the GluN1 subunit, initially exhibit schizophrenia-like symptoms. The antibodies are considered to induce the internalization of postsynaptic NMDA receptor clusters, thereby causing NMDA receptor downregulation to induce the hypofunction. In animals also, some data support the hypothesis that NMDA receptor hypofunction contributes to the pathophysiology of schizophrenia. In pharmacologically induced models, treatment of animals with NMDA receptor antagonists, such as PCP, ketamine, and MK-801, leads to neurochemical, morphological, and cognitive deficits similar to those observed in schizophrenia. Studies on genetic animal models have also provided abundant data suggesting that decreased NMDA receptor activity may induce changes in the brain and behavior similar to those reported in schizophrenia.",
+  "quote_span": [
+   1536,
+   1851
+  ],
+  "section": "2. NMDA Receptor Hypofunction in Schizophrenia",
+  "title": "Is Memantine Effective as an NMDA Receptor Antagonist in Adjunctive Therapy for Schizophrenia?",
+  "year": 2020,
+  "article_type": "review-article",
+  "claim_ko": "한 SPECT 영상 연구는 건강한 지원자와 비교해 약을 먹지 않는 조현병 환자에게서 해마 NMDA 수용체 결합이 줄었지만, 항정신병약을 먹는 환자에게서는 그렇지 않음을 찾았다.",
+  "quote_ko": "새로운 NMDA 수용체 SPECT 추적자 [123I]CNS-1261을 쓴 영상 연구는 건강한 지원자와 비교해 약을 먹지 않는 조현병 환자에게서 해마 NMDA 수용체 결합이 줄었다는 첫 증거를 찾았고, 항정신병약을 먹는 환자에게서는 찾지 못했다."
+ }
+]
