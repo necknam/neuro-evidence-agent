@@ -66,3 +66,14 @@ def test_no_claims_skips_critic(tmp_path, db):  # noqa: F811
     fake = roles([[]], [], claims=())
     run(tmp_path, db, fake)
     assert "critic" not in fake.steps
+
+
+def test_c_plus_gives_the_main_question_to_every_search(tmp_path, db):  # noqa: F811
+    outs = {}
+    for agent in ("C", "C+"):
+        fake = roles([[review(0, "keep"), review(1, "revise", "is it causal?")]], [0])
+        run_one(agent, Q, cfg(subquestion_steps=1), fake, db, tmp_path)
+        outs[agent] = [t for s, t in zip(fake.steps, fake.inputs) if s == "act"]
+    assert all(Q["question"] not in t for t in outs["C"])
+    assert len(outs["C+"]) == 3 and all(Q["question"] in t for t in outs["C+"])
+    assert "s1" in outs["C+"][0] and "is it causal?" in outs["C+"][2]

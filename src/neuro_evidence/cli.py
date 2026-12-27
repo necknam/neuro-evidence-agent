@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .agents import closed_book, multi, single
 from .corpus import build, quotes, store
-from .evaluation import pairs
+from .evaluation import pairs, searches
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
 
@@ -14,7 +14,7 @@ CORPUS = Path("data/corpus")
 DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
 LABELS = Path("data/labels")
-AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run}
+AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run, "C+": multi.run_plus}
 
 
 def _load_env(path=Path(".env")) -> None:
@@ -65,6 +65,8 @@ def main(argv=None) -> None:
     t.add_argument("--split", choices=["dev", "test"], default="dev")
     t.add_argument("--per-agent", type=int, required=True)
     t.add_argument("--seed", type=int, required=True)
+    d = sub.add_parser("searches", help="검색이 질문 주제에서 벗어난 정도")
+    d.add_argument("--split", choices=["dev", "test"], default="dev")
     sub.add_parser("cost", help="지금까지 쓴 비용")
     a = p.parse_args(argv)
     cfg = tomllib.loads(Path("configs/default.toml").read_text("utf-8"))
@@ -91,6 +93,11 @@ def main(argv=None) -> None:
         blind = json.dumps(pairs.for_labeler(rows), ensure_ascii=False, indent=1)
         (out.parent / "screen.json").write_text(blind + "\n", "utf-8")
         print(f"{len(rows)}쌍: {out}")
+    elif a.cmd == "searches":
+        terms = Path(f"data/questions/{a.split}_terms.json")
+        terms = json.loads(terms.read_text("utf-8")) if terms.exists() else {}
+        for agent in ("B", "C", "C+"):
+            print(agent, searches.drift(RUNS, store.connect(DB), _questions(a.split), a.split, agent, terms))
     elif a.cmd == "run":
         _load_env()
         if not os.environ.get("OPENAI_API_KEY"):

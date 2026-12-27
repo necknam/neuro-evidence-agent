@@ -1,4 +1,7 @@
-"""방식 C: 계획 → 검색 → 검증 → 비판 → 보고. 비판이 고치라고 하면 검색으로 한 번만 돌아간다."""
+"""방식 C: 계획 → 검색 → 검증 → 비판 → 보고. 비판이 고치라고 하면 검색으로 한 번만 돌아간다.
+
+방식 C+는 하나만 다르다. 검색 담당이 작은 질문과 함께 원래 질문도 받는다.
+"""
 from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
@@ -59,7 +62,7 @@ def _numbered(claims: list[dict]) -> str:
                        for i, c in enumerate(claims))
 
 
-def build(llm, db):
+def build(llm, db, *, main_question_in_search: bool = False):
     limits = llm.cfg["limits"]
 
     def over() -> bool:
@@ -70,7 +73,8 @@ def build(llm, db):
         return {"todo": subs or [s["question"]], "kept": [], "revised": False}
 
     def search(s: State) -> State:
-        logs = [gather(llm, Evidence(db, llm.rec, limits), q, limits["subquestion_steps"])
+        about = f"\nIt is one part of this main question: {s['question']}" if main_question_in_search else ""
+        logs = [gather(llm, Evidence(db, llm.rec, limits), q + about, limits["subquestion_steps"])
                 for q in s["todo"] if not over()]
         return {"passages": "\n\n---\n\n".join(logs), "todo": []}
 
@@ -114,3 +118,7 @@ def build(llm, db):
 
 def run(llm, db, question: str) -> dict:
     return build(llm, db).invoke({"question": question})["output"]
+
+
+def run_plus(llm, db, question: str) -> dict:
+    return build(llm, db, main_question_in_search=True).invoke({"question": question})["output"]
