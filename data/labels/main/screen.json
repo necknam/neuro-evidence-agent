@@ -15,7 +15,13 @@
   "title": "Reduced Brain Iron is Associated with Striatal Hyperdopaminergia in Schizophrenia and Unrelated to Neuromelanin and Myelin Imaging Measures: A Quantitative Susceptibility Mapping MRI and PET Study",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "조현병 환자의 중뇌 도파민 부위(흑질과 배쪽 피개 영역)의 철분 수준은 건강한 사람보다 높은가, 낮은가?"
+  "question_ko": "조현병 환자의 중뇌 도파민 부위(흑질과 배쪽 피개 영역)의 철분 수준은 건강한 사람보다 높은가, 낮은가?",
+  "claim_ko": "철에 민감한 MRI 결과는 조현병이 있는 사람의 흑질 철 수준이 건강한 대조군보다 낮음을 나타낸다.",
+  "context_ko": [
+   "신경멜라닌[흑질에 쌓이는 검은 색소]에 철이 많이 결합할수록 신경멜라닌 MRI 신호가 강해지므로, 조현병에서 신경멜라닌 MRI 대비값(NM-CNR)이 높은 것은 철이 많거나, 신경멜라닌이 많거나, 둘 다 많다는 뜻일 수 있다. 철은 도파민과 신경멜라닌의 합성에 모두 꼭 필요한 보조 인자이다. 따라서 조현병에서 철 수준이 높다면, 신경멜라닌 생성을 직접 촉진하고 도파민을 늘려 간접적으로도 증폭함으로써 높은 NM-CNR을 설명할 수도 있다. 그러나 증거는 낮은 철 수준을 조현병과 연결한다. 구체적으로, 조현병이 있는 사람과 나중에 자녀에게 조현병이 생긴 임신부에서 낮은 혈중 철이 보고되었다.",
+   "또한 초기 조현병을 대상으로 철에 민감한 MRI를 쓴 연구들은 조각핵과 흑질-배쪽 피개 영역(SN-VTA)의 철 신호가 대조군보다 낮다는 것을 보여 주었다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-002",
@@ -33,7 +39,13 @@
   "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "생리적 온도와 pH 7.4에서 24시간 배양한 이 연구의 조건에서, ApoE4는 필라멘트를 형성한 반면 ApoE2와 ApoE3는 녹아 있는 상태와 공 모양을 유지했다.",
+  "context_ko": [
+   "분광학 방법으로 측정한 ApoE4의 안정성 저하는, 비록 고온이나 변성 조건 같은 극단적인 조건에서 나타난 것이지만, ApoE4가 실 모양(필라멘트) 구조로 중합하는 경향과 관련이 있을 수 있다.",
+   "우리는 여기서 ApoE4가 생리적 온도와 pH 7.4에서 단 24시간 배양한 뒤 필라멘트 구조를 형성하는 반면, ApoE2와 ApoE3는 같은 조건에서 녹아 있는 상태와 공 모양을 유지함을 보였다.",
+   "투과전자현미경(TEM)에서 ApoE4 필라멘트는 중합체 모양(실에 꿴 구슬 모양)으로 보이며, 작은 공 모양에서 작고 길쭉한 원섬유로, 마지막으로 지름이 똑같은 원섬유로 이어지는 분명한 단계적 조립이 있다. 원편광 이색성(CD) 측정에서는 배양 후에도 ApoE4 섬유가 알파나선 이차 구조를 유지했다. 전체 시료의 CD는 배양 전 ApoE4와 거의 같다. 알파나선 신호가 녹아 있는 미조립 단백질에서 나오는지 확인하기 위해, 침전시킨 시료의 CD를 조사했다. 침전물과 상층액 모두 알파나선 함량이 높은 스펙트럼을 보인다. 또한 상층액의 스펙트럼 세기는 매우 낮아, ApoE4 단백질의 대부분이 섬유가 든 침전물에 있음을 시사한다. 이 결과는 Hatters 등이 이전에 기술한 알파나선에서 베타시트로의 작은 전환과 대비된다. ThT 형광 분석에서는 시간에 따라 483nm의 세기가 증가하여, 이 화학적 회전자로 원섬유 형성 과정을 추적할 수 있음을 보여 준다. ThT는 아밀로이드 원섬유 형성을 보는 형광 탐침으로 잘 알려져 있지만, 베타시트 구조에만 특이적으로 반응하지는 않는 분자 회전자이다. 아밀로이드 결합 연구들은 ThT가 티로신 사다리를 포함한 방향족기와 결합할 수 있음을 밝혔다. 형광 세기는 여러 중합체 분자가 있거나 점성이 있는 용액에서도 증가할 수 있다. 또한 ThT는 교차 알파 섬유 분자가 있을 때도 형광을 내므로, 그 형광이 베타시트 구조에 의존하지 않음을 알 수 있다."
+  ]
  },
  {
   "pair_id": "main-003",
@@ -51,7 +63,13 @@
   "title": "Mitochondrial DNA damage as a potential biomarker of LRRK2 kinase activity in LRRK2 Parkinson’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?"
+  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?",
+  "claim_ko": "혈액에서 얻은 면역세포의 mtDNA[미토콘드리아 DNA] 손상 증가는 LRRK2 키나아제 활성의 대리 지표로 제안되었다.",
+  "context_ko": [
+   "LRRK2(류신 풍부 반복 키나아제 2)는 파킨슨병(PD) 치료의 유망한 표적이며, LRRK2 키나아제 억제제는 현재 초기 임상시험에서 시험되고 있다. 성공 가능성을 최대한 높이려면 바이오마커의 안내를 받아 임상시험에 들어가는 것이 핵심이다. LRRK2 인산화와 LRRK2의 기질인 Rab10의 인산화가, LRRK2 키나아제 억제에서 약이 표적에 작용했는지 보는 바이오마커로 제안되어 왔다. 그러나 생물학적 반응이 일어났음을 보여 줄 약력학적 바이오마커는 없다. 우리는 이전에 LRRK2 G2019S 돌연변이가 미토콘드리아 DNA(mtDNA) 손상을 일으키며, 이것이 LRRK2 키나아제 활성에 의존한다는 것을 발견했다.",
+   "여기서 우리는 mtDNA 손상 측정이 LRRK2 키나아제 활성의 \"대리 지표\"이며, 결과적으로 키나아제 억제제 활성의 대리 지표일 가능성을 탐색했다.",
+   "LRRK2 G2019S 돌연변이가 있는 파킨슨병 환자에게서 얻은 면역세포에서는 대조군에 비해 미토콘드리아 DNA 손상이 뚜렷하게 증가했다. 여러 종류의 LRRK2 키나아제 억제제로 처리한 뒤, mtDNA 손상이 건강한 대조군 수준으로 완전히 되돌아오는 것이 관찰되었고, 이는 LRRK2 탈인산화 측정값과 상관이 있었다. 종합하면, mtDNA 손상 수준의 평가는 달라진 키나아제 활성을 민감하게 재는 척도가 될 수 있고, 임상 연구에서 LRRK2 키나아제 조절의 더 폭넓은 정보를 제공할 수 있다."
+  ]
  },
  {
   "pair_id": "main-004",
@@ -69,7 +87,13 @@
   "title": "Volumetric changes in subcortical structures following repeated ketamine treatment in patients with major depressive disorder: a longitudinal analysis",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?"
+  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?",
+  "claim_ko": "보고된 케타민 후 해마 부피 증가는, 이름이 언급된 여러 세부 영역의 증가와 함께, 구체적으로 오른쪽 해마 영역에서 나타났다. 이 문단은 양쪽 해마 전체 부피의 증가를 보고하지 않는다.",
+  "context_ko": [
+   "주요우울장애(MDD) 환자에서 양쪽 해마 부피가 감소한 것은, 우울증과 관련된 해마 위축에 대한 전임상 및 임상 연구 결과 대부분을 재현한 것이다.",
+   "케타민을 여섯 번 주입한 뒤, 오른쪽 해마 영역, 왼쪽 CA4 몸통, 왼쪽 GC-ML-DG 몸통, 오른쪽 CA4 머리, 오른쪽 ML 머리의 부피 증가가 관찰되었다.",
+   "왼쪽 CA1 몸통, 왼쪽 해마이행부(Sub) 머리와 몸통, 오른쪽 GC-ML-DG 몸통에서는 경향 수준의 효과가 관찰되었다. 이번 결과는 케타민 주입 후 관해에 이른 환자에서 해마 부피 증가가 관찰된 임상 연구의 결과와 일치하지만, 그 연구는 부피 증가가 왼쪽에 국한되었다고 보고했다. 동물 연구에서도 케타민 1회 주사가 투여 24시간 뒤 FSL 쥐에서 해마 CA1과 GCL 영역의 부피를 늘리고, FSL 쥐에서 줄어든 과립세포 수를 되돌릴 수 있음을 발견했다. 이러한 결과는 케타민이 유도하는 빠른 해마 구조 가소성이 빠른 항우울 작용의 바탕이 되는 기전일 가능성을 뒷받침한다. 마찬가지로 항우울제 치료나 전기경련요법 같은 다른 우울증 치료도 해마 구조 가소성을 높일 수 있다. 또한 기능적 MRI를 이용해, 케타민 주사 후 정서 자극에 대한 편도체-해마의 기능적 연결성이 감소함을 보인 연구에서도 관련 결과가 보고되었다."
+  ]
  },
  {
   "pair_id": "main-005",
@@ -87,7 +111,13 @@
   "title": "Infiltrating peripheral monocyte TREM-1 mediates dopaminergic neuron injury in substantia nigra of Parkinson’s disease model mice",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?"
+  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?",
+  "claim_ko": "MPTP 모델 쥐에서 TREM-1을 차단하는 펩타이드 LP17의 투여는 도파민 신경세포 소실을 약화했다.",
+  "context_ko": [
+   "TREM-1이 유도된다는 것은, TREM-1을 전신에서 표적으로 삼으면 말초 면역 반응을 완화하고 MPTP[도파민 신경을 해치는 독성 물질]의 독성을 줄일 수 있음을 시사했다. 이에 따라 우리는 TREM-1 억제제인 미끼 펩타이드 LP17(그림 6a)이 TREM-1의 면역 증폭을 약화하는지 시험했다. LP17 차단 펩타이드는 막에 결합한 TREM-1이 본래의 리간드와 결합하는 것을 경쟁적으로 막는 길항제로 확인되었다. 이전 연구는 시험관에서 LP17로 처리한 사람 단핵구에서 LPS가 유도하는 염증성 사이토카인 증가가 약해짐을 보여, LP17이 세포의 TREM-1을 차단할 수 있음을 나타냈다. 추가 연구들은 생체 내 LP17 투여가 패혈증, 염증성 장 질환, 암의 결과를 개선함을 시사했다. 먼저 우리는 파킨슨병 모델 쥐의 흑질 치밀부(SNpc)로 단핵구가 이동하는 데 LP17이 미치는 영향을 조사했다. MPTP 주사 기간에 LP17을 투여하면 뇌에 침투한 단핵구/대식세포(Mo/MΦ)의 수가 줄어드는 것을 발견했다(그림 6b, c; 보충 그림 S7b). LP17을 투여한 쥐에서는 TREM-1 발현이 뚜렷하게 감소했다(그림 6d–h). 위 결과와 일치하게, 모든 군에서 웨스턴 블롯(WB)과 qRT-PCR로 염증성 사이토카인 발현을 측정했고, LP17 투여 쥐에서는 MPTP가 유도한 IL-1β, IL-6, TNF-α 방출이 부분적으로 억제되었다(그림 6i–k).",
+   "우리 연구는 LP17 투여가 선조체 도파민 수준을 높이고(그림 6l), MPTP가 유도한 도파민 신경세포 소실(그림 6m, n)과 운동 기능 이상(그림 6o–r)을 약화함도 밝혔다.",
+   "합성 펩타이드 LP17로 TREM-1을 약리학적으로 차단한 뒤, SNpc의 염증 반응과 도파민 신경세포 손상이 상당히 완화되었다. LP17은 이전에 기술된 것과 비슷하게 코 안으로 투여했다. LP17은 이전 방법에 따라 로다민으로 표지했다. 우리는 코 안으로 투여한 LP17이 뇌에 들어갈 수 있음을 보였다(보충 그림 S8a). 또한 SNpc의 LP17 수준을 HPLC로 측정했다(보충 그림 S8b). 우리는 LP17이 뇌에서 유효한 치료 농도에 도달했고 TREM-1 발현이 효과적으로 억제되었다고 본다. 코 안 투여는 혈액뇌장벽(BBB)을 우회하여 여러 화학물질이나 펩타이드를 뇌로 빠르게 보내는 효율적이고 비침습적인 방법으로, 임상 적용에 가치가 있다. LP17의 보호 효과가 MPTP 대사의 변화 때문일 가능성을 배제하기 위해 HPLC로 MPP+ 농도를 측정했고, LP17의 코 안 투여가 선조체에서 MPTP의 대사물인 MPP+의 농도에 영향을 주지 않음을 발견했다(보충 그림 S9)."
+  ]
  },
  {
   "pair_id": "main-006",
@@ -105,7 +135,13 @@
   "title": "CSF markers of vascular injury correlate with tau and cognitive decline in early Alzheimer's disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?"
+  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?",
+  "claim_ko": "뇌척수액 ICAM-1, VCAM-1, PlGF는 대뇌피질이 얇아지는 것 및 인지 저하와 관련된 내피세포 손상 지표로 기술된다. 이 문단은 각각이 AD[알츠하이머병]에서 더 높다고 명시하지 않는다.",
+  "context_ko": [
+   "뇌혈관 기능 이상, 알츠하이머병 신경병리 변화(ADNC), 인지 저하 사이의 시간적 관계는 여전히 불분명하다. 임상치매척도(CDR)가 0.5인 초기 단계 알츠하이머병(AD)에서, Aβ[아밀로이드 베타]와 타우 병리와 무관하게 해마의 혈액뇌장벽 누출이 보고되었다.",
+   "세포간 부착 분자 1(ICAM-1), 혈관세포 부착 분자 1(VCAM-1), 태반성장인자(PlGF) 같은 내피세포[혈관 안쪽 세포] 손상 지표의 뇌척수액(CSF) 수준은 대뇌피질이 얇아지는 것 및 인지 저하와 강한 상관이 있었고, 이 관계는 PET에서 Aβ 양성(Aβ+)인 참가자에서 더 뚜렷했다.",
+   "주로 뇌 안의 내피세포에서 나오는 뇌척수액 안지오텐신 전환효소-1(ACE-1)은 AD에서 높았다. 허리에서 뽑은 뇌척수액에서, 손상된 혈관주위세포에서 나오는 가용성 혈소판유래성장인자 수용체 베타(sPDGFRβ)의 수준은 AD에서 더 높았고 뇌척수액 타우 수준과 강한 상관이 있었다. 뇌척수액 sPDGFRβ는 치매가 생기기 전에 증가했으며, 특히 진행성 경도인지장애(MCI)가 있는 사람에서 그러했고, 이후의 간이정신상태검사(MMSE) 점수 변화와 상관이 있었다. 뇌척수액 sPDGFRβ는 Qalb와 조영증강 MRI로 평가한 혈액뇌장벽 누출 지표, 그리고 신경염증 및 신경세포 손상 지표와도 상관이 있었다. 혈관 불안정성과 관련된 ANGPT/TIE 신호 경로의 미끼 작용제인 안지오포이에틴-2(ANGPT2)의 뇌척수액 수준은 MCI에서 높은 것으로 나타났으며, 뇌척수액 인산화 타우(p-tau) 수준, 그리고 혈액뇌장벽 누출, 신경염증, 신경세포 손상 지표와 강한 상관이 있었다."
+  ]
  },
  {
   "pair_id": "main-007",
@@ -123,7 +159,13 @@
   "title": "Infiltrating peripheral monocyte TREM-1 mediates dopaminergic neuron injury in substantia nigra of Parkinson’s disease model mice",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?"
+  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?",
+  "claim_ko": "인용한 증거는 쥐 모델에서 나온 것이며, TREM-1 차단이 파킨슨병이 있는 사람에게 안전하거나 효과가 있음을 입증하지 않는다.",
+  "context_ko": [
+   "신경염증은 파킨슨병(PD) 발병의 핵심 요인이다. 중추신경계(CNS)의 활성화된 미세아교세포와 말초 면역세포의 침투는 도파민 신경세포 소실에 기여한다. 그러나 PD에서 말초 면역 반응, 특히 골수계 세포에 발현되는 촉발 수용체-1(TREM-1)의 역할은 여전히 불분명하다.",
+   "MPTP로 유도한 PD 쥐 모델을 이용해, 흑질 치밀부(SNpc)의 TREM-1 발현과 단핵구 침투를 조사했다.",
+   "우리는 MPTP가 말초 단핵구를 증가시키며, 말초 단핵구를 제거하면 SNpc에서 MPTP의 신경독성으로부터 보호됨을 발견했다. 유전적 방법과 약리학적 방법 모두에서, TREM-1 억제는 단핵구 침투를 줄이고 신경염증을 완화하며 도파민 신경세포를 보존하여 운동 기능을 개선했다. 또한 PD 모델 쥐에서 얻은 TREM-1 발현 단핵구를 아무 처치도 받지 않은 쥐에 옮겨 넣자 신경세포 손상과 운동 장애가 유발되었다. 이러한 결과는 PD 진행에서 말초 단핵구와 TREM-1의 결정적인 역할을 강조하며, TREM-1을 표적으로 하는 것이 PD의 도파민 신경퇴행과 운동 기능 이상을 막는 유망한 치료 접근이 될 수 있음을 시사한다."
+  ]
  },
  {
   "pair_id": "main-008",
@@ -141,7 +183,13 @@
   "title": "The Improvement Effects of Virtual Reality-Assisted Exercise Training on Motor and Psychiatric Symptoms in Patients With Parkinson’s Disease: A Meta-Analysis of Randomized Controlled Trials",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "이 메타분석은 VR 훈련이 MoCA 점수를 유의하게 개선했다고 보고한다.",
+  "context_ko": [
+   "",
+   "가상현실(VR) 훈련은 MoCA[인지 검사] 점수를 유의하게 개선한 반면(평균차 MD = 1.94), MMSE[전반 인지 검사]에서는 유의한 효과가 관찰되지 않았다.",
+   "이 차이는 두 도구의 민감도가 다르기 때문일 수 있다. MoCA는 특히 실행 기능과 주의력 같은 영역에서 PD 관련 경도인지장애에 더 민감한 반면, MMSE는 전반적 인지와 기억에 비중을 두어 PD 환자의 인지 변화에 덜 민감할 수 있다. 또한 MMSE 자료를 보고한 연구는 세 편뿐이어서, 작은 표본이 거짓 음성 결과에 기여했을 수 있다. VR이 인지를 향상하는 기전으로는, 다감각 자극을 통한 전두엽의 보상적 활성 감소와 인지 효율 향상, 그리고 VR 훈련 중 경험하는 몰입감이 주의력과 기억을 높여 전반적 인지 기능에 긍정적 영향을 주는 것이 있을 수 있다. 추가로, VR 훈련은 ABC 점수를 유의하게 개선하여(MD = 12.03, 95% CI: 1.95~22.11) 균형 자신감이 높아졌음을 나타냈으며, 이는 낙상 공포를 줄이고 활동 참여 의지를 높이는 데 실질적 의미가 있을 수 있다."
+  ]
  },
  {
   "pair_id": "main-009",
@@ -159,7 +207,13 @@
   "title": "Efficacy and safety of repetitive transcranial magnetic stimulation for major depressive disorder in Chinese patients: A systematic review and meta-analysis",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "중국인 집단을 다룬 한 리뷰는 청소년과 젊은 성인에서의 효능과 중년 및 노년 집단에서 유지된 효능을 보고하면서, 나이와 관련된 변화 때문에 자극 조건의 최적화가 필요할 수 있다고 언급한다.",
+  "context_ko": [
+   "효능은 주요 인구 집단 전반으로 의미 있게 확장되었다.",
+   "청소년과 젊은 성인(중국에서 우울증 유병률이 증가하는 집단)에서는 간헐적 세타 버스트 자극(iTBS)이 특히 유망한 관해율을 보였다(OR = 2.68). 청소년에게 승인된 치료 선택지가 제한적이고 항우울제의 안전성 우려가 있다는 점에서 이는 임상적으로 중요하다.",
+   "중년과 노년 집단에서도 효능이 유지된 것은 전 생애에 걸친 임상적 유용성을 더욱 뒷받침하지만, 나이와 관련된 신경해부학적 변화 때문에 자극 조건의 최적화가 필요할 수 있다. 포함된 연구 대부분이 치료 저항성 우울증만을 다룬 것은 아니지만, 상당한 반응률과 관해율은 어려운 사례에서도 의미 있는 유용성을 시사하며, 이는 TMS 후 전전두엽 미오이노시톨의 정상화가 임상적 개선과 상관이 있다는 Zheng 등의 관찰 같은 신경생물학적 결과로 뒷받침된다."
+  ]
  },
  {
   "pair_id": "main-010",
@@ -177,7 +231,13 @@
   "title": "Diagnostic Accuracy of a Plasma Phosphorylated Tau 217 Immunoassay for Alzheimer Disease Pathology",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?"
+  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?",
+  "claim_ko": "혈장 p-tau217은 비정상 타우 병리를 예측하는 데 높은 정확도를 보였으며, AUC는 TRIAD에서 0.95, WRAP에서 0.93이었다.",
+  "context_ko": [
+   "",
+   "혈장 p-tau217은 TRIAD(AUC 0.95; 95% CI 0.92-0.97)와 WRAP(AUC 0.93; 95% CI 0.84-0.98)에서 비정상 타우를 예측하는 데에도 높은 정확도를 보였다(그림 2B).",
+   "SPIN에서 p-tau217은 비정상 뇌척수액 p-tau181에 대해 높은 정확도를 보였다(AUC 0.97; 95% CI 0.94-0.99). 고무적이게도, p-tau217은 아밀로이드 양성 참가자 중에서 비정상 타우 PET 신호를 식별할 수 있었다(A+T− 대 A+T+). TRIAD에서는 AUC 0.87(95% CI 0.81-0.93), WRAP에서는 AUC 0.90(95% CI 0.85-0.95)이었다(그림 2C). 또한 TRIAD에서 타우 PET로 정한 브라크 단계가 올라갈수록 혈장 p-tau217이 점차 증가하는 것을 관찰했다(보충자료 1의 eFigure 4와 eTable 3)."
+  ]
  },
  {
   "pair_id": "main-011",
@@ -195,7 +255,13 @@
   "title": "Creatine and taurine mixtures alleviate depressive-like behaviour in Drosophila melanogaster and mice via regulating Akt and ERK/BDNF pathways",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "크레아틴과 타우린 보충제로 사람의 우울증을 치료할 수 있는가?"
+  "question_ko": "크레아틴과 타우린 보충제로 사람의 우울증을 치료할 수 있는가?",
+  "claim_ko": "크레아틴-타우린 혼합물은 초파리와 쥐에서 시험되었으며, 여기 기술된 사람 우울증 시험에서 시험된 것이 아니다.",
+  "context_ko": [
+   "이 연구에서 우리는 항우울 효과가 있는 크레아틴(CRE)과 타우린(TAU)의 활성을 조사하고 작용 기전을 확인했다. 먼저, 진동 스트레스를 준 초파리 실험을 통해 각각 단독으로 쓸 때보다 상승 효과가 큰 CRE와 TAU의 최적 조합 비율을 선정했다.",
+   "그다음 만성 경도 스트레스(CMS)를 유도한 BALB/c 쥐에 CRE, TAU, CRE/TAU 혼합물을 투여하고, 행동 분석과 바이오마커 분석으로 항우울 효과와 기전을 평가했다.",
+   "이 결과는 우울증 개선에서 CRE/TAU 혼합물의 효과에 대한 통찰을 제공할 것이다."
+  ]
  },
  {
   "pair_id": "main-012",
@@ -213,7 +279,13 @@
   "title": "The motor prodromes of parkinson’s disease: from bedside observation to large-scale application",
   "year": 2019,
   "article_type": "review-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "우울증은 이후의 파킨슨병과 관련된 초기 비운동 징후일 수 있다.",
+  "context_ko": [
+   "파킨슨병을 일으키는 병리 과정이 임상 진단을 받기 몇 년 전에 시작된다는 충분한 증거가 있다.",
+   "지난 15년 동안 일부 환자에게 전구기[진단 전 초기 증상이 나타나는 시기]가 존재한다는 데 많은 관심이 있었으며, 특히 후각 저하, 렘수면 장애, 우울증, 변비 같은 비운동 증상에 초점이 맞춰졌다.",
+   "파킨슨병의 진단 기준이 운동완만[움직임이 느려짐]의 존재에 달려 있다는 점을 고려하면, 진단 전 단서로서 미세한 운동 기능 이상의 가능성에 대한 연구가 훨씬 적었다는 것은 다소 놀랍다. 이 리뷰는 초기 운동 특징에 초점을 맞추고, 이를 발견하고 측정하는 방법에 대해 몇 가지 조언을 제공한다."
+  ]
  },
  {
   "pair_id": "main-013",
@@ -231,7 +303,13 @@
   "title": "Brain-derived neurotrophic factor serum levels following ketamine and esketamine intervention for treatment-resistant depression: secondary analysis from a randomized trial",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?"
+  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?",
+  "claim_ko": "이 연구는 케타민 또는 에스케타민 중재 후 세 측정 시점에 걸쳐 BDNF 수준의 유의한 변화가 없다고 보고했다.",
+  "context_ko": [
+   "각 시점에서 중재군의 BDNF 평균값은 표 2에서 확인할 수 있다.",
+   "우리는 세 측정 시점에 걸쳐 BDNF의 유의한 변화가 없음을 발견했다(F2, 94 = 0.536, p = 0.587, 부분 η2 = 0.011).",
+   "중재군 간 BDNF 수준에도 유의한 차이가 없었고(F1, 47 = 2.118, p = 0.152, 부분 η2 = 0.043), 시간과 중재군 사이에 유의한 상호작용도 없었다(F2, 94 = 0.260, p = 0.771, 부분 η2 = 0.006)(그림 2B)."
+  ]
  },
  {
   "pair_id": "main-014",
@@ -249,7 +327,13 @@
   "title": "Physical activity as a protective factor for dementia and Alzheimer’s disease: systematic review, meta-analysis and quality assessment of cohort and case–control studies",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "2022년 리뷰에서 더 긴 추적을 고려한 분석에서도 이 관련성은 유지되었지만, 증거는 여전히 관찰 연구에 기반한다.",
+  "context_ko": [
+   "",
+   "신체 활동(PA)은 더 긴 추적 관찰에서도 모든 원인 치매와 알츠하이머병의 낮은 발생률과 관련이 있었으며, 이는 역인과[치매가 먼저 활동을 줄이는 것]의 영향을 줄인 뒤에도 PA가 바꿀 수 있는 보호적 생활 요인임을 뒷받침한다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-015",
@@ -267,7 +351,13 @@
   "title": "Pathways to schizophrenia: Divergent effects of childhood trauma and polygenic risk on cognition and subcortical dynamics",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?"
+  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?",
+  "claim_ko": "이 표본에서 연구자들은 더 높은 다유전자 위험이 더 많은 아동기 외상 노출과 관련된다는 것을 발견하지 못했다.",
+  "context_ko": [
+   "우리는 시상하부-뇌하수체-부신(HPA) 축의 조절 이상을 일으키고 정신증 위험에 영향을 줄 수 있는 여러 유형의 환경 스트레스(예: 학업 실패, 관계 단절)를 측정하지 않았다. 이렇게 관찰되지 않은 역경은 유전적 소인이 있는 사람에게 더 흔할 수 있으며, 이전 연구들에서 도파민계의 조절 이상, 특히 양성 증상 발생과 관련된 연합 선조체의 조절 이상과 연관되었다. 따라서 CTQ[아동기 외상 설문]로 포착되지 않은 환경적 역경이 PRS[다유전자 위험 점수]가 낮은 일부 환자의 조현병 위험과도 관련이 있을 수 있다.",
+   "그럼에도 우리 표본에서 높은 PRS는 아동기 외상에 더 많이 노출되는 것과 관련이 없었다.",
+   "CTQ와 PRS가 인지 및 피질하 역동과 서로 다르게 연관된다는 점과 함께 보면, 이 양상은 부분적으로 구별되는 기전 경로의 가능성을 뒷받침할 수 있다(그림 1의 아래 패널)."
+  ]
  },
  {
   "pair_id": "main-016",
@@ -285,7 +375,13 @@
   "title": "P2X7R antagonists in chronic stress-based depression models: a review",
   "year": 2021,
   "article_type": "review-article",
-  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?"
+  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?",
+  "claim_ko": "한 리뷰는 3주에서 9주 동안 예측할 수 없는 만성 경도 스트레스 또는 만성 스트레스에 노출된 수컷 생쥐 또는 쥐(rat)에서 P2X7 수용체 길항제를 시험한 전임상 연구 네 편을 확인했다.",
+  "context_ko": [
+   "우울증은 전 세계 약 3억 2천만 명에게 영향을 준다. 점점 늘어나는 증거는 면역계가 심리사회적 스트레스와 우울증의 신경생물학적·행동적 특징을 잇는 핵심 접점이라고 제안한다. 많은 연구가 P2X7 수용체(P2X7R)를 통한 퓨린 신호가 우울증 발생에 매우 중요함을 확인했지만, 만성 스트레스 기반 우울증 모델에서 P2X7R 길항제를 평가한 연구는 소수에 불과하다. 이 리뷰는 그 결과를 요약하고 방법론을 분석한다.",
+   "이용 가능한 네 편의 연구는 수컷 생쥐 또는 쥐(rat)에서 3주에서 9주간의 예측할 수 없는 만성 경도 스트레스 또는 예측할 수 없는 만성 스트레스를 사용했다.",
+   "스트레스 방식의 구성은 중간 정도로 달랐으며, 자극은 심리사회적이라기보다 주로 정신물리적이었다. 행동 검사는 스트레스를 가한 마지막 주 또는 그 이후에 수행되었고, 우울증 유사 행동, 면역 변화(NLRP3 조립, 인터루킨-1β 증가, 미세아교세포 활성화), 신경가소성 손상이 나타났다. 각 스트레스 방식의 후반부에 P2X7R 길항제(Brilliant Blue G, A-438079, A-804598)를 투여했다. 연구마다 길항제의 용량과 투여 시기가 달랐다. 그럼에도 모든 처치가 스트레스로 유발된 신경생물학적 변화와 우울증 유사 행동을 약화했다. 현재의 증거는 만성 스트레스와 우울증에서 P2X7R 신호의 중요성을 뒷받침한다. 그러나 실험 편향을 최소화하고 자료의 범위를 넓히려면 연구 계획과 보고의 개선이 필요하다. 이를 위해 우리는 연구 영역 기준(RDoC)과 STRANGE 틀을 따를 것을 제안한다."
+  ]
  },
  {
   "pair_id": "main-017",
@@ -303,7 +399,13 @@
   "title": "The effect of AUT00206, a Kv3 potassium channel modulator, on dopamine synthesis capacity and the reliability of [18F]-FDOPA imaging in schizophrenia",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?"
+  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?",
+  "claim_ko": "AUT00206은 조현병 환자의 도파민 합성 능력에 전반적인 효과가 없었다.",
+  "context_ko": [
+   "",
+   "우리의 예측과 달리, AUT00206은 도파민(DA) 합성 능력에 전반적인 효과가 없었지만, DA 합성 능력의 감소와 증상 개선 사이에는 직접적인 관계가 있었다.",
+   "이 결과는 조현병 치료를 위한 Kv3.1/Kv3.2 칼륨 통로 조절제 AUT00206의 가능성에 대한 추가 연구를 뒷받침한다. 조현병 환자에서 [18F]-FDOPA PET 영상의 검사-재검사 신뢰도는 선조체의 모든 기능적 세부 영역에서 매우 좋다."
+  ]
  },
  {
   "pair_id": "main-018",
@@ -321,7 +423,13 @@
   "title": "The prodromes of Parkinson's disease",
   "year": 2018,
   "article_type": "research-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "그렇다. 출처는 사람들이 흔히 파킨슨병 진단을 받기 몇 년 전에 후각을 잃었다고 보고한다고 서술한다.",
+  "context_ko": [
+   "",
+   "환자들은 흔히 PD 진단을 받기 몇 년 전에 후각을 잃었다고 보고하며(Haehner, Hummel, & Reichmann, 2009), 후각 상실이 PD의 전구 특징이라는 상당한 증거가 있다.",
+   "일차 친족 중 PD 환자가 있고 신경심리 장애나 후각 장애를 진단받지 않은 361명을 대상으로 한 연구에서, 후각이 손상된 사람(나이대와 성별에 따른 Z점수 하위 10%로 정의)은 2년 추적 후 PD가 생길 위험이 높았다. 후각저하군은 후각이 정상인 사람에 비해 [123I]β-CIT SPECT가 비정상인 비율도 높았다(Ponsen et al., 2004). 건강·노화·신체구성 연구에서는 간이 후각 식별 검사(BSIT)로 측정한 나쁜 후각이 PD 발병을 예측했으며, 평균 9.8년 추적에서 성별과 인종을 보정했을 때 최하위 삼분위(12개 중 8개 이하 정답)의 위험비는 최상위 삼분위(12개 중 11개 이상 정답)에 비해 4.8이었다(Chen et al., 2017). 호놀룰루-아시아 노화 연구에서는 후각 상실(역시 BSIT로 검사, 더 낮은 기준인 12개 중 5개 이하 정답)이, 나이와 PD 위험에 영향을 주는 다른 요인(흡연, 커피 섭취, 변비)을 보정했을 때 4년 추적에서 PD 위험이 5배 높은 것과 관련이 있었다(Ross et al., 2008). 흥미롭게도, 이렇게 높은 위험은 4년이 넘도록 PD로 전환되지 않은 추적에서는 나타나지 않았다. 이는 파킨슨병 전구 증상의 일부인 후각 상실이 PD가 나타나기 전 4년 이내에만 생길 수 있다는 가능성을 제기한다."
+  ]
  },
  {
   "pair_id": "main-019",
@@ -339,7 +447,13 @@
   "title": "Default Mode Network Connectivity and Social Dysfunction in Major Depressive Disorder",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?"
+  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?",
+  "claim_ko": "한 MDD 표본에서 더 큰 사회적 기능 이상은 줄어든 DMN 연결성, 특히 앞쪽 내측 전전두피질과 뒤쪽 위이마이랑의 연결성 감소와 관련이 있었다.",
+  "context_ko": [
+   "이번 연구는 주요우울장애(MDD) 환자에서 사회적 기능 이상(외로움, 스스로 느끼는 장애, 작은 사회 관계망을 합친 지표로 정의)과 DMN[쉴 때 활동하는 뇌 연결망] 전체 연결성의 관계를 탐색했다.",
+   "분석 결과는 MDD 환자의 더 큰 사회적 기능 이상을 줄어든 DMN 연결성, 구체적으로 앞쪽 내측 전전두피질(rmPFC)과 뒤쪽 위이마이랑(pSFG)의 연결성 감소와 조심스럽게 연결했다.",
+   "이 예비 결과는 DMN 연결 변화가 MDD의 사회적 기능 이상과 관련이 있을 가능성을 짚어 주며, 그 바탕의 신경생물학에 대한 이해를 높일 수 있다."
+  ]
  },
  {
   "pair_id": "main-020",
@@ -357,7 +471,13 @@
   "title": "The Improvement Effects of Virtual Reality-Assisted Exercise Training on Motor and Psychiatric Symptoms in Patients With Parkinson’s Disease: A Meta-Analysis of Randomized Controlled Trials",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "이 VR 메타분석은 개선을 단기적인 것으로 규정했고, 장기 효과는 아직 알려져 있지 않다고 말했다.",
+  "context_ko": [
+   "VR 보조 운동 훈련은 PD 환자의 종합적 운동 기능, 특정 인지, 우울한 기분을 효과적으로 개선한다. 치료 효과는 장비의 몰입 수준과 중재 기간의 영향을 받을 수 있다.",
+   "VR은 단기적인 개선을 가져오지만, 장기 효과는 아직 알려져 있지 않다.",
+   "VR은 유망한 보조 치료가 될 수 있다. 그러나 일상적으로 임상에서 권고하려면 연장된 추적 연구의 추가 증거가 필요하다. 몰입 수준이 다른 VR 중재의 장기 효과를 밝히려면 추적 기간이 긴 고품질 무작위 대조 시험(RCT)이 여전히 필요하다."
+  ]
  },
  {
   "pair_id": "main-021",
@@ -375,7 +495,13 @@
   "title": "Depression history modulates effects of subthalamic nucleus topography on neuropsychological outcomes of deep brain stimulation for Parkinson’s disease",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "파킨슨병에서 시상하핵 뇌심부자극술은 생각 능력과 기억에 도움이 되는가, 해가 되는가?"
+  "question_ko": "파킨슨병에서 시상하핵 뇌심부자극술은 생각 능력과 기억에 도움이 되는가, 해가 되는가?",
+  "claim_ko": "한 코호트에서 수술 후 검사는 실행 기능 검사 두 가지와 언어 검사 두 가지에서 통계적으로 유의하지만 임상적으로는 경미한 저하를 발견했다.",
+  "context_ko": [
+   "다음으로, 코호트에서 수술 후 신경심리검사(NPT) 수행 변화를 비교했다(표 S2).",
+   "실행 기능 검사 두 가지(선로 잇기 검사 B, 스트룹 유사 검사)와 언어 검사 두 가지(F-A-S, RBANS 의미 유창성)에서 통계적으로 유의하지만 임상적으로는 경미한(1 표준편차 미만) 저하가 나타났다.",
+   "이 분석을 하위 집단별로 반복했을 때, 우울증 병력이 있는 환자와 불안 병력이 있는 환자에서 각각 유의한 변화가 하나씩 발견되었다. 환시(VH) 병력이 있는 환자는 네 가지 검사에서 유의한 저하를 보였다."
+  ]
  },
  {
   "pair_id": "main-022",
@@ -393,7 +519,13 @@
   "title": "Physical activity in preclinical Alzheimer disease: current evidence and implications for multimodal longitudinal research",
   "year": 2026,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "종단적 관련성만으로는 신체 활동을 바꾸는 것이 치매 위험의 감소를 일으킨다는 것을 입증하지 못한다.",
+  "context_ko": [
+   "주 분석은 행동 측정값이 이후의 인지, 기능, 타우 변화 궤적과 관련이 있는지, 그리고 이 관련성이 기저 아밀로이드 부담에 따라 달라지는지 평가한다. 결과물은 인구 수준의 추정치와 그 불확실성이다.",
+   "교란, 탈락, 역인과, 독립적 재현은 명시적으로 고려해야 한다. 이러한 분석은 신체 활동(PA)을 바꾸는 것의 인과적 효과를 입증하지 않는다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-023",
@@ -411,7 +543,13 @@
   "title": "Potential correlations between abnormal homogeneity of default mode network and personality or lipid level in major depressive disorder",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?"
+  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?",
+  "claim_ko": "연구들은 주요우울장애에서 DMN 안의 휴지기 기능적 연결성이 증가했다는 결과와 감소했다는 결과를 모두 보고했다.",
+  "context_ko": [
+   "DMN은 여러 뇌 영역으로 이루어지며, 쐐기앞소엽/뒤쪽 띠이랑피질(PCC), 내측 전전두피질(MPFC), 내측·외측·하부 두정소엽을 포함한다(Raichle et al.). DMN은 수많은 연구의 중심 주제였다.",
+   "그러나 연구 결과는 서로 일치하지 않는데, 어떤 연구들은 DMN 안의 휴지기 기능적 연결성(rsFC) 증가를 강조하는 반면(Greicius et al.; Hamilton et al.; Zhou, Wang et al.), 다른 연구들은 DMN 안의 rsFC 감소를 나타낸다(Anand et al.; Veer et al.; Yan et al.).",
+   "또한 관찰된 기능 변화는 MDD 환자에만 그치지 않고 다양한 나이대(Andreescu et al.; Gaffrey et al.), 질병의 여러 단계(Chen et al.), 우울증 고위험군(Posner et al.)에서도 나타난다. 이 리뷰는 심한 우울증의 신경생물학적 기전에서 연결망의 기능 이상이나 붕괴가 중추적 역할을 함을 강조한다. 관련 연구의 상당한 근거는 DMN의 핵심 기능과 여러 뇌 영역과의 기능적 연결 단절을 확인한다(Brakowski et al.). 또한 MDD에서 DMN의 신경생리도 영향을 받을 수 있는데, 예를 들어 왼쪽 섬엽의 ALFF와 국소 뇌혈류의 결합된 변화는 약을 복용하지 않는 MDD 환자의 핵심 신경병리 변화를 나타낼 수 있다(Li et al.). 더불어 MDD 환자의 안와전두피질 두께가 감소할 수 있고(Myung et al.), 심한 MDD 환자의 전두엽에서 피질하 백질 연결 감소가 자살 사고와 관련될 수 있다(Schmaal et al.). MDD의 복잡성을 고려할 때, 현재 연구는 그 바탕 기전을 완전히 밝히지 못했으며 광범위한 추가 탐색이 필요하다."
+  ]
  },
  {
   "pair_id": "main-024",
@@ -429,7 +567,13 @@
   "title": "Pharmacological and Clinical Heterogeneity of Anti-Amyloid Monoclonal Antibodies in Early Alzheimer’s Disease: A Systematic Review and Meta-Analysis of Randomized Trials",
   "year": 2026,
   "article_type": "review-article",
-  "question_ko": "아밀로이드를 노리는 항체 약물은 초기 알츠하이머병의 인지 저하를 얼마나 늦추는가?"
+  "question_ko": "아밀로이드를 노리는 항체 약물은 초기 알츠하이머병의 인지 저하를 얼마나 늦추는가?",
+  "claim_ko": "레카네맙과 도나네맙은 인용한 시험에서 CDR-SB 평균차가 각각 −0.45와 −0.70이었다.",
+  "context_ko": [
+   "",
+   "레카네맙(CLARITY-AD)과 도나네맙(TRAILBLAZER-ALZ 2)은 두 시험 모두에서 통계적으로 유의하고 방향이 일관된 임상 진행 지연을 보였으며, CDR-SB[치매 진행 정도 점수] 척도에서의 평균차는 각각 −0.45와 −0.70이었다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-025",
@@ -447,7 +591,13 @@
   "title": "P2X7R antagonists in chronic stress-based depression models: a review",
   "year": 2021,
   "article_type": "review-article",
-  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?"
+  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?",
+  "claim_ko": "이 리뷰에 요약된 P2X7 길항제 결과는 수컷 생쥐 또는 쥐(rat)에서 나온 것이므로, 사람에서의 항우울 효과를 입증하지 않는다.",
+  "context_ko": [
+   "우울증은 전 세계 약 3억 2천만 명에게 영향을 준다. 점점 늘어나는 증거는 면역계가 심리사회적 스트레스와 우울증의 신경생물학적·행동적 특징을 잇는 핵심 접점이라고 제안한다. 많은 연구가 P2X7 수용체(P2X7R)를 통한 퓨린 신호가 우울증 발생에 매우 중요함을 확인했지만, 만성 스트레스 기반 우울증 모델에서 P2X7R 길항제를 평가한 연구는 소수에 불과하다. 이 리뷰는 그 결과를 요약하고 방법론을 분석한다.",
+   "이용 가능한 네 편의 연구는 수컷 생쥐 또는 쥐(rat)에서 3주에서 9주간의 예측할 수 없는 만성 경도 스트레스 또는 예측할 수 없는 만성 스트레스를 사용했다.",
+   "스트레스 방식의 구성은 중간 정도로 달랐으며, 자극은 심리사회적이라기보다 주로 정신물리적이었다. 행동 검사는 스트레스를 가한 마지막 주 또는 그 이후에 수행되었고, 우울증 유사 행동, 면역 변화(NLRP3 조립, 인터루킨-1β 증가, 미세아교세포 활성화), 신경가소성 손상이 나타났다. 각 스트레스 방식의 후반부에 P2X7R 길항제(Brilliant Blue G, A-438079, A-804598)를 투여했다. 연구마다 길항제의 용량과 투여 시기가 달랐다. 그럼에도 모든 처치가 스트레스로 유발된 신경생물학적 변화와 우울증 유사 행동을 약화했다. 현재의 증거는 만성 스트레스와 우울증에서 P2X7R 신호의 중요성을 뒷받침한다. 그러나 실험 편향을 최소화하고 자료의 범위를 넓히려면 연구 계획과 보고의 개선이 필요하다. 이를 위해 우리는 연구 영역 기준(RDoC)과 STRANGE 틀을 따를 것을 제안한다."
+  ]
  },
  {
   "pair_id": "main-026",
@@ -465,7 +615,13 @@
   "title": "Brain Derived Neurotrophic Factor and Cognitive Dysfunction in the Schizophrenia-Bipolar Spectrum: A Systematic Review and Meta-Analysis",
   "year": 2022,
   "article_type": "systematic-review",
-  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?"
+  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?",
+  "claim_ko": "약을 복용한 적 없는 첫 삽화 조현병에서, 기저 시점에 대조군에 비해 더 나쁜 인지 기능이 더 낮은 혈청 BDNF와 함께 관찰되었다. 이 문단은 이 관련성의 강도를 수치로 제시하지 않는다.",
+  "context_ko": [
+   "마찬가지로 Wu 등은 약을 복용한 적 없는 첫 삽화 정신증(FEP) 조현병 환자 354명을 대상으로 12주간의 유연 용량 전향적 관찰 시험을 수행했다. 목적은 리스페리돈 치료가 혈청 BDNF 수준과 RBANS로 측정한 인지 기능에 미치는 영향을 평가하는 것이었다.",
+   "결과에 따르면, 기저 시점에 환자는 대조군 152명에 비해 인지 기능이 더 나쁘고 혈청 BDNF 수준이 더 낮은 것으로 나타났다.",
+   "치료에 대한 반응으로 기억, 지연 기억, RBANS 총점이 유의하게 개선되었고 BDNF 수준도 약간 증가한 것으로 나타났다. 흥미롭게도 환자를 기저 BDNF가 낮은 군과 높은 군으로 나누었을 때, 항정신병 약물에 대한 반응이 서로 달랐다. 리스페리돈 치료 후 저BDNF 군은 혈장 수준이 증가한 반면, 고BDNF 군은 감소했다. 추가로, 낮은 BDNF 수준과 지연 기억 사이의 상관도 발견되었지만, 기저 BDNF 수준이 높았던 환자에서만 그러했다."
+  ]
  },
  {
   "pair_id": "main-027",
@@ -483,7 +639,13 @@
   "title": "The Improvement Effects of Virtual Reality-Assisted Exercise Training on Motor and Psychiatric Symptoms in Patients With Parkinson’s Disease: A Meta-Analysis of Randomized Controlled Trials",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "같은 메타분석은 VR 훈련이 BDI로 측정한 스스로 보고한 우울 기분을 줄였지만, 관찰자가 평가하는 HAMD 우울 척도에서는 유의한 집단 간 차이가 없음을 발견했다.",
+  "context_ko": [
+   "PD 환자 1749명을 포함한 총 37편의 무작위 대조 시험(RCT)이 포함되었다. 메타분석 결과, 기존 재활 훈련과 비교해 VR 보조 훈련은 버그 균형 척도(BBS; 평균차(MD) = 3.96), 일어나 걷기 검사(TUGT; MD = –2.48), 통합 파킨슨병 평가 척도 3부(UPDRS-III; MD = –2.94)에 반영된 운동 결과를 유의하게 개선했다.",
+   "정신 증상과 관련해, VR 훈련은 특정 인지 기능을 유의하게 향상하고(몬트리올 인지 평가(MoCA); MD = 1.94), 주관적 우울 기분을 완화하며(벡 우울 척도(BDI); MD = –1.75), 활동별 균형 자신감을 개선했다(활동별 균형 자신감 척도(ABC); MD = 12.03). 그러나 전반적 인지(간이정신상태검사(MMSE))와 관찰자가 평가한 우울(해밀턴 우울 평가 척도(HAMD))에서는 통계적으로 유의한 집단 간 차이가 발견되지 않았다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-028",
@@ -501,7 +663,13 @@
   "title": "The effect of AUT00206, a Kv3 potassium channel modulator, on dopamine synthesis capacity and the reliability of [18F]-FDOPA imaging in schizophrenia",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?"
+  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?",
+  "claim_ko": "AUT00206은 위약 비교군에 비해 전반적으로 도파민 합성 능력을 유의하게 바꾸지 않았다.",
+  "context_ko": [
+   "",
+   "AUT00206은 도파민(DA) 합성 능력에 유의한 효과가 없었다.",
+   "그러나 AUT00206군에서는 선조체 도파민 합성 능력(Kicer로 표시)의 감소와 증상 감소 사이에 상관이 있었다(r = 0.58, p = 0.03). 이는 위약군에서는 관찰되지 않았지만(r = −0.15, p = 0.75), 위약군은 효과를 탐지하기에 검정력이 부족했을 수 있다. 위약군에서 [18F]-FDOPA 지표의 급내상관계수는 선조체 영역에 걸쳐 0.83에서 0.93 사이였다."
+  ]
  },
  {
   "pair_id": "main-029",
@@ -519,7 +687,13 @@
   "title": "Parvalbumin interneuron deficits in schizophrenia",
   "year": 2024,
   "article_type": "review-article",
-  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?"
+  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?",
+  "claim_ko": "조현병에서 PV[파르발부민] 관련 표지자가 감소한 것으로 보고되지만, 인용한 리뷰는 이것이 PV 양성 사이신경세포의 밀도가 낮기 때문은 아니라고 말한다.",
+  "context_ko": [
+   "조현병의 GABA성[억제성] 결손에는 여러 유형의 사이신경세포가 관련될 수 있지만, 특정 표지자의 감소는 빠르게 발화하는 바구니세포가 이 질환의 병태생리에 두드러지게 관여함을 시사한다(표 2). 예를 들어, 조현병 환자에서 GAD67, 파르발부민(PV), 신경세포주위망의 개별 구성 요소 수준은 여러 피질 영역에 걸쳐 PV+ 바구니세포에서 특이적으로 감소해 있다.",
+   "중요하게도, 이 감소는 PV+ 사이신경세포의 밀도 감소 때문이 아니라 이 중요한 단백질들의 수준 감소 때문이다.",
+   "PV와 GAD67의 발현은 활동에 의존하므로, PV+ 바구니세포로 들어오는 흥분성 구동의 감소가 이러한 관찰을 설명할 수 있다고 제안되어 왔다. 이 생각과 일치하게, 전전두피질에서 PV+ 사이신경세포와 접촉하는 흥분성 시냅스의 밀도는 대조군보다 조현병 환자에서 낮다."
+  ]
  },
  {
   "pair_id": "main-030",
@@ -537,7 +711,13 @@
   "title": "A systematic review of gut microbiota composition in observational studies of major depressive disorder, bipolar disorder and schizophrenia",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?"
+  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?",
+  "claim_ko": "한 체계적 문헌고찰은 주요우울장애를 포함한 정신질환이 있는 사람과 대조군 사이에 장내 세균 알파 다양성의 차이에 대한 강한 증거를 발견하지 못했다.",
+  "context_ko": [
+   "이 연구는 주요 정신질환인 주요우울장애(MDD), 양극성장애(BD), 조현병(SZ)의 장내 미생물 구성에 관한 지금까지 가장 큰 체계적 문헌고찰로, 44편의 연구에 걸친 56개 비교 집단, 총 2510명의 정신질환 사례와 2407명의 대조군으로 이루어진다.",
+   "우리의 종합 결과는 정신질환이 있는 사람과 없는 사람 사이에 장내 세균의 수나 분포(알파 다양성)에 차이가 있다는 강한 증거를 제공하지 않는다.",
+   "그러나 우리는 각 정신질환 범주 안에서 사례와 대조군 사이에 장내 미생물의 전체 구성(베타 다양성)의 일관된 차이를 관찰했다. 추가로 우리는 사례와 대조군 사이에 상대적 양이 다른 특정 세균 분류군을 확인했으며, 그중 일부는 세 정신질환 모두에서 대조군과 일관되게 다른 것으로 관찰되었다. 우리는 연구 집단의 포함·제외 기준, 장내 미생물 대변 시료의 수집·보관·처리·분석 방법, 장내 미생물 구성과 관련된 것으로 알려진 주요 변수의 고려나 보정 등 방법론과 보고에서 연구 간 상당한 이질성을 확인했다. 끝으로 포함된 연구의 질 평가를 수행했으며, 그 결과는 미생물군집 관련 연구의 수행과 보고에 대한 지침이 필요함을 강조한다."
+  ]
  },
  {
   "pair_id": "main-031",
@@ -555,7 +735,13 @@
   "title": "Pathways to schizophrenia: Divergent effects of childhood trauma and polygenic risk on cognition and subcortical dynamics",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?"
+  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?",
+  "claim_ko": "더 높은 조현병 다유전자 위험은 아동기 외상 점수보다 피질하 연결성 차이와 더 밀접하게 관련되었다.",
+  "context_ko": [
+   "우리는 아동기 외상과 조현병 다유전자 위험이 한 방향으로 모이는 효과, 즉 CTQ가 높은 환자가 SczPRS[조현병 다유전자 위험 점수]도 높고 인지 기능 이상과 피질하 연결 이상도 더 클 것으로 예상했다. 그러나 아동기 외상이 없는 환자에서 SczPRS가 더 높은 것을 확인했다. 또한 더 큰 외상은 외상성 신경발달 모델과 일치하게 전반적 인지 기능 이상과 관련이 있었지만, 높은 PRS는 인지에 같은 효과를 보이지 않았다.",
+   "피질하 연결성은 CTQ 점수가 높을 때보다 SczPRS가 높을 때 더 많은 영향을 받았다.",
+   "이 결과는 소인-스트레스 모델을 바탕으로 해석할 수 있으며, 외상 관련 소인과 흔한 유전적 취약성이 인지 및 신경 표현형과 부분적으로 구별되는 관련성을 보인다는 가설을 낳는다. 종합하면, 이러한 결과는 아동기 외상은 인지 손상과 더 밀접하게 관련되고, 조현병 다유전자 위험은 피질-피질하 동적 연결성과 더 밀접하게 관련된다는 잠정적 통합 모델을 시사한다. CTQ 관련 연결성 결과와 PRS 관련 인지 결과가 없다는 것은, 이 위험 요인들이 인지와 신경 표현형 전반에 균일한 효과를 내기보다 영역별로 특이적인 관련성을 보일 수 있음을 시사한다."
+  ]
  },
  {
   "pair_id": "main-032",
@@ -573,7 +759,13 @@
   "title": "The Relationship of Cognitive Dysfunction with Inflammatory Markers and Carotid Intima Media Thickness in Schizophrenia",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?"
+  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?",
+  "claim_ko": "NLR, MLR, PLR, CRP, ESR[염증 지표]은 조현병군에서 더 높았지만, 이것이 사고력이나 기억력 문제와의 연관을 입증하지는 않는다.",
+  "context_ko": [
+   "첫째 계획에서는 조현병군에 인지 손상이 있는지 판단하기 위해 MoCA 점수를 건강한 대조군(HC)과 비교했다. 문헌과 일치하게 조현병군의 인지 기능이 더 낮았다. 또한 질병의 중증도가 높아짐에 따라 인지 기능이 나란히 감소하는 것이 관찰되었다. 둘째로, 조현병군에 염증이 있는지, CIMT[목동맥 벽 두께] 값에 차이가 있는지 판단하기 위해 자료를 HC군의 기존 지표와 비교했다.",
+   "NLR, MLR, PLR, CRP, ESR 같은 염증 지표는 조현병군에서 더 높은 것으로 나타났다.",
+   "CIMT는 조현병군에서 더 높았다. 이는 이 질병과 염증의 관련성을 뒷받침한다. 또한 CIMT가 더 높다는 것은 조현병 환자에게 죽상동맥경화 과정이 있을 수 있음을 시사한다. 끝으로, 우리 연구의 주된 목적이었던 조현병 환자의 인지 손상, 염증 지표, CIMT의 관계를 조사했을 때, 인지 손상은 CIMT와만 관련이 있음을 발견했다."
+  ]
  },
  {
   "pair_id": "main-033",
@@ -591,7 +783,13 @@
   "title": "Maternal Immune Activation by Lipopolysaccharide Reduced Parvalbumin Levels and Increased Perineuronal Nets in the Prefrontal Cortex Without Inducing Schizophrenia-like Behavioral Deficits in PV-Cre Long-Evans Rats",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?"
+  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?",
+  "claim_ko": "그 MIA[모체 면역 활성화] 연구는 자신의 결과가 다른 MIA 동물 모델 연구의 통상적인 결과와 대비된다고 말한다.",
+  "context_ko": [
+   "더 자주 평가되는 것은 면역조직화학으로 검출한 PV 양성 사이신경세포의 수나 밀도이다. 놀랍게도 우리의 결과는 전전두피질(PFC)에서 PV 양성 사이신경세포 수의 유의한 감소를 보이지 않는다. 조직 내 단백질 농도와 PV 양성 세포 수는 서로 다른 두 측정값이므로, 이는 위에서 언급한 PV 단백질 수준 감소와 반드시 모순되는 것은 아니다.",
+   "그러나 이 결과는 조현병 환자와 모체 면역 활성화(MIA) 동물 모델 모두에서 나온 통상적인 결과와 대비된다.",
+   "또한 우리 연구를 포함해 같은 MIA 절차를 사용한 이전 연구들도 PV 양성 사이신경세포 수의 감소를 발견했다."
+  ]
  },
  {
   "pair_id": "main-034",
@@ -609,7 +807,13 @@
   "title": "Diagnostic Accuracy of a Plasma Phosphorylated Tau 217 Immunoassay for Alzheimer Disease Pathology",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?"
+  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?",
+  "claim_ko": "비정상 PET 신호를 판정하는 그 정확도는 뇌척수액 바이오마커와 비슷했다.",
+  "context_ko": [
+   "이 연구에는 786명이 참여했다(평균 [SD] 나이 66.3 [9.7]세; 여성 504명 [64.1%], 남성 282명 [35.9%]). 모든 코호트에 걸쳐 높아진 Aβ(곡선하면적[AUC] 0.92-0.96; 95% CI 0.89-0.99)와 타우 병리(AUC 0.93-0.97; 95% CI 0.84-0.99)를 식별하는 데 높은 정확도가 관찰되었다.",
+   "이 정확도는 비정상 PET 신호를 판정하는 데 있어 뇌척수액 바이오마커와 비슷했다.",
+   "3구간 기준을 사용한 비정상 Aβ 병리 검출은 재현 가능한 결과를 냈고 확인 검사를 약 80% 줄였다. 종단적으로 혈장 p-tau217 값은 Aβ 양성인 사람에서만 매년 증가했으며, 타우 양성인 사람에서 증가가 가장 컸다."
+  ]
  },
  {
   "pair_id": "main-035",
@@ -627,7 +831,13 @@
   "title": "Physical activity as a protective factor for dementia and Alzheimer’s disease: systematic review, meta-analysis and quality assessment of cohort and case–control studies",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "이 메타분석에서 더 많은 신체 활동은, 추적이 최소 20년인 연구를 포함해, 모든 원인 치매의 더 낮은 위험과 관련이 있었다.",
+  "context_ko": [
+   "",
+   "신체 활동(PA)은 모든 원인 치매(통합 상대위험도 0.80, 95% CI 0.77~0.84, n=257 983), 알츠하이머병(0.86, 95% CI 0.80~0.93, n=128 261), 혈관성 치매(0.79, 95% CI 0.66~0.95, n=33 870)의 위험 감소와 관련이 있었으며, 모든 원인 치매와 알츠하이머병에서는 더 긴 추적(20년 이상)에서도 그러했다.",
+   "기저 나이, 추적 기간, 연구의 질 어느 것도 이 관련성을 유의하게 조절하지 않았다. 용량-반응 메타분석에서는 모든 원인 치매 발생에 대한 추정치에서 유의한 선형, 스플라인, 이차 추세가 나타났지만, 알츠하이머병에서는 유의한 스플라인 추세만 나타났다. 깔때기 그림은 모든 원인 치매와 알츠하이머병에서 출판 편향[유의한 결과가 더 잘 출판되는 치우침]의 가능성을 보였다."
+  ]
  },
  {
   "pair_id": "main-036",
@@ -645,7 +855,13 @@
   "title": "Fecal Microbiota Changes in Patients With Postpartum Depressive Disorder",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?"
+  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?",
+  "claim_ko": "산후우울증에 대한 한 연구는 건강한 대조군과 유의한 알파 다양성 차이가 없다고 보고했고, 이전 우울증 연구들의 결과가 엇갈린다고 언급했다.",
+  "context_ko": [
+   "",
+   "추가로, 산후우울증(PPD)군과 건강한 대조군(HC) 사이에 알파 다양성의 유의한 차이는 나타나지 않았다. 마찬가지로 최근 연구는 MDD 환자와 우울하지 않은 대조군 사이에 섀넌 지수와 심슨 지수의 유의한 차이가 없음을 밝혔다(Sanada et al.). 그러나 표본 간 차이를 가리키는 장내 미생물의 베타 다양성은 대조군보다 PPD군에서 뚜렷하게 더 컸다.",
+   "나이, 식단, 건강 상태 등 여러 요인이 장내 미생물의 다양성에 영향을 줄 수 있으며, 여러 연구는 장내 미생물의 풍부한 다양성을 유지하는 것이 자가면역질환과 대사질환을 막는 데 매우 이롭다고 시사했다(Manichanh et al.; Claesson et al.; Le Chatelier et al.). 그러나 다른 연구들은 MDD 환자에서 미생물 다양성이 감소함을 보였다(Dantzer et al.; Winter et al.). Hu 등은 장내 미생물 다양성이 양극성장애 환자와 HC 사이에 뚜렷하게 다름을 발견했다. 또 다른 연구는 우울증 쥐 모델에서 항우울 치료와 장내 미생물의 상호작용을 조사하여, 침 치료를 받은 쥐에서 종 풍부도가 뚜렷하게 증가함을 발견했는데, 이는 장내 미생물 다양성이 우울증에 영향을 주는 요인일 수 있음을 나타냈다(Fu). 이처럼 세균 다양성에 대한 결과가 엇갈리므로, PPD 환자와 HC 사이의 세균 알파 및 베타 다양성 차이를 탐색하는 추가 연구가 필요하다."
+  ]
  },
  {
   "pair_id": "main-037",
@@ -663,7 +879,13 @@
   "title": "Potential correlations between abnormal homogeneity of default mode network and personality or lipid level in major depressive disorder",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?"
+  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?",
+  "claim_ko": "MDD가 있는 사람을 대상으로 한 한 연구는 건강한 대조군보다 왼쪽 위 내측 전전두피질과 왼쪽 뒤쪽 띠이랑피질에서 더 높은 DMN 연결망 균질성 값을 발견했다.",
+  "context_ko": [
+   "",
+   "이 연구는 MDD 환자가 건강한 대조군(HC)에 비해 왼쪽 위 내측 전전두피질(MPFC)과 왼쪽 뒤쪽 띠이랑피질(PCC)에서 더 높은 NH[연결망 균질성] 값을 가짐을 보여 준다.",
+   "추가로, 왼쪽 위 MPFC의 NH 값과 아이젱크 성격 검사 값 사이에 양의 상관이 있다. 왼쪽 PCC의 NH 값은 콜레스테롤(CHOL) 수준, LDL 수준, 활용도 점수와 양의 관련이 있다. 그러나 이 상관들은 본페로니 보정 후 유의성을 잃는다."
+  ]
  },
  {
   "pair_id": "main-038",
@@ -681,7 +903,13 @@
   "title": "CSF markers of vascular injury correlate with tau and cognitive decline in early Alzheimer's disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?"
+  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?",
+  "claim_ko": "혈관주위세포 손상 지표인 뇌척수액 가용성 혈소판유래성장인자 수용체 베타(sPDGFRβ)는 AD군에서 높았다.",
+  "context_ko": [
+   "",
+   "내피세포 손상(태반성장인자, 안지오포이에틴 2, 안지오텐신 전환효소-1 [ACE-1])과 혈관주위세포 손상(가용성 혈소판유래성장인자 수용체 베타 [sPDGFRβ])의 뇌척수액(CSF) 지표가 알츠하이머병(AD)에서 높았다.",
+   "대부분은 CDR 0보다 CDR 0.5에서도 더 높았고, 인지 정상(CU)군과 경도인지장애(MCI)군에서, 특히 PET Aβ 양성(Aβ+) 참가자에서 뇌척수액 타우 및 인지 손상과 상관이 있었다. 혈청 sPDGFRβ, TIE-2, ACE-1은 뇌척수액 측정값과 상관이 있었다."
+  ]
  },
  {
   "pair_id": "main-039",
@@ -699,7 +927,13 @@
   "title": "Reduced Brain Iron is Associated with Striatal Hyperdopaminergia in Schizophrenia and Unrelated to Neuromelanin and Myelin Imaging Measures: A Quantitative Susceptibility Mapping MRI and PET Study",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "조현병 환자의 중뇌 도파민 부위(흑질과 배쪽 피개 영역)의 철분 수준은 건강한 사람보다 높은가, 낮은가?"
+  "question_ko": "조현병 환자의 중뇌 도파민 부위(흑질과 배쪽 피개 영역)의 철분 수준은 건강한 사람보다 높은가, 낮은가?",
+  "claim_ko": "초기 조현병에서 철에 민감한 MRI 연구들은 SN-VTA의 철 신호가 대조군보다 낮다는 것을 보여 주었다.",
+  "context_ko": [
+   "신경멜라닌[흑질에 쌓이는 검은 색소]에 철이 많이 결합할수록 신경멜라닌 MRI 신호가 강해지므로, 조현병에서 신경멜라닌 MRI 대비값(NM-CNR)이 높은 것은 철이 많거나, 신경멜라닌이 많거나, 둘 다 많다는 뜻일 수 있다. 철은 도파민과 신경멜라닌의 합성에 모두 꼭 필요한 보조 인자이다. 따라서 조현병에서 철 수준이 높다면, 신경멜라닌 생성을 직접 촉진하고 도파민을 늘려 간접적으로도 증폭함으로써 높은 NM-CNR을 설명할 수도 있다. 그러나 증거는 낮은 철 수준을 조현병과 연결한다. 구체적으로, 조현병이 있는 사람과 나중에 자녀에게 조현병이 생긴 임신부에서 낮은 혈중 철이 보고되었다.",
+   "또한 초기 조현병을 대상으로 철에 민감한 MRI를 쓴 연구들은 조각핵과 흑질-배쪽 피개 영역(SN-VTA)의 철 신호가 대조군보다 낮다는 것을 보여 주었다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-040",
@@ -717,7 +951,13 @@
   "title": "Effects of physical exercise programs on cognitive function in Parkinson’s disease patients: A systematic review of randomized controlled trials of the last 10 years",
   "year": 2018,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "한 리뷰는 사람 대상 임상시험들이 파킨슨병이 있는 사람에서 여러 형태의 운동으로 인지 개선을 발견했다고 보고한다.",
+  "context_ko": [
+   "",
+   "Murray 등이 수행한 체계적 문헌고찰에서는, 사람을 대상으로 한 임상시험 여덟 편이 유산소 운동, 근력 운동, 운동 훈련과 결합한 인지 훈련(Wii Fit™), 춤 훈련 등 다양한 방식과 강도의 운동이 PD에서 인지 능력도 개선했음을 보여 준다.",
+   "Cusso 등이 수행한 체계적 문헌고찰에서 저자들은, 물리치료와 작업치료를 포함한 신체 활동이 인지 등 PD의 비운동 증상에 대한 중재로서 갖는 효과를 평가했다. 모든 연구는 유산소 훈련, 트레드밀 훈련, 걷기, 근력 훈련, 균형 훈련, 태극권, 기공, 물리치료, 작업치료, 아르헨티나 탱고, 노르딕 워킹 등 능동적 중재를 사용했다."
+  ]
  },
  {
   "pair_id": "main-041",
@@ -735,7 +975,13 @@
   "title": "A systematic review of gut microbiota composition in observational studies of major depressive disorder, bipolar disorder and schizophrenia",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?"
+  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?",
+  "claim_ko": "주요우울장애, 양극성장애, 조현병 연구 전반에서, 이 리뷰는 정신질환이 있는 사람과 대조군 사이에 장내 세균 알파 다양성의 차이에 대한 강한 증거를 발견하지 못했다. 전체 베타 다양성에서는 일관된 차이를 발견했다.",
+  "context_ko": [
+   "이 연구는 주요 정신질환인 주요우울장애(MDD), 양극성장애(BD), 조현병(SZ)의 장내 미생물 구성에 관한 지금까지 가장 큰 체계적 문헌고찰로, 44편의 연구에 걸친 56개 비교 집단, 총 2510명의 정신질환 사례와 2407명의 대조군으로 이루어진다.",
+   "우리의 종합 결과는 정신질환이 있는 사람과 없는 사람 사이에 장내 세균의 수나 분포(알파 다양성)에 차이가 있다는 강한 증거를 제공하지 않는다. 그러나 우리는 각 정신질환 범주 안에서 사례와 대조군 사이에 장내 미생물의 전체 구성(베타 다양성)의 일관된 차이를 관찰했다.",
+   "추가로 우리는 사례와 대조군 사이에 상대적 양이 다른 특정 세균 분류군을 확인했으며, 그중 일부는 세 정신질환 모두에서 대조군과 일관되게 다른 것으로 관찰되었다. 우리는 연구 집단의 포함·제외 기준, 장내 미생물 대변 시료의 수집·보관·처리·분석 방법, 장내 미생물 구성과 관련된 것으로 알려진 주요 변수의 고려나 보정 등 방법론과 보고에서 연구 간 상당한 이질성을 확인했다. 끝으로 포함된 연구의 질 평가를 수행했으며, 그 결과는 미생물군집 관련 연구의 수행과 보고에 대한 지침이 필요함을 강조한다."
+  ]
  },
  {
   "pair_id": "main-042",
@@ -753,7 +999,13 @@
   "title": "Microglial activation and tau burden predict cognitive decline in Alzheimer’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?"
+  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?",
+  "claim_ko": "MRI에서 도출한 기저 뇌 위축은 개별적으로 고려했을 때 인지 저하를 예측했다. 위축 성분에 대한 더 큰 가중치는 더 빠른 저하와 관련이 있었다.",
+  "context_ko": [
+   "",
+   "위축 성분, 뒤쪽 18F-AV-1451[타우 PET] 성분, 앞쪽 11C-PK11195[신경염증 PET] 성분에 대한 참가자의 가중치는 각각 따로 더 빠른 인지 저하와 관련이 있었다(그림 4와 표 2).",
+   "이 결과는 1단계와 2단계 단변량 예측 접근 모두에서 확인되었다. 이는 알츠하이머병의 인지 결손과 타우 병리, 신경염증, 그 뒤에 따르는 피질 위축 각각의 효과 사이에 이전에 보고된 관련성을 뒷받침한다. 여러 PET 리간드를 쓴 단면 영상 연구들이 인지 수행과 생체 내 타우 및 미세아교세포 활성화의 개별적 관련성을 보고했지만, 종단적 인지 저하와의 관계는 덜 알려져 있다. 알츠하이머 치매와 MCI에서 이전 PET 연구들은 기저 18F-AV-1451 PET 흡수가 6개월 또는 18개월 동안의 인지 저하와 상관이 있다고 보고했다. 반대로 미세아교세포 활성화는 14~16개월에 걸쳐 진행을 보였지만, 기저 측정값의 예측력은 보고되지 않았다. MCI와 알츠하이머병에서 11C-PBR28을 사용해 최소 1년(중앙값 2.7년) 동안 신경염증을 정량화한 다른 연구들은, 임상치매척도의 유의한 악화에 따라 미세아교세포 활성화가 증가함을 보고했다. 마찬가지로 또 다른 TSPO PET 리간드인 18F-DPA-714의 결합은 인지 수행과 음의 관련이 있다."
+  ]
  },
  {
   "pair_id": "main-043",
@@ -771,7 +1023,13 @@
   "title": "Mitochondrial DNA damage as a potential biomarker of LRRK2 kinase activity in LRRK2 Parkinson’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?"
+  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?",
+  "claim_ko": "LRRK2 G2019S 환자에게서 얻은 면역세포는 대조군에 비해 증가한 mtDNA 손상을 보였다.",
+  "context_ko": [
+   "LRRK2(류신 풍부 반복 키나아제 2)는 파킨슨병(PD) 치료의 유망한 표적이며, LRRK2 키나아제 억제제는 현재 초기 임상시험에서 시험되고 있다. 성공 가능성을 최대한 높이려면 바이오마커의 안내를 받아 임상시험에 들어가는 것이 핵심이다. LRRK2 인산화와 LRRK2의 기질인 Rab10의 인산화가, LRRK2 키나아제 억제에서 약이 표적에 작용했는지 보는 바이오마커로 제안되어 왔다. 그러나 생물학적 반응이 일어났음을 보여 줄 약력학적 바이오마커는 없다. 우리는 이전에 LRRK2 G2019S 돌연변이가 미토콘드리아 DNA(mtDNA) 손상을 일으키며, 이것이 LRRK2 키나아제 활성에 의존한다는 것을 발견했다. 여기서 우리는 mtDNA 손상 측정이 LRRK2 키나아제 활성의 \"대리 지표\"이며, 결과적으로 키나아제 억제제 활성의 대리 지표일 가능성을 탐색했다.",
+   "LRRK2 G2019S 돌연변이가 있는 파킨슨병 환자에게서 얻은 면역세포에서는 대조군에 비해 미토콘드리아 DNA 손상이 뚜렷하게 증가했다.",
+   "여러 종류의 LRRK2 키나아제 억제제로 처리한 뒤, mtDNA 손상이 건강한 대조군 수준으로 완전히 되돌아오는 것이 관찰되었고, 이는 LRRK2 탈인산화 측정값과 상관이 있었다. 종합하면, mtDNA 손상 수준의 평가는 달라진 키나아제 활성을 민감하게 재는 척도가 될 수 있고, 임상 연구에서 LRRK2 키나아제 조절의 더 폭넓은 정보를 제공할 수 있다."
+  ]
  },
  {
   "pair_id": "main-044",
@@ -789,7 +1047,13 @@
   "title": "The Improvement Effects of Virtual Reality-Assisted Exercise Training on Motor and Psychiatric Symptoms in Patients With Parkinson’s Disease: A Meta-Analysis of Randomized Controlled Trials",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "인용한 VR 메타분석은 개선을 단기적인 것으로 기술하며, 장기 효과는 아직 알려져 있지 않다고 말한다.",
+  "context_ko": [
+   "VR 보조 운동 훈련은 PD 환자의 종합적 운동 기능, 특정 인지, 우울한 기분을 효과적으로 개선한다. 치료 효과는 장비의 몰입 수준과 중재 기간의 영향을 받을 수 있다.",
+   "VR은 단기적인 개선을 가져오지만, 장기 효과는 아직 알려져 있지 않다.",
+   "VR은 유망한 보조 치료가 될 수 있다. 그러나 일상적으로 임상에서 권고하려면 연장된 추적 연구의 추가 증거가 필요하다. 몰입 수준이 다른 VR 중재의 장기 효과를 밝히려면 추적 기간이 긴 고품질 무작위 대조 시험(RCT)이 여전히 필요하다."
+  ]
  },
  {
   "pair_id": "main-045",
@@ -807,7 +1071,13 @@
   "title": "Physical activity in preclinical Alzheimer disease: current evidence and implications for multimodal longitudinal research",
   "year": 2026,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "종단 연구들의 메타분석에서 더 많은 신체 활동은 모든 원인 치매와 알츠하이머병의 더 낮은 위험과 관련이 있다.",
+  "context_ko": [
+   "신체 비활동은 2024년 랜싯 치매 예방 위원회가 확인한, 바꿀 가능성이 있는 요인 중 하나이다.",
+   "종단 연구 58편에 대한 체계적 문헌고찰과 메타분석은 더 활동적인 참가자에서 모든 원인 치매(통합 상대위험도 0.80, 95% 신뢰구간[CI] 0.77–0.84)와 AD(0.86, 95% CI 0.80–0.93)의 위험이 더 낮다고 보고했다.",
+   "이러한 인구 수준의 관련성은 전반적 건강과 뇌 건강을 위한 PA 장려를 뒷받침하지만, 개인에게서 생물학적 AD를 식별해 주지는 않는다."
+  ]
  },
  {
   "pair_id": "main-046",
@@ -825,7 +1095,13 @@
   "title": "Discovery of Isobavachin, a Natural Flavonoid, as an Apolipoprotein E4 (ApoE4) Structure Corrector for Alzheimer’s Disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "한 구조 모델은 도메인 상호작용 때문에 ApoE4가 닫힌 입체구조를 갖는 반면 ApoE2와 ApoE3는 더 열린 구조를 갖는다고 기술한다.",
+  "context_ko": [
+   "ApoE4 구조를 안정화하는, 잘 연구된 접근 중 하나는 \"도메인 상호작용\"을 표적으로 하는 것이다. 이는 아미노 말단의 LDLR 결합 도메인과 카복시 말단의 지질 결합 도메인 사이의 염다리 상호작용이다. 이는 ApoE3에서 관찰되는 시스테인112 대신 ApoE4의 112번 아미노산 자리에 아르기닌이 있기 때문이며, 그 결과 ApoE4에서 아미노 말단 도메인의 아르기닌61과 카복시 말단 도메인의 글루탐산255 사이에 염다리 상호작용이 생긴다.",
+   "ApoE4의 이 도메인 상호작용은, ApoE2와 ApoE3 둘 다의 더 열린 구조에 비해 ApoE4가 닫힌 구조를 갖게 하는 것으로 밝혀졌다.",
+   "도메인 상호작용의 유무에서 비롯되는 이러한 ApoE 구조 차이가, 기능의 차이와 그에 관련된 안정성 차이(ApoE2 > ApoE3 > ApoE4)의 원인이다. 이 도메인 상호작용을 막아 ApoE4를 ApoE3와 비슷한 더 안정한 구조로 바꾸는 여러 저분자 구조 교정제가 ApoE4의 신경독성 효과를 완화한다고 보고되었다."
+  ]
  },
  {
   "pair_id": "main-047",
@@ -843,7 +1119,13 @@
   "title": "CSF markers of vascular injury correlate with tau and cognitive decline in early Alzheimer's disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?"
+  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?",
+  "claim_ko": "뇌척수액 ACE-1은 AD에서 높았다.",
+  "context_ko": [
+   "뇌혈관 기능 이상, 알츠하이머병 신경병리 변화(ADNC), 인지 저하 사이의 시간적 관계는 여전히 불분명하다. 임상치매척도(CDR)가 0.5인 초기 단계 알츠하이머병(AD)에서, Aβ[아밀로이드 베타]와 타우 병리와 무관하게 해마의 혈액뇌장벽 누출이 보고되었다. 세포간 부착 분자 1(ICAM-1), 혈관세포 부착 분자 1(VCAM-1), 태반성장인자(PlGF) 같은 내피세포[혈관 안쪽 세포] 손상 지표의 뇌척수액(CSF) 수준은 대뇌피질이 얇아지는 것 및 인지 저하와 강한 상관이 있었고, 이 관계는 PET에서 Aβ 양성(Aβ+)인 참가자에서 더 뚜렷했다.",
+   "주로 뇌 안의 내피세포에서 나오는 뇌척수액 안지오텐신 전환효소-1(ACE-1)은 AD에서 높았다.",
+   "허리에서 뽑은 뇌척수액에서, 손상된 혈관주위세포에서 나오는 가용성 혈소판유래성장인자 수용체 베타(sPDGFRβ)의 수준은 AD에서 더 높았고 뇌척수액 타우 수준과 강한 상관이 있었다. 뇌척수액 sPDGFRβ는 치매가 생기기 전에 증가했으며, 특히 진행성 경도인지장애(MCI)가 있는 사람에서 그러했고, 이후의 간이정신상태검사(MMSE) 점수 변화와 상관이 있었다. 뇌척수액 sPDGFRβ는 Qalb와 조영증강 MRI로 평가한 혈액뇌장벽 누출 지표, 그리고 신경염증 및 신경세포 손상 지표와도 상관이 있었다. 혈관 불안정성과 관련된 ANGPT/TIE 신호 경로의 미끼 작용제인 안지오포이에틴-2(ANGPT2)의 뇌척수액 수준은 MCI에서 높은 것으로 나타났으며, 뇌척수액 인산화 타우(p-tau) 수준, 그리고 혈액뇌장벽 누출, 신경염증, 신경세포 손상 지표와 강한 상관이 있었다."
+  ]
  },
  {
   "pair_id": "main-048",
@@ -861,7 +1143,13 @@
   "title": "Diagnostic Accuracy of a Plasma Phosphorylated Tau 217 Immunoassay for Alzheimer Disease Pathology",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?"
+  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?",
+  "claim_ko": "혈장 p-tau217은 아밀로이드 양성 참가자 중에서 비정상 타우 PET 신호를 식별했으며, AUC는 TRIAD에서 0.87, WRAP에서 0.90이었다.",
+  "context_ko": [
+   "혈장 p-tau217은 TRIAD(AUC 0.95; 95% CI 0.92-0.97)와 WRAP(AUC 0.93; 95% CI 0.84-0.98)에서 비정상 타우를 예측하는 데에도 높은 정확도를 보였다(그림 2B). SPIN에서 p-tau217은 비정상 뇌척수액 p-tau181에 대해 높은 정확도를 보였다(AUC 0.97; 95% CI 0.94-0.99).",
+   "고무적이게도, p-tau217은 아밀로이드 양성 참가자 중에서 비정상 타우 PET 신호를 식별할 수 있었다(A+T− 대 A+T+). TRIAD에서는 AUC 0.87(95% CI 0.81-0.93), WRAP에서는 AUC 0.90(95% CI 0.85-0.95)이었다(그림 2C).",
+   "또한 TRIAD에서 타우 PET로 정한 브라크 단계가 올라갈수록 혈장 p-tau217이 점차 증가하는 것을 관찰했다(보충자료 1의 eFigure 4와 eTable 3)."
+  ]
  },
  {
   "pair_id": "main-049",
@@ -879,7 +1167,13 @@
   "title": "Depression history modulates effects of subthalamic nucleus topography on neuropsychological outcomes of deep brain stimulation for Parkinson’s disease",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "파킨슨병에서 시상하핵 뇌심부자극술은 생각 능력과 기억에 도움이 되는가, 해가 되는가?"
+  "question_ko": "파킨슨병에서 시상하핵 뇌심부자극술은 생각 능력과 기억에 도움이 되는가, 해가 되는가?",
+  "claim_ko": "제공된 증거는 인지 효과가 균일하지 않음을 나타내며, STN[시상하핵] DBS가 일반적으로 생각과 기억에 도움이 된다거나 해가 된다는 단순한 결론을 뒷받침하지 않는다.",
+  "context_ko": [
+   "시상하핵(STN)의 등가쪽 감각운동 영역을 표적으로 하는 뇌심부자극술(DBS)은 약물로 충분히 조절되지 않는 파킨슨병(PD) 운동 증상에 대한 확립된 치료이다.",
+   "DBS는 대체로 잘 견뎌지지만, 정신과적·인지적 이상 반응이 생길 수 있으며, 그런 결과의 위험 요인에 대해서는 알려진 것이 비교적 적다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-050",
@@ -897,7 +1191,13 @@
   "title": "Polygenic risk meets early trauma: toward a neuropsychodevelopmental model of schizophrenia",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?"
+  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?",
+  "claim_ko": "쌍둥이 연구와 가족 연구는 조현병의 유전율을 80~85%로 추정하며, 이는 그 위험에 유전이 상당히 기여함을 나타낸다.",
+  "context_ko": [
+   "조현병은 가장 복잡하고 부담이 큰 정신질환 중 하나로, 촘촘하고 역동적인 위험 연결망 안에서 유전적, 후성유전적, 환경적 요인이 상호작용하여 생기는 다요인 원인을 특징으로 한다(Mujtaba et al.).",
+   "쌍둥이 연구와 가족 연구는 상당한 유전 성분을 일관되게 보여 왔으며, 유전율 추정치는 80~85% 범위이다(Hilker et al.).",
+   "이렇게 강한 유전 신호에도 불구하고, 후보 유전자 접근이나 연관 연구로 특정 위험 유전자를 찾으려는 초기 시도는 대체로 일관되지 않고 잘 재현되지 않는 결과를 냈다(Farrell et al.)."
+  ]
  },
  {
   "pair_id": "main-051",
@@ -915,7 +1215,13 @@
   "title": "CSF markers of vascular injury correlate with tau and cognitive decline in early Alzheimer's disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?"
+  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?",
+  "claim_ko": "뇌척수액 sPDGFRβ는 AD에서 더 높았다.",
+  "context_ko": [
+   "뇌혈관 기능 이상, 알츠하이머병 신경병리 변화(ADNC), 인지 저하 사이의 시간적 관계는 여전히 불분명하다. 임상치매척도(CDR)가 0.5인 초기 단계 알츠하이머병(AD)에서, Aβ[아밀로이드 베타]와 타우 병리와 무관하게 해마의 혈액뇌장벽 누출이 보고되었다. 세포간 부착 분자 1(ICAM-1), 혈관세포 부착 분자 1(VCAM-1), 태반성장인자(PlGF) 같은 내피세포[혈관 안쪽 세포] 손상 지표의 뇌척수액(CSF) 수준은 대뇌피질이 얇아지는 것 및 인지 저하와 강한 상관이 있었고, 이 관계는 PET에서 Aβ 양성(Aβ+)인 참가자에서 더 뚜렷했다. 주로 뇌 안의 내피세포에서 나오는 뇌척수액 안지오텐신 전환효소-1(ACE-1)은 AD에서 높았다.",
+   "허리에서 뽑은 뇌척수액에서, 손상된 혈관주위세포에서 나오는 가용성 혈소판유래성장인자 수용체 베타(sPDGFRβ)의 수준은 AD에서 더 높았고 뇌척수액 타우 수준과 강한 상관이 있었다.",
+   "뇌척수액 sPDGFRβ는 치매가 생기기 전에 증가했으며, 특히 진행성 경도인지장애(MCI)가 있는 사람에서 그러했고, 이후의 간이정신상태검사(MMSE) 점수 변화와 상관이 있었다. 뇌척수액 sPDGFRβ는 Qalb와 조영증강 MRI로 평가한 혈액뇌장벽 누출 지표, 그리고 신경염증 및 신경세포 손상 지표와도 상관이 있었다. 혈관 불안정성과 관련된 ANGPT/TIE 신호 경로의 미끼 작용제인 안지오포이에틴-2(ANGPT2)의 뇌척수액 수준은 MCI에서 높은 것으로 나타났으며, 뇌척수액 인산화 타우(p-tau) 수준, 그리고 혈액뇌장벽 누출, 신경염증, 신경세포 손상 지표와 강한 상관이 있었다."
+  ]
  },
  {
   "pair_id": "main-052",
@@ -933,7 +1239,13 @@
   "title": "The Relationship of Cognitive Dysfunction with Inflammatory Markers and Carotid Intima Media Thickness in Schizophrenia",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?"
+  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?",
+  "claim_ko": "이 연구는 인지 손상이 조사한 염증 지표가 아니라 CIMT[목동맥 벽 두께]와 관련이 있다고 보고했다.",
+  "context_ko": [
+   "첫째 계획에서는 조현병군에 인지 손상이 있는지 판단하기 위해 MoCA 점수를 건강한 대조군(HC)과 비교했다. 문헌과 일치하게 조현병군의 인지 기능이 더 낮았다. 또한 질병의 중증도가 높아짐에 따라 인지 기능이 나란히 감소하는 것이 관찰되었다. 둘째로, 조현병군에 염증이 있는지, CIMT[목동맥 벽 두께] 값에 차이가 있는지 판단하기 위해 자료를 HC군의 기존 지표와 비교했다. NLR, MLR, PLR, CRP, ESR 같은 염증 지표는 조현병군에서 더 높은 것으로 나타났다. CIMT는 조현병군에서 더 높았다. 이는 이 질병과 염증의 관련성을 뒷받침한다. 또한 CIMT가 더 높다는 것은 조현병 환자에게 죽상동맥경화 과정이 있을 수 있음을 시사한다.",
+   "끝으로, 우리 연구의 주된 목적이었던 조현병 환자의 인지 손상, 염증 지표, CIMT의 관계를 조사했을 때, 인지 손상은 CIMT와만 관련이 있음을 발견했다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-053",
@@ -951,7 +1263,13 @@
   "title": "Antidepressant outcomes of high-frequency repetitive transcranial magnetic stimulation (rTMS) with F8-coil and deep transcranial magnetic stimulation (DTMS) with H1-coil in major depression: a systematic review and meta-analysis",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "10회 후 우울 중증도 감소에서, 통합 효과는 F8 코일 rTMS보다 H1 코일 심부 TMS에서 더 컸다. 이 차이는 공개 설계 연구와 항우울제를 함께 쓰는 연구에서도 유지되었다.",
+  "context_ko": [
+   "",
+   "우울 중증도의 감소는 H1 코일 DTMS[심부 자기자극] 10회 후(통합 g = 1.55)가 F8 코일 rTMS(통합 g = .97; 표 6; 그림 4a)에 비해 유의하게(p = .002) 더 큰 효과 크기를 보였다. 하위 집단 분석에 따르면 이 결과는 연구 설계나 치료 유형에 좌우되지 않았다.",
+   "구체적으로, 우울 중증도의 감소는 공개 설계 연구(각각 g = 1.67 대 g = .74; p < .001)와 항우울제를 함께 쓰는 환자를 대상으로 한 연구(각각 g = 1.77 대 g = .96; p = .001; 표 6; 추가 파일 1: 그림 S9)에서도 F8 코일 rTMS보다 H1 코일 DTMS 후에 유의하게 더 큰 상태로 유지되었다."
+  ]
  },
  {
   "pair_id": "main-054",
@@ -969,7 +1287,13 @@
   "title": "Antidepressant outcomes of high-frequency repetitive transcranial magnetic stimulation (rTMS) with F8-coil and deep transcranial magnetic stimulation (DTMS) with H1-coil in major depression: a systematic review and meta-analysis",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "같은 통합 분석은 두 코일 중 하나를 사용한 실제 자극 10회 후 15%의 관해율을 보고했다.",
+  "context_ko": [
+   "",
+   "두 코일(F8 코일 또는 H1 코일) 중 하나로 10회 자극한 뒤 환자 220명 중 총 28명이 관해에 이르렀고, 통합 관해율은 15%였다(표 5; 그림 2c).",
+   "효과 크기들 사이의 이질성은 낮았다(I2 = 10%). 통합 관해율은 무작위 대조 시험(RCT)(8%)에 비해 공개 설계 연구(21%)에서 유의하게 더 높았고(p = .007; 추가 파일 1: 그림 S6a), 단독요법(11%)에 비해 항우울제를 함께 쓰는 환자를 대상으로 한 연구(20%)에서 더 높은 경향이 있었다(p = .057; 추가 파일 1: 그림 S6b). 메타회귀에서 관해율은 인구학적 특성, 환자의 임상 특성, 자극 조건을 포함한 어떤 요인으로도 예측되지 않았지만, 자극 강도가 더 높은 연구에서 더 낮은 경향이 있었다(p = .087; 추가 파일 1: 그림 S7). 이 분석에서 출판 편향의 증거는 거의 없었다(표 5; 추가 파일 1: 그림 S8)."
+  ]
  },
  {
   "pair_id": "main-055",
@@ -987,7 +1311,13 @@
   "title": "Parvalbumin interneuron deficits in schizophrenia",
   "year": 2024,
   "article_type": "review-article",
-  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?"
+  "question_ko": "조현병과 그 동물 모델에서 파르발부민을 가진 억제성 신경세포는 일관되게 줄어 있는가?",
+  "claim_ko": "사후 뇌 연구들은 조현병이 있는 사람의 여러 피질 영역에 걸쳐 PV 양성 바구니세포에서 PV와 GAD67 단백질 수준이 감소했으며, PV 사이신경세포 밀도의 감소는 없다고 보고한다.",
+  "context_ko": [
+   "조현병의 GABA성[억제성] 결손에는 여러 유형의 사이신경세포가 관련될 수 있지만, 특정 표지자의 감소는 빠르게 발화하는 바구니세포가 이 질환의 병태생리에 두드러지게 관여함을 시사한다(표 2).",
+   "예를 들어, 조현병 환자에서 GAD67, 파르발부민(PV), 신경세포주위망의 개별 구성 요소 수준은 여러 피질 영역에 걸쳐 PV+ 바구니세포에서 특이적으로 감소해 있다. 중요하게도, 이 감소는 PV+ 사이신경세포의 밀도 감소 때문이 아니라 이 중요한 단백질들의 수준 감소 때문이다.",
+   "PV와 GAD67의 발현은 활동에 의존하므로, PV+ 바구니세포로 들어오는 흥분성 구동의 감소가 이러한 관찰을 설명할 수 있다고 제안되어 왔다. 이 생각과 일치하게, 전전두피질에서 PV+ 사이신경세포와 접촉하는 흥분성 시냅스의 밀도는 대조군보다 조현병 환자에서 낮다."
+  ]
  },
  {
   "pair_id": "main-056",
@@ -1005,7 +1335,13 @@
   "title": "The motor prodromes of parkinson’s disease: from bedside observation to large-scale application",
   "year": 2019,
   "article_type": "review-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "렘수면 행동장애는 이후의 파킨슨병과 관련된 것으로 인정되는 초기 비운동 징후이다.",
+  "context_ko": [
+   "파킨슨병을 일으키는 병리 과정이 임상 진단을 받기 몇 년 전에 시작된다는 충분한 증거가 있다.",
+   "지난 15년 동안 일부 환자에게 전구기[진단 전 초기 증상이 나타나는 시기]가 존재한다는 데 많은 관심이 있었으며, 특히 후각 저하, 렘수면 장애, 우울증, 변비 같은 비운동 증상에 초점이 맞춰졌다.",
+   "파킨슨병의 진단 기준이 운동완만[움직임이 느려짐]의 존재에 달려 있다는 점을 고려하면, 진단 전 단서로서 미세한 운동 기능 이상의 가능성에 대한 연구가 훨씬 적었다는 것은 다소 놀랍다. 이 리뷰는 초기 운동 특징에 초점을 맞추고, 이를 발견하고 측정하는 방법에 대해 몇 가지 조언을 제공한다."
+  ]
  },
  {
   "pair_id": "main-057",
@@ -1023,7 +1359,13 @@
   "title": "The motor prodromes of parkinson’s disease: from bedside observation to large-scale application",
   "year": 2019,
   "article_type": "review-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "미세한 운동 변화는 진단에 앞서 나타날 수 있다. 오래 이어진 한 연구에서 운동완만 특징과 떨림은 걸음걸이와 자세 변화보다 더 이른 운동 지표로 보고되었다.",
+  "context_ko": [
+   "로테르담 연구는 추적 기간이 15.8년으로, 가장 오래 이어진 PD 종단 연구 중 하나이다. 운동 평가는 훈련받은 간호사가 수행한 표준화된 임상 면담과 평가에서 나왔다. 뻣뻣함, 느려짐, 떨림, 균형 상실, 지난 1년간 넘어진 횟수 등 주관적 호소는 임상 면담에서 추출했다.",
+   "운동완만 특징과 떨림이 가장 이른 운동 지표인 경향이 있었으며, 각각 진단 7년 전과 6년 전에 나타났다. 이와 달리 자세 특징과 걸음걸이의 변화는 더 늦게 보고되었다(진단 3.8년 전).",
+   ""
+  ]
  },
  {
   "pair_id": "main-058",
@@ -1041,7 +1383,13 @@
   "title": "Microglial activation and tau burden predict cognitive decline in Alzheimer’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?"
+  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?",
+  "claim_ko": "MRI에서 도출한 위축은 결합 모델에서 타우 부담과 미세아교세포 활성화를 넘어서는 예측 가치를 더하지 못했다.",
+  "context_ko": [
+   "타우, 신경염증, 뇌 위축의 기저 측정값이 알츠하이머병의 인지 저하를 어떻게 예측하는지에 대한 지식을 넓히면, 향후 대규모이며 역학적으로 대표성 있는 환자 코호트 연구의 비용 효과성에 도움이 될 수 있다. 다른 연구들도 알츠하이머병의 종단적 인지 저하에 대한 여러 뇌 지표의 예측력을 평가했지만, 이 연구는 아밀로이드 양성 MCI와 알츠하이머 치매 환자에서 세 가지 바이오마커(타우 병리, 신경염증, 뇌 위축)를 동시에 비교했다. 우리 자료는 MRI 예후 지표를 넘어서는 PET 영상의 추가 가치를 나타낸다.",
+   "뇌 위축은 단독으로는 알츠하이머병의 인지 저하를 예측하지만, 모델에 타우 부담, 미세아교세포 활성화, 위축을 함께 넣으면 PET만이 예측력이 있었다(그림 5와 표 3).",
+   "이 중요한 결과는 빈도주의 분석과 베이즈 분석 모두에서 확인되었으며, 인지 저하 예측에서 MRI 자료가 PET 평가를 넘어서는 추가 가치를 갖는다는 것에 반하는 증거가 있었다. 이는 알츠하이머병 환자의 인지 수행과의 관련성이 구조적 MRI보다 타우 분자 영상에서 더 강하다고 보고한 단면 연구들과 일치한다. 더 구체적으로, MCI와 알츠하이머 치매 환자에서 국소 타우 PET 결합과 인지 손상의 관련성이 보고되었고, 이는 회백질 부피로 일부 매개되었다. 인지는 뇌 위축과 타우 병리로 똑같이 설명되었지만, 회백질 값을 고려한 뒤에도 생체 내 타우 병리는 인지 수행과 상관을 유지했다. 마찬가지로 알츠하이머병(전임상, 전구, 치매 단계 포함)에서 18F-AV-1451 PET와 구조적 뇌 MRI 모두 인지와 관련이 있지만, 타우 PET 지표의 관련성이 MRI 지표보다 더 강하다는 것이 발견되었다."
+  ]
  },
  {
   "pair_id": "main-059",
@@ -1059,7 +1407,13 @@
   "title": "CSF markers of vascular injury correlate with tau and cognitive decline in early Alzheimer's disease",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?"
+  "question_ko": "알츠하이머병 환자의 뇌척수액에서 혈관 세포 손상을 보여 주는 어떤 지표가 더 높게 나타나는가?",
+  "claim_ko": "내피세포 지표인 뇌척수액 안지오텐신 전환효소-1(ACE-1)은 AD군에서 높았다.",
+  "context_ko": [
+   "",
+   "내피세포 손상(태반성장인자, 안지오포이에틴 2, 안지오텐신 전환효소-1 [ACE-1])과 혈관주위세포 손상(가용성 혈소판유래성장인자 수용체 베타 [sPDGFRβ])의 뇌척수액(CSF) 지표가 알츠하이머병(AD)에서 높았다.",
+   "대부분은 CDR 0보다 CDR 0.5에서도 더 높았고, 인지 정상(CU)군과 경도인지장애(MCI)군에서, 특히 PET Aβ 양성(Aβ+) 참가자에서 뇌척수액 타우 및 인지 손상과 상관이 있었다. 혈청 sPDGFRβ, TIE-2, ACE-1은 뇌척수액 측정값과 상관이 있었다."
+  ]
  },
  {
   "pair_id": "main-060",
@@ -1077,7 +1431,13 @@
   "title": "The effect of AUT00206, a Kv3 potassium channel modulator, on dopamine synthesis capacity and the reliability of [18F]-FDOPA imaging in schizophrenia",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?"
+  "question_ko": "Kv3 칼륨 통로 조절 약물은 무작위 시험에서 조현병 환자의 선조체 도파민 합성을 바꾸었는가?",
+  "claim_ko": "이 무작위 시험은 조현병 환자에서 Kv3.1/3.2 칼륨 통로 조절제인 AUT00206을 시험했다.",
+  "context_ko": [
+   "현재의 조현병 치료는 도파민(DA) 수용체에 직접 작용하지만 많은 환자에게 효과가 없어, 새로운 치료 접근을 개발할 필요가 두드러진다. [18F]-FDOPA 영상으로 측정한 선조체 DA 기능 이상은 조현병의 병인과 연관된다.",
+   "우리는 Kv3.1/3.2 칼륨 통로 조절제인 새로운 약물 AUT00206이 조현병의 도파민 기능에 미치는 효과와 증상 변화와의 관계를 평가했다.",
+   "추가로, 약물 발굴용 바이오마커로서의 가능성을 판단하기 위해 조현병에서 [18F]-FDOPA PET의 검사-재검사 신뢰도를 조사했다."
+  ]
  },
  {
   "pair_id": "main-061",
@@ -1095,7 +1455,13 @@
   "title": "Physical activity as a protective factor for dementia and Alzheimer’s disease: systematic review, meta-analysis and quality assessment of cohort and case–control studies",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "2022년 리뷰는 역인과나 회귀 희석 편향이 관찰된 관련성을 설명한다는 증거를 발견하지 못했지만, 모든 원인 치매와 알츠하이머병에서 출판 편향의 징후를 발견했다.",
+  "context_ko": [
+   "신체 활동(PA) 수준과 치매 발생의 관련성을 조사한 이전 메타분석들은 짧은 추적에 기반했으며, 추적이 짧은(10년 미만) 연구나 노인 집단에서만 결과가 유의했다. 이러한 요인은 PA 수준이 치매의 영향을 받는 역인과의 가능성을 낳을 수 있다. 긴 추적 기간에 참가자의 PA 수준이 바뀔 수도 있다.",
+   "이 연구에서 우리는 역인과나 회귀 희석 편향이 PA와 치매 사이에 관찰된 관련성에 영향을 주었음을 시사하는 증거를 발견하지 못했다. 따라서 우리의 결과는 PA가 치매에 대해 바꿀 수 있는 중년기 보호적 생활 요인이라는 역할을 뒷받침한다. 그러나 모든 원인 치매와 알츠하이머병의 깔때기 그림은 어느 정도의 출판 편향을 시사했다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-062",
@@ -1113,7 +1479,13 @@
   "title": "Physical activity as a protective factor for dementia and Alzheimer’s disease: systematic review, meta-analysis and quality assessment of cohort and case–control studies",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "이 증거에는 연구 간 상당한 차이와 출판 편향의 가능성을 포함한 한계가 있다.",
+  "context_ko": [
+   "모든 원인 치매의 평균 발생률은 10.9%였다(분석에 포함된 총 n=257 983). 가장 낮은 PA 범주와 비교했을 때, 더 높은 PA 범주의 통합 RR은 모든 원인 치매의 위험 감소와 관련을 보였다(RR 0.80, 95% CI 0.77~0.84)(그림 2, 표 1). 평균 추적 기간은 12.9년(SD 9.5)이었고, 평균 기저 나이는 67.0세(SD 12.9)였다.",
+   "연구들 사이에 상당한 이질성이 있었지만(I2=68.7%), 기저 나이, 추적 기간, 연구의 질 어느 것도 이 관련성을 유의하게 바꾸지 않았다(표 1).",
+   "추적이 최소 20년인 16편의 연구에서도 결과는 비슷했다(RR 0.79, 95% CI 0.71~0.87, 평균 기저 나이 50.5세(SD 7.8), 평균 추적 27.6년(SD 5.1), 추적 시 치매가 있는 참가자 비율 14.6%). 질이 높은 네 편의 연구에서 통합 RR은 0.82(95% CI 0.67~0.99)였고, 평균 기저 나이는 48.2세(SD 3.5), 평균 추적은 23.2년(SD 4.5), 추적 시 치매가 있는 참가자는 7.6%였다. 이는 전체 연구의 통합 RR 0.80과 매우 비슷했다(표 1)."
+  ]
  },
  {
   "pair_id": "main-063",
@@ -1131,7 +1503,13 @@
   "title": "Mitochondrial DNA damage as a potential biomarker of LRRK2 kinase activity in LRRK2 Parkinson’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?"
+  "question_ko": "LRRK2 유전자 변이가 있는 파킨슨병 환자의 면역세포에서 LRRK2 효소가 얼마나 활발한지 보여 주는 지표로 제안된 변화는 무엇인가?",
+  "claim_ko": "LRRK2 억제제 처리는 증가한 mtDNA 손상을 건강한 대조군 수준 쪽으로 되돌렸다.",
+  "context_ko": [
+   "LRRK2(류신 풍부 반복 키나아제 2)는 파킨슨병(PD) 치료의 유망한 표적이며, LRRK2 키나아제 억제제는 현재 초기 임상시험에서 시험되고 있다. 성공 가능성을 최대한 높이려면 바이오마커의 안내를 받아 임상시험에 들어가는 것이 핵심이다. LRRK2 인산화와 LRRK2의 기질인 Rab10의 인산화가, LRRK2 키나아제 억제에서 약이 표적에 작용했는지 보는 바이오마커로 제안되어 왔다. 그러나 생물학적 반응이 일어났음을 보여 줄 약력학적 바이오마커는 없다. 우리는 이전에 LRRK2 G2019S 돌연변이가 미토콘드리아 DNA(mtDNA) 손상을 일으키며, 이것이 LRRK2 키나아제 활성에 의존한다는 것을 발견했다. 여기서 우리는 mtDNA 손상 측정이 LRRK2 키나아제 활성의 \"대리 지표\"이며, 결과적으로 키나아제 억제제 활성의 대리 지표일 가능성을 탐색했다. LRRK2 G2019S 돌연변이가 있는 파킨슨병 환자에게서 얻은 면역세포에서는 대조군에 비해 미토콘드리아 DNA 손상이 뚜렷하게 증가했다.",
+   "여러 종류의 LRRK2 키나아제 억제제로 처리한 뒤, mtDNA 손상이 건강한 대조군 수준으로 완전히 되돌아오는 것이 관찰되었고, 이는 LRRK2 탈인산화 측정값과 상관이 있었다.",
+   "종합하면, mtDNA 손상 수준의 평가는 달라진 키나아제 활성을 민감하게 재는 척도가 될 수 있고, 임상 연구에서 LRRK2 키나아제 조절의 더 폭넓은 정보를 제공할 수 있다."
+  ]
  },
  {
   "pair_id": "main-064",
@@ -1149,7 +1527,13 @@
   "title": "P2X7R antagonists in chronic stress-based depression models: a review",
   "year": 2021,
   "article_type": "review-article",
-  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?"
+  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?",
+  "claim_ko": "이 리뷰에 기술된 P2X7R 길항제 연구들은 UCMS 또는 CUS 방식을 사용해 동물을 만성 스트레스에 노출했다.",
+  "context_ko": [
+   "",
+   "우울증 유사 행동을 유도하기 위해, 연구 중 두 편은 UCMS[예측할 수 없는 만성 경도 스트레스] 방식을 적용했고, 나머지는 CUS[만성 예측 불가 스트레스]를 사용했다.",
+   "CSD[만성 사회적 패배] 방식을 사용한 연구는 한 편도 찾을 수 없었다. 여러 스트레스 방식에 쓰인 자극은 거의 같지만, 보고의 상세함은 연구마다 달랐다. 이는 특히 자극의 지속 시간과 동물이 한 가지 또는 여러 자극에 노출된 총 시간에서 그러했다. 모든 연구는 스트레스 요인을 무작위로 적용했다고 보고했고 하루에 최소 한 가지 스트레스 요인을 사용했다. Farooq 등(2018)만이 9주 UCMS 과정 동안 스트레스 요인의 밀도를 하루 다섯 번까지 점차 늘렸다. 스트레스 자극과 그 구성은 연구들 사이에 일부 겹친다. 모두 일주기 리듬을 방해했고 우리 흔들기, 기울이기 또는 회전을 적용했다. 세 편은 온도 기반 스트레스를 사용했고, 절반은 움직임 제한이나 먹이와 물의 박탈을 사용했다. 꼬리 집기나 스트로보 조명 같은 스트레스 요인은 한 편에서만 발견되었다. 모든 스트레스 방식에서 정신물리적 스트레스 요인이 우세했고, 포식자 소리, 사회적 고립, 과밀 같은 심리사회적 요인은 연구의 절반에서만 무시할 만큼 적은 정도로 쓰였다. 스트레스 방식의 기간은 3, 4, 8, 9주로 연구마다 달랐다."
+  ]
  },
  {
   "pair_id": "main-065",
@@ -1167,7 +1551,13 @@
   "title": "Inhibition of Parkinson’s disease–related LRRK2 by type I and type II kinase inhibitors: Activity and structures",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?"
+  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?",
+  "claim_ko": "I형 억제제는 LRRK2를 닫힌 활성 유사 입체구조로 안정화한다.",
+  "context_ko": [
+   "LRRK2에 선택적인 II형 억제제의 필요성은 치료 가능성에만 국한되지 않는다. 위에 나열한 최근의 LRRK2 구조 연구들은, 키나아제가 이끄는 LRRK2의 입체구조 변화가 LRRK2의 활성화와 세포 내 위치에 중심적 역할을 할 가능성이 높음을 분명히 했다.",
+   "LRRK2 키나아제 도메인을 닫힌 활성 유사 입체구조로 안정화하거나(I형 억제제) 열린 비활성 입체구조로 안정화하는(II형 억제제) 시약을 갖추면, 세포와 생체 내에서 LRRK2의 촉매 기능과 골격 기능을 나누어 분석하는 능력에 큰 영향을 줄 것이다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-066",
@@ -1185,7 +1575,13 @@
   "title": "Hippocampal volume changes after (R,S)-ketamine administration in patients with major depressive disorder and healthy volunteers",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?"
+  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?",
+  "claim_ko": "치료 저항성 우울증이 있는 사람을 대상으로 한 별도의 케타민 시험에서, 기저 시점이나 연구의 어느 시점에서도 우울증군과 건강한 자원자군 사이에 해마 전체 부피의 차이는 발견되지 않았다.",
+  "context_ko": [
+   "이 연구는 같은 사람에게 3T와 7T 영상을 반복 촬영하여, (a) 이중맹검 위약 대조 케타민 시험 동안 치료 저항성 우울증(TRD) 환자와 건강한 자원자(HV)의 종단적 차이, (b) 자기장 세기가 다른 스캐너 사이에서 해마와 편도체 세부 영역 부피의 측정 신뢰도를 조사했다.",
+   "기저 시점이나 연구 중 어느 시점에서도 TRD가 있는 사람과 HV 사이에 해마 전체 부피의 차이는 발견되지 않았다.",
+   "주입 후 급성기 촬영(약 2일)에서 TRD 환자는 케타민과 위약 사이에 왼쪽 편도체 전체 부피의 측정 가능한 증가가 관찰되었다. 편도체 전체 부피에서 TRD가 있는 사람과 HV 사이의 다른 차이는 발견되지 않았다. 케타민 후 해마와 편도체 세부 영역 부피의 몇 가지 차이는 다중 비교 보정을 견디지 못했다. 같은 자기장 세기 안에서의 신뢰도는 세부 영역보다 해마 전체와 편도체 전체에서 가장 좋았다. 7T 분할은 3T보다 다이스 지표 겹침이 더 좋았지만, ICC 값은 두 자기장 세기 모두에서 모든 세부 영역에 걸쳐 고르게 높았다. 평균적으로 3T의 부피 추정치는 7T의 추정치보다 약간 컸다."
+  ]
  },
  {
   "pair_id": "main-067",
@@ -1203,7 +1599,13 @@
   "title": "The motor prodromes of parkinson’s disease: from bedside observation to large-scale application",
   "year": 2019,
   "article_type": "review-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "후각 저하, 렘수면 행동장애, 우울증, 변비는 진단 전에 나타날 수 있는 것으로 인정되는 비운동 특징이다.",
+  "context_ko": [
+   "파킨슨병을 일으키는 병리 과정이 임상 진단을 받기 몇 년 전에 시작된다는 충분한 증거가 있다.",
+   "지난 15년 동안 일부 환자에게 전구기[진단 전 초기 증상이 나타나는 시기]가 존재한다는 데 많은 관심이 있었으며, 특히 후각 저하, 렘수면 장애, 우울증, 변비 같은 비운동 증상에 초점이 맞춰졌다.",
+   "파킨슨병의 진단 기준이 운동완만[움직임이 느려짐]의 존재에 달려 있다는 점을 고려하면, 진단 전 단서로서 미세한 운동 기능 이상의 가능성에 대한 연구가 훨씬 적었다는 것은 다소 놀랍다. 이 리뷰는 초기 운동 특징에 초점을 맞추고, 이를 발견하고 측정하는 방법에 대해 몇 가지 조언을 제공한다."
+  ]
  },
  {
   "pair_id": "main-068",
@@ -1221,7 +1623,13 @@
   "title": "Type II kinase inhibitors that target Parkinson’s disease–associated LRRK2",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?"
+  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?",
+  "claim_ko": "II형 LRRK2 키나아제 억제제는 키나아제 도메인을 비활성의 열린 입체구조로 안정화하여, 조절 αC 나선을 풀어 주고 DYG 모티프를 \"DYG out\" 입체구조로 옮긴다.",
+  "context_ko": [
+   "지금까지 발표된 모든 LRRK2 키나아제 억제제는 I형 억제제로, 키나아제 활성 부위에 결합해 활성 유사/닫힌 입체구조를 안정화한다(그림 1B). 이와 달리 GZD-824와 레바스티닙을 포함한 광범위 II형 억제제가 LRRK2를 효율적으로 표적으로 삼지만, LRRK2의 비활성 입체구조를 표적으로 삼는 효과를 연구하는 데 쓸 수 있는, 선택성이 높은 II형 LRRK2 억제제는 현재 발표된 것이 없다. 따라서 LRRK2에 특이적인 II형 키나아제 억제제를 만드는 것은 LRRK2의 세포 기능을 탐구하고 LRRK2 치료제를 더 개발하는 데 매우 중요하다.",
+   "II형 억제제는 비활성/열린 키나아제 입체구조를 안정화한다(그림 1C). 키나아제 활성 부위의 먼 뒤쪽 주머니까지 뻗어 들어가, 조절 αC 나선을 풀어 줌으로써 중요한 염다리를 깨뜨린다. 이러한 교란은 LRRK2 키나아제 활성 부위의 DYG 모티프의 Y(다른 키나아제에서 흔한 DFG 모티프의 F)가 뒤쪽 주머니에 들어가 D를 촉매 작용이 가능한 위치에 놓는 것(\"DYG in\" 입체구조)을 막고, 대신 DYG를 \"DYG out\" 입체구조에 놓는다(그림 1C).",
+   "선택적 I형 억제제와 비선택적 II형 억제제가 결합한 LRRK2에 대해 우리 연구진과 다른 연구진이 최근 얻은 극저온 전자현미경(cryo-EM) 구조는, 두 가지 주요 키나아제 억제제 종류가 결합하는 방식의 핵심 구조 차이를 밝혀, 새로운 억제 화합물을 합리적으로 설계할 길을 열었다."
+  ]
  },
  {
   "pair_id": "main-069",
@@ -1239,7 +1647,13 @@
   "title": "A systematic review of gut microbiota composition in observational studies of major depressive disorder, bipolar disorder and schizophrenia",
   "year": 2022,
   "article_type": "review-article",
-  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?"
+  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?",
+  "claim_ko": "한 체계적 문헌고찰은 MDD 분석 중 소수가 대조군보다 MDD 사례에서 더 낮은 알파 다양성을 발견했다고 보고했다. 13%(86개 분석 중 11개)이다.",
+  "context_ko": [
+   "정신질환별로 나누어 보면, MDD 연구의 대다수에서 알파 다양성의 차이에 대한 증거가 없었다(79%; 86개 분석 중 68개).",
+   "그러나 적은 수에서는 MDD 사례의 알파 다양성이 대조군에 비해 더 낮거나(13%; 86개 분석 중 11개) 더 높다고(8%; 86개 분석 중 7개) 보고했다.",
+   "조현병(SZ) 분석에서도 비슷한 양상이 관찰되어 SZ 연구 대부분에서 차이가 없었지만(81%; 63개 분석 중 51개), 적은 수의 연구에서는 알파 다양성이 더 낮거나(16%; 63개 분석 중 10개) 더 높다는(3%; 63개 분석 중 2개) 증거가 있었다. 양극성장애(BD)의 결과도 비슷했지만(63%에서 차이 없음; 24개 분석 중 15개), 다른 질환에 비해 더 큰 비율의 연구가 더 낮은 알파 다양성을 보고했고(33%; 24개 분석 중 8개), 단 한 편만 더 높은 알파 다양성을 보고했다(4%)(그림 2A)."
+  ]
  },
  {
   "pair_id": "main-070",
@@ -1257,7 +1671,13 @@
   "title": "Efficacy and safety of passive immunotherapies targeting amyloid beta in Alzheimer’s disease: A systematic review and meta-analysis",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "아밀로이드를 노리는 항체 약물은 초기 알츠하이머병의 인지 저하를 얼마나 늦추는가?"
+  "question_ko": "아밀로이드를 노리는 항체 약물은 초기 알츠하이머병의 인지 저하를 얼마나 늦추는가?",
+  "claim_ko": "보고된 CDR-SB 차이는 크기가 크지 않다. 더 넓은 항체 메타분석은 위약 대비 평균차 −0.25점을 발견했다.",
+  "context_ko": [
+   "",
+   "통계적으로 유의했지만, 인지 저하를 늦추는 것과 관련된 효과 크기는 작았다. 단클론항체(mAb) 치료와 위약 사이의 평균차(MD)는 18점 CDR-SB[치매 진행 정도 점수]에서 −0.25로, MCI 환자에서 임상적으로 의미 있는 변화로 흔히 받아들여지는 기준인 0.50보다 작다.",
+   "또한 ADAS-Cog를 척도로 사용했을 때 표준화 평균차(SMD)의 절댓값은 0.2 미만으로, 마찬가지로 작은 효과를 나타냈다. 뇌 Aβ 부담을 줄이는 생물학적 효과가 없었거나 훨씬 낮은 용량으로 투여된 솔라네주맙과 바피뉴주맙을 제외한 뒤에도, 나머지 항체와 위약 사이의 SMD는 −0.12로 남아 작은 효과를 나타냈다. 중요하게도, 군당 참가자가 200명 미만인 작은 연구를 포함한 민감도 분석은 ADAS-Cog에서 일관된 결과를 보여, 우리 결과의 견고함을 확인한다. 이 결과는 같은 약물 계열에 대한 이전 결과와 일치한다. 이질성의 원인을 탐색하기 위해 여러 메타회귀 분석을 수행했다. 레카네맙에 비해 바피뉴주맙은 인지 저하를 늦추는 효과가 작았는데, 다른 약물 시험에 쓰인 것보다 3~10배 낮은, 훨씬 낮은 용량 때문일 가능성이 높다. 이는 관찰된 효능 부족이 바피뉴주맙의 고유한 성질이 아니라 불충분한 투여에서 비롯되었을 수 있음을 나타낸다. 레카네맙과 도나네맙처럼 초기 AD 환자에 초점을 맞춘 긍정적 시험을 반영하듯, 초기 AD 환자 모집과 인지 저하 지연 사이에 유의한 상호작용이 관찰되었다. 그러나 레카네맙과 도나네맙이 후기 환자에 미치는 영향은 시험이 부족해 여전히 불분명하며, 향후 실제 임상 자료를 기다려야 한다."
+  ]
  },
  {
   "pair_id": "main-071",
@@ -1275,7 +1695,13 @@
   "title": "Type II kinase inhibitors that target Parkinson’s disease–associated LRRK2",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?"
+  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?",
+  "claim_ko": "II형 억제제는 LRRK2를 열린 비활성 입체구조로 안정화하며, DYG 모티프는 \"DYG-out\" 상태에 있다.",
+  "context_ko": [
+   "지금까지 발표된 모든 LRRK2 키나아제 억제제는 I형 억제제로, 키나아제 활성 부위에 결합해 활성 유사/닫힌 입체구조를 안정화한다(그림 1B). 이와 달리 GZD-824와 레바스티닙을 포함한 광범위 II형 억제제가 LRRK2를 효율적으로 표적으로 삼지만, LRRK2의 비활성 입체구조를 표적으로 삼는 효과를 연구하는 데 쓸 수 있는, 선택성이 높은 II형 LRRK2 억제제는 현재 발표된 것이 없다. 따라서 LRRK2에 특이적인 II형 키나아제 억제제를 만드는 것은 LRRK2의 세포 기능을 탐구하고 LRRK2 치료제를 더 개발하는 데 매우 중요하다.",
+   "II형 억제제는 비활성/열린 키나아제 입체구조를 안정화한다(그림 1C). 키나아제 활성 부위의 먼 뒤쪽 주머니까지 뻗어 들어가, 조절 αC 나선을 풀어 줌으로써 중요한 염다리를 깨뜨린다. 이러한 교란은 LRRK2 키나아제 활성 부위의 DYG 모티프의 Y(다른 키나아제에서 흔한 DFG 모티프의 F)가 뒤쪽 주머니에 들어가 D를 촉매 작용이 가능한 위치에 놓는 것(\"DYG in\" 입체구조)을 막고, 대신 DYG를 \"DYG out\" 입체구조에 놓는다(그림 1C).",
+   "선택적 I형 억제제와 비선택적 II형 억제제가 결합한 LRRK2에 대해 우리 연구진과 다른 연구진이 최근 얻은 극저온 전자현미경(cryo-EM) 구조는, 두 가지 주요 키나아제 억제제 종류가 결합하는 방식의 핵심 구조 차이를 밝혀, 새로운 억제 화합물을 합리적으로 설계할 길을 열었다."
+  ]
  },
  {
   "pair_id": "main-072",
@@ -1293,7 +1719,13 @@
   "title": "Efficacy and safety of repetitive transcranial magnetic stimulation for major depressive disorder in Chinese patients: A systematic review and meta-analysis",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "그렇다. 이 체계적 문헌고찰과 메타분석은 주요우울장애가 있는 중국 성인에서 rTMS 프로토콜을 구체적으로 평가했다.",
+  "context_ko": [
+   "주요우울장애(MDD)는 중국에서 상당한 부담을 주며, 많은 환자가 기존 치료에 충분히 반응하지 않는다. 반복 경두개 자기자극(rTMS)과 그 패턴 변형인 간헐적 세타 버스트 자극(iTBS)은 가능성을 보였지만, 중국인 집단에서의 포괄적 증거는 제한적이다.",
+   "이 체계적 문헌고찰과 메타분석은 MDD가 있는 중국 성인에서 rTMS 프로토콜의 효능과 안전성을 평가했다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-073",
@@ -1311,7 +1743,13 @@
   "title": "Antidepressant outcomes of high-frequency repetitive transcranial magnetic stimulation (rTMS) with F8-coil and deep transcranial magnetic stimulation (DTMS) with H1-coil in major depression: a systematic review and meta-analysis",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "F8 또는 H1 코일을 사용한 실제 자극에 대한 통합 메타분석은 10회 후 29%의 반응률을 보고했다.",
+  "context_ko": [
+   "열두 편의 연구가 반응률과 관해율을 보고했다(F8 코일 k = 6, H1 코일 k = 6).",
+   "두 코일(F8 코일 또는 H1 코일) 중 하나로 10회 자극한 뒤 환자 271명 중 총 66명이 반응했다(통합 반응률 29%; 표 5; 그림 2b).",
+   "효과 크기들 사이에 중간 정도의 이질성이 있었다(I2 = 49%). 하위 집단 분석에 따르면 반응률은 연구 설계(RCT 대 공개)나 치료 유형(항우울제에 추가 대 단독요법)에 좌우되지 않았고, 메타회귀에서 인구학적 특성, 환자의 임상 특성, 자극 조건을 포함한 어떤 요인으로도 예측되지 않았다(표 5). 그러나 자료의 경향은 통합 반응률이 RCT(26%)에 비해 공개 설계 연구(32%)에서 더 높고(p = .082; 추가 파일 1: 그림 S4a), 단독요법(23%)에 비해 항우울제를 함께 쓰는 환자를 대상으로 한 연구(31%)에서 더 높은 경향이 있음을 나타낸다(p = .079; 표 5; 추가 파일 1: 그림 S4b). 이 분석에서 출판 편향의 증거는 거의 없었다(표 5; 추가 파일 1: 그림 S5)."
+  ]
  },
  {
   "pair_id": "main-074",
@@ -1329,7 +1767,13 @@
   "title": "Pathways to schizophrenia: Divergent effects of childhood trauma and polygenic risk on cognition and subcortical dynamics",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?"
+  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?",
+  "claim_ko": "이 연구의 조현병 환자 표본에서, 더 높은 다유전자 위험은 띠-덮개 연결망과 피질하 연결망 사이의 더 낮은 동적 기능적 연결성과 관련이 있었다.",
+  "context_ko": [
+   "",
+   "이번 연구에서 우리는 PRS[다유전자 위험 점수]가 가장 높은 조현병 환자와 가장 낮은 조현병 환자를 비교했을 때, CON[띠-덮개 연결망]과 SUB[피질하] 연결망 사이의 동적 기능적 연결성(dFC)에 유의한 차이를 관찰했다. 구체적으로, PRS가 낮은 환자는 PRS가 높은 환자보다 CON–SUB dFC가 더 높았다.",
+   "앞쪽 띠이랑피질과 앞쪽 전전두피질 같은 영역을 포함하는 CON은 인지 조절과 수행 감시에 매우 중요하며, SUB 연결망은 정서 조절과 보상 처리의 중심인 선조체, 시상, 편도체 같은 피질하 구조를 포함한다."
+  ]
  },
  {
   "pair_id": "main-075",
@@ -1347,7 +1791,13 @@
   "title": "Efficacy and safety of repetitive transcranial magnetic stimulation for major depressive disorder in Chinese patients: A systematic review and meta-analysis",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?"
+  "question_ko": "여러 연구를 합친 결과, 반복 경두개 자기자극(rTMS)은 여러 환자 집단의 우울증에 얼마나 효과가 있는가?",
+  "claim_ko": "중국의 MDD 연구들에서, 실제 경두개 자기자극은 가짜 자극에 비해 관해를 유의하게 개선했다.",
+  "context_ko": [
+   "",
+   "총 311명이 참여한 다섯 편의 연구가 관해율을 보고했다. 유의한 이질성은 관찰되지 않아(I² = 0%, P = .75) 고정효과 모형을 적용했다. 통합 결과는 실제 경두개 자기자극이 가짜 자극에 비해 관해율을 유의하게 개선했음을 보여 주었다(OR = 2.68, 95% CI: 1.61–4.48, P = .0007; 그림 6).",
+   ""
+  ]
  },
  {
   "pair_id": "main-076",
@@ -1365,7 +1815,13 @@
   "title": "Brain-derived neurotrophic factor serum levels following ketamine and esketamine intervention for treatment-resistant depression: secondary analysis from a randomized trial",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?"
+  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?",
+  "claim_ko": "치료 24시간 후와 7일 후의 혈청 BDNF 수준은 케타민군과 에스케타민군 사이에 다르지 않았다.",
+  "context_ko": [
+   "",
+   "결론적으로, 치료 24시간 후와 7일 후의 혈청 BDNF 수준 측정값은 케타민군과 에스케타민군 사이에 다르지 않았고, BDNF 수준은 두 약물 어느 쪽의 치료 반응과도 관련이 없었다.",
+   "이 부정적 결과는 케타민의 항우울 작용 기전에서 BDNF의 역할을 부정하기보다, 이러한 주입 후 시점이 말초 BDNF 측정에 가장 적절하지 않을 수 있음을 시사하는 것일 수 있다. 케타민 형태에 따른 이러한 차이 효과의 가능성을 밝히려면 더 큰 표본의 추가 연구가 필요할 것이다. 추가로, 케타민 주입 후 더 짧은 기간 안에 BDNF를 측정할 것을 제안하는데, 이 신경영양인자의 변동을 탐지하기에 더 적합한 시기일 수 있기 때문이다."
+  ]
  },
  {
   "pair_id": "main-077",
@@ -1383,7 +1839,13 @@
   "title": "Intraoperative Esketamine and Postpartum Depression Among Women With Cesarean Delivery",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "제왕절개 수술 중 에스케타민을 맞은 여성과 식염수를 맞은 여성에서 6주째 산후우울증 발생 비율은 각각 얼마였는가?"
+  "question_ko": "제왕절개 수술 중 에스케타민을 맞은 여성과 식염수를 맞은 여성에서 6주째 산후우울증 발생 비율은 각각 얼마였는가?",
+  "claim_ko": "산후 6주에 산후우울증은 제왕절개 수술 중 에스케타민을 받은 여성의 10.4%에서 발생한 반면, 대조군에서는 19.5%에서 발생했다.",
+  "context_ko": [
+   "총 308명의 임신부가 두 군 중 하나에 무작위로 배정되었다. 에스케타민군(n = 154; 평균 [SD] 나이 31.57 [4.26]세)과 대조군(n = 154; 평균 [SD] 나이 32.53 [7.74]세)이다.",
+   "산후우울증(PPD) 발생률은 산후 6주에 대조군에 비해 에스케타민군에서 유의하게 낮았다(10.4% [16명] 대 19.5% [30명]; 상대위험도 0.53; 95% CI 0.30-0.93; P = .02).",
+   ""
+  ]
  },
  {
   "pair_id": "main-078",
@@ -1401,7 +1863,13 @@
   "title": "Infiltrating peripheral monocyte TREM-1 mediates dopaminergic neuron injury in substantia nigra of Parkinson’s disease model mice",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?"
+  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?",
+  "claim_ko": "MPTP로 유도한 파킨슨병 쥐 모델에서, 유전적 또는 약리학적 TREM-1 억제는 단핵구 침투와 신경염증을 줄이면서 도파민 신경세포를 보존하고 운동 기능을 개선했다.",
+  "context_ko": [
+   "신경염증은 파킨슨병(PD) 발병의 핵심 요인이다. 중추신경계(CNS)의 활성화된 미세아교세포와 말초 면역세포의 침투는 도파민 신경세포 소실에 기여한다. 그러나 PD에서 말초 면역 반응, 특히 골수계 세포에 발현되는 촉발 수용체-1(TREM-1)의 역할은 여전히 불분명하다. MPTP로 유도한 PD 쥐 모델을 이용해, 흑질 치밀부(SNpc)의 TREM-1 발현과 단핵구 침투를 조사했다. 우리는 MPTP가 말초 단핵구를 증가시키며, 말초 단핵구를 제거하면 SNpc에서 MPTP의 신경독성으로부터 보호됨을 발견했다.",
+   "유전적 방법과 약리학적 방법 모두에서, TREM-1 억제는 단핵구 침투를 줄이고 신경염증을 완화하며 도파민 신경세포를 보존하여 운동 기능을 개선했다.",
+   "또한 PD 모델 쥐에서 얻은 TREM-1 발현 단핵구를 아무 처치도 받지 않은 쥐에 옮겨 넣자 신경세포 손상과 운동 장애가 유발되었다. 이러한 결과는 PD 진행에서 말초 단핵구와 TREM-1의 결정적인 역할을 강조하며, TREM-1을 표적으로 하는 것이 PD의 도파민 신경퇴행과 운동 기능 이상을 막는 유망한 치료 접근이 될 수 있음을 시사한다."
+  ]
  },
  {
   "pair_id": "main-079",
@@ -1419,7 +1887,13 @@
   "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "이 연구는 분광학을 바탕으로 세 아형 사이에 큰 입체구조 차이가 없음을 발견했다.",
+  "context_ko": [
+   "원편광 이색성(CD) 분광법과 트립토판 형광을 사용해 세 아형의 이차 구조와 삼차 구조에 있을 수 있는 차이를 조사했다.",
+   "스펙트럼 차이는 무시할 만큼 작게 관찰되어, 세 단백질 사이에 큰 입체구조 차이가 없음을 시사했다(그림 3a, b).",
+   "Dichroweb을 이용한 CD 스펙트럼 분석은 세 아형 모두 알파나선 함량이 약 58%이며(표 3) 서로 유의한 차이가 없음을 보였다(일원분산분석: F(2,9)=4.197, p > 0.05)."
+  ]
  },
  {
   "pair_id": "main-080",
@@ -1437,7 +1911,13 @@
   "title": "Default Mode Network Connectivity and Social Dysfunction in Major Depressive Disorder",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?"
+  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?",
+  "claim_ko": "주요우울장애가 있는 사람을 대상으로 한 한 연구에서, 더 큰 사회적 기능 이상은 특정 전두 영역의 줄어든 DMN 연결성과 연관되었다.",
+  "context_ko": [
+   "주요우울장애(MDD)에서는 사회적 기능이 자주 저해되지만, 그 바탕의 신경생물학에 대한 완전하고 통합된 이해는 부족하다. 뇌의 디폴트 모드 네트워크(DMN) 연결의 교란은 최적이 아닌 사회적 처리와 관련될 수 있으므로, 연관 요인일 수 있다. 그러나 MDD 환자에서 DMN의 연결 온전성을 사회적 기능 이상과 관련지어 명시적으로 연구한 적은 없다. 우리는 휴지기 fMRI 자료에 독립성분분석과 이중회귀를 적용해, MDD 환자 74명(여성 66.2%, 평균 나이 = 36.9, SD = 11.9)에서 사회적 기능 이상(외로움, 사회적 장애, 작은 사회 관계망을 합친 지표)과 관련된 DMN 내재적 기능적 연결성을 탐색했다. 범주 분석은 사회적 기능 이상이 큰 MDD군과 작은 MDD군 사이에 DMN 연결성이 다른지 조사했고, 차원 분석은 MDD 환자 전반에서 사회적 기능 이상과 DMN 연결성의 선형 관련성을 조사했다. 통계적 임계값 설정과 다중 비교 보정에는 가족별 오류(FWE)를 보정한 임계값 없는 군집 강화(TFCE)를 사용했다(P < 0.05).",
+   "분석 결과는 MDD 환자의 더 큰 사회적 기능 이상을 줄어든 DMN 연결성, 구체적으로 앞쪽 내측 전전두피질과 뒤쪽 위이마이랑의 연결성 감소와 조심스럽게 연결했다.",
+   "이 예비 결과는 DMN 연결 변화가 MDD의 사회적 기능 이상과 관련이 있을 가능성을 짚어 주며, 그 바탕의 신경생물학에 대한 이해를 높일 수 있다."
+  ]
  },
  {
   "pair_id": "main-081",
@@ -1455,7 +1935,13 @@
   "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "화학적 변성에서 E4는 E2와 E3보다 더 낮은 변성제 농도에서 접힌 상태에서 중간 상태로의 전이에 도달했고, E2는 중간 상태에서 풀린 상태로의 전이에 E3와 E4보다 약간 더 많은 변성제가 필요했다.",
+  "context_ko": [
+   "화학적 변성은 세 아형 모두에서 여러 단계의 풀림 곡선을 보였으며, 이는 Morrow 등이 기술한 C 말단 도메인과 N 말단 도메인의 독립적 풀림과 일치한다. 이 경우 사용한 3상태 모형이 경험적이므로 곡선으로 각 전이의 ΔG°H2O와 기울기 m값을 완전히 도출할 수는 없지만, 우리는 각 전이의 중간점에 해당하는 겉보기 변성제 농도의 작은 차이를 해석한다.",
+   "한편으로, 접힌 상태에서 중간 상태로의 전이는 ApoE2와 ApoE3에서 매우 비슷했지만, ApoE4에서는 더 낮은 변성제 농도에서 일어났다. 다른 한편으로, 중간 상태에서 풀린 상태로의 전이는 ApoE3와 ApoE4 사이에서 가장 비슷했고, ApoE2는 약간 더 높은 변성제 농도가 필요했다.",
+   "다른 연구자들은 해당 전체 길이 단백질과 함께 10kDa 카복시 말단 도메인과 22kDa 아미노 말단 도메인을 살펴 화학적 변성 연구를 더 진행했다. 그 자료로 첫 번째 전이는 10kDa 카복시 조각의 풀림에, 두 번째 전이는 22kDa 아미노 말단 도메인의 풀림에 해당하는 것으로 보았으며, 화학적 안정성의 순서는 같다고 보고했다."
+  ]
  },
  {
   "pair_id": "main-082",
@@ -1473,7 +1959,13 @@
   "title": "Physical activity in preclinical Alzheimer disease: current evidence and implications for multimodal longitudinal research",
   "year": 2026,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "이 관련성을 신체 활동을 늘리면 치매 위험이 떨어지게 된다는 증명으로 다루어서는 안 된다.",
+  "context_ko": [
+   "주 분석은 행동 측정값이 이후의 인지, 기능, 타우 변화 궤적과 관련이 있는지, 그리고 이 관련성이 기저 아밀로이드 부담에 따라 달라지는지 평가한다. 결과물은 인구 수준의 추정치와 그 불확실성이다. 교란, 탈락, 역인과, 독립적 재현은 명시적으로 고려해야 한다.",
+   "이러한 분석은 신체 활동(PA)을 바꾸는 것의 인과적 효과를 입증하지 않는다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-083",
@@ -1491,7 +1983,13 @@
   "title": "The research progress on effective connectivity in adolescent depression based on resting-state fMRI",
   "year": 2025,
   "article_type": "systematic-review",
-  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?"
+  "question_ko": "뇌 영상 연구들은 우울증 환자의 디폴트 모드 네트워크 연결성에 대해 무엇을 발견했는가?",
+  "claim_ko": "한 리뷰는 우울증에서 불안정한 DMN 연결, 특히 내측 전전두피질과 뒤쪽 띠이랑피질 사이의 불안정한 연결을 보고한다.",
+  "context_ko": [
+   "사람의 자기 인식은 주로 쉬는 동안 작동하는 중요한 뇌 기능 연결망인 디폴트 모드 네트워크(DMN)에 의해 촉진된다. 그 중심 영역은 양쪽 하두정소엽(IPL), 앞쪽 쐐기소엽, 뒤쪽 띠이랑피질(PCC), 내측 전전두피질(mPFC)을 포함하며, 사회적 인지, 자기 성찰, 정서 조절과 연관된다.",
+   "또한 연구에 따르면 뚜렷한 우울증이 있는 환자는 DMN 뇌 영역 연결이 불안정하며, 특히 mPFC와 PCC 사이가 그러하고, 이는 반추 증상과 지속적으로 부정적인 자기 성찰을 낳을 수 있다.",
+   "또한 재발성 우울증 환자에서 연구자들은 원발성 우울증 환자보다 등쪽 주의 연결망(DAN), 현저성 연결망(SN), DMN 사이의 유효 연결(EC)이 더 유의하게 교란되어 있음을 발견했다. 이는 연결망 간 결합 장애가 우울증 병리 기전의 일부임을 시사한다. 이러한 결과는 우울증의 연결망 연결에 대한 이해에 기여할 수 있다."
+  ]
  },
  {
   "pair_id": "main-084",
@@ -1509,7 +2007,13 @@
   "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "보고된 녹는점 순서는 E2가 최소한 E3만큼 안정하고, E3와 E4는 거의 비슷한 것이었다.",
+  "context_ko": [
+   "CD는 세 아형 모두 21°C에서 측정했을 때 생리적 pH에서 비슷한 알파나선 함량을 가짐을 보여 준다. 이는 15°C에서 아형 간 알파나선 함량의 차이를 보고하고 ApoE4의 알파나선이 가장 적다고 한 다른 연구들과 대비된다. 여기서 온도 변성과 화학적 변성 연구는 세 아형의 풀림에 대한 안정성 차이가 매우 작음을 밝혔다.",
+   "녹는 곡선은 2상태 풀림의 특징인 S자 모양을 보였으며, 녹는점은 Tm(E2) ≥ Tm(E3) ≈ Tm(E4)로, 안정성 순서 면에서 이전에 보고된 결과와 일치한다.",
+   "그러나 생리적 온도인 37°C에서 세 아형 모두 이차 구조 함량과 풀린 비율이 매우 비슷하다는 점을 강조하는 것도 중요하다."
+  ]
  },
  {
   "pair_id": "main-085",
@@ -1527,7 +2031,13 @@
   "title": "Diagnostic Accuracy of a Plasma Phosphorylated Tau 217 Immunoassay for Alzheimer Disease Pathology",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?"
+  "question_ko": "혈액 p-tau217 검사는 뇌 영상에서 보이는 알츠하이머병 변화를 얼마나 정확하게 반영하는가?",
+  "claim_ko": "혈장 p-tau217은 연구된 코호트 전반에서 AUC 0.92–0.96으로 높아진 아밀로이드 병리를 식별했다.",
+  "context_ko": [
+   "이 연구에는 786명이 참여했다(평균 [SD] 나이 66.3 [9.7]세; 여성 504명 [64.1%], 남성 282명 [35.9%]).",
+   "모든 코호트에 걸쳐 높아진 Aβ(곡선하면적[AUC] 0.92-0.96; 95% CI 0.89-0.99)와 타우 병리(AUC 0.93-0.97; 95% CI 0.84-0.99)를 식별하는 데 높은 정확도가 관찰되었다.",
+   "이 정확도는 비정상 PET 신호를 판정하는 데 있어 뇌척수액 바이오마커와 비슷했다. 3구간 기준을 사용한 비정상 Aβ 병리 검출은 재현 가능한 결과를 냈고 확인 검사를 약 80% 줄였다. 종단적으로 혈장 p-tau217 값은 Aβ 양성인 사람에서만 매년 증가했으며, 타우 양성인 사람에서 증가가 가장 컸다."
+  ]
  },
  {
   "pair_id": "main-086",
@@ -1545,7 +2055,13 @@
   "title": "Parkinson’s disease-associated alterations of the gut microbiome predict disease-relevant changes in metabolic functions",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?"
+  "question_ko": "파킨슨병을 진단받기 몇 년 전부터 나타날 수 있는 초기 증상과 몸의 변화에는 무엇이 있는가?",
+  "claim_ko": "변비는 파킨슨병이 진단되기 최대 20년 전에 시작될 수 있다.",
+  "context_ko": [
+   "파킨슨병(PD)은 유전 요인과 환경 요인이 모두 질병의 발생과 진행에 기여하는 복잡한 다요인 질환이다. 여러 연구가 질병 발생에서 유전 요인의 역할을 밝혔지만, 다양한 환경 및 생활 요인의 역할과 기여는 아직 완전히 이해되지 않았다.",
+   "중요하게도 PD 환자의 약 60%가 변비를 겪으며, 변비는 진단 최대 20년 전부터 시작될 수 있고 전구 증후군의 하나이다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-087",
@@ -1563,7 +2079,13 @@
   "title": "P2X7R antagonists in chronic stress-based depression models: a review",
   "year": 2021,
   "article_type": "review-article",
-  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?"
+  "question_ko": "P2X7 수용체를 막는 약이 우울증 환자에게 효과가 입증된 항우울제인가?",
+  "claim_ko": "이 리뷰는 사람에서 확립된 효능을 보고하는 것이 아니라, 주요우울장애에서 P2X7 수용체 길항제의 위약 대조 2상 연구가 진행 중이었다고 말한다.",
+  "context_ko": [
+   "최근 몇 년 사이 우울증의 개념이 바뀌어, 이제 어느 때보다 면역학적 질병 특징을 포함한다. 그러나 환경 수준에서만 보면 심리사회적 스트레스가 여전히 우울증의 가장 흔하고 주요한 위험 요인이다. 스트레스와 우울증의 신경생물학적 연결과 관련해, 여러 연구가 막에 결합한 ATP 수용체 P2X7(P2X7R)을 통한 퓨린 신호가 매개하는 미세아교세포와 대식세포(M/M) 활성화의 역할을 강조했다. 유전 수준에서는, 사람과 쥐 연구에서 P2RX7 유전자의 다형성과 우울 증상 사이의 관련성이 발견되었다.",
+   "한편, 점점 늘어나는 증거가 우울증의 새로운 약물 표적으로서 P2X7R의 가능성을 강조하며, 주요우울장애에서 P2X7R 길항제를 조사하는 소규모 위약 대조 2상 연구가 진행 중이다.",
+   "그러나 만성 스트레스 기반 우울증 모델에서 P2X7R 길항 약물을 평가한 연구는 소수에 불과하다."
+  ]
  },
  {
   "pair_id": "main-088",
@@ -1581,7 +2103,13 @@
   "title": "Infiltrating peripheral monocyte TREM-1 mediates dopaminergic neuron injury in substantia nigra of Parkinson’s disease model mice",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?"
+  "question_ko": "TREM-1 면역 수용체를 막으면 파킨슨병 환자의 도파민 신경세포를 보호할 수 있는가?",
+  "claim_ko": "제공된 증거는 쥐에서의 결과를 기술하며, TREM-1 차단이 파킨슨병이 있는 사람의 도파민 신경세포를 보호한다는 것을 입증하지 않는다.",
+  "context_ko": [
+   "",
+   "이번 연구에서 우리는 PD 쥐 모델에서 TREM-1의 새로운 역할을 탐색했다.",
+   "우리는 TREM-1 유전자 제거와 약리학적 차단이 Ly6C가 높은 고전적 염증성 단핵구가 SNpc로 모이는 것과 그에 따른 도파민 신경세포 소실의 약화에 미치는 영향에 관해 새로운 결과를 제시했다. 따라서 우리 연구는 PD 모델 쥐에서 말초 염증이 도파민 신경세포 소실에 기여함을 강조하고, 단핵구 TREM-1을 PD 병태생리의 새로운 요인으로 확인하며, 이는 PD 환자를 위한 새로운 전신 치료가 될 수 있다."
+  ]
  },
  {
   "pair_id": "main-089",
@@ -1599,7 +2127,13 @@
   "title": "Hippocampal volume changes after (R,S)-ketamine administration in patients with major depressive disorder and healthy volunteers",
   "year": 2024,
   "article_type": "research-article",
-  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?"
+  "question_ko": "케타민 치료는 우울증 환자의 해마 전체 부피를 바꾸는가?",
+  "claim_ko": "이 연구는 케타민 후 급성기나 중간 시점 촬영에서 어느 쪽 반구, 집단, 스캐너 자기장 세기에서도 해마 전체 부피의 변화가 없음을 발견했다.",
+  "context_ko": [
+   "",
+   "급성기나 중간 시점의 케타민 후 촬영, 또는 위약 투여 후 어느 쪽 반구, 집단, 자기장 세기에서도 해마 전체 부피의 변화는 발견되지 않았다(3T는 그림 2A, 7T는 그림 S2A).",
+   "3T에서 TRD군의 왼쪽 편도체는 급성기 촬영에서 케타민과 위약 조건 사이에 36.61mm3의 증가를 보였다(95% CI [7, 66] mm3, F1,89 = 2.44, p = 0.02). 다른 집단, 반구, 촬영, 자기장 세기에서는 편도체 부피의 다른 변화가 발견되지 않았다(3T는 그림 2B, 7T는 그림 S2B)."
+  ]
  },
  {
   "pair_id": "main-090",
@@ -1617,7 +2151,13 @@
   "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease",
   "year": 2019,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?"
+  "question_ko": "알츠하이머병과 관련된 아포이(ApoE) 단백질의 세 가지 유형(E2, E3, E4)은 실험실에서 구조나 안정성이 서로 다른가?",
+  "claim_ko": "이 연구는 세 아형 모두 전반적으로 안정성과 입체구조가 비슷하다고 보고한다.",
+  "context_ko": [
+   "아포지단백 E4(ApoE4)는 299개 아미노산으로 된 알파나선 단백질의 세 가지(E2, E3, E4) 사람 아형 중 하나이다. ε4 대립유전자의 동형접합은 후기 발병 알츠하이머병(AD) 발생의 주요 유전적 위험 요인이다. ApoE2, ApoE3, ApoE4는 아미노산 112번과 158번 자리에서 다르며, 이 서열 차이가 AD 발생 위험에 관여하는 바탕이 되는 입체구조 차이를 낳을 수 있다. 여기서 우리는 소각 X선 산란, 분석 초원심분리, 원편광 이색성, X선 섬유 회절, 투과전자현미경 등 상호 보완적인 여러 생물물리 방법으로 ApoE 아형의 모양, 올리고머화 상태, 입체구조, 안정성을 비교했다.",
+   "우리는 세 단백질 모두 안정성과 입체구조가 비슷함을 입증하는 심층적이고 확정적인 연구를 제공한다.",
+   "그러나 우리는 ApoE4가 중합하여 물결 모양 필라멘트를 형성하는 경향이 있으며, 이 필라멘트는 교차 베타 아밀로이드 원섬유의 특징을 갖지 않음을 보인다. 또한 ApoE3가 ApoE4 원섬유 형성을 억제한다는 증거를 제시한다. 이 연구는 재조합 ApoE 아형들이 구조나 입체구조 수준에서 유의한 차이를 보이지 않음을 보여 준다. 그러나 ApoE4 아형의 자기 조립은 발병에 역할을 할 수 있으며, 이 결과는 AD 발병의 새로운 계기를 밝힐 기회를 연다."
+  ]
  },
  {
   "pair_id": "main-091",
@@ -1635,7 +2175,13 @@
   "title": "Exploration of the relationship between gut microbiota and fecal microRNAs in patients with major depressive disorder",
   "year": 2022,
   "article_type": "research-article",
-  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?"
+  "question_ko": "우울증이 있는 사람은 없는 사람과 장내 세균의 다양성이 다른가?",
+  "claim_ko": "대변 시료를 사용한 한 MDD 연구에서, 풍부도와 섀넌 알파 다양성, 브레이-커티스 베타 다양성은 환자와 건강한 대조군 사이에 뚜렷한 차이를 보이지 않았다.",
+  "context_ko": [
+   "거의 모든 대변 시료에서 후벽균(Firmicutes)과 의간균(Bacteroidetes)이 우세했고, 방선균(Actinobacteria)과 프로테오박테리아(Proteobacteria)가 그 뒤를 이었다(표 S1, 그림 1A). 두 문(門), 의간균과 방선균은 MDD 환자와 건강한 대조군 사이에 유의하게 달랐다(그림 1B). 속(屬) 수준에서는 전체 대변 시료에서 총 270개 속이 검출되었다.",
+   "풍부도와 섀넌 다양성 지수로 측정한 알파 다양성과 브레이-커티스 거리로 측정한 베타 다양성은 두 집단 사이에 뚜렷한 차이를 보이지 않았다(그림 S1).",
+   ""
+  ]
  },
  {
   "pair_id": "main-092",
@@ -1653,7 +2199,13 @@
   "title": "Inhibition of Parkinson’s disease–related LRRK2 by type I and type II kinase inhibitors: Activity and structures",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?"
+  "question_ko": "두 가지 주요 LRRK2 억제 약물은 LRRK2 효소의 모양을 각각 어떻게 바꾸는가?",
+  "claim_ko": "I형 LRRK2 키나아제 억제제는 키나아제 도메인을 활성 유사의 닫힌 입체구조로 안정화한다.",
+  "context_ko": [
+   "LRRK2에 선택적인 II형 억제제의 필요성은 치료 가능성에만 국한되지 않는다. 위에 나열한 최근의 LRRK2 구조 연구들은, 키나아제가 이끄는 LRRK2의 입체구조 변화가 LRRK2의 활성화와 세포 내 위치에 중심적 역할을 할 가능성이 높음을 분명히 했다.",
+   "LRRK2 키나아제 도메인을 닫힌 활성 유사 입체구조로 안정화하거나(I형 억제제) 열린 비활성 입체구조로 안정화하는(II형 억제제) 시약을 갖추면, 세포와 생체 내에서 LRRK2의 촉매 기능과 골격 기능을 나누어 분석하는 능력에 큰 영향을 줄 것이다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-093",
@@ -1671,7 +2223,13 @@
   "title": "Intraoperative Esketamine and Postpartum Depression Among Women With Cesarean Delivery",
   "year": 2025,
   "article_type": "research-article",
-  "question_ko": "제왕절개 수술 중 에스케타민을 맞은 여성과 식염수를 맞은 여성에서 6주째 산후우울증 발생 비율은 각각 얼마였는가?"
+  "question_ko": "제왕절개 수술 중 에스케타민을 맞은 여성과 식염수를 맞은 여성에서 6주째 산후우울증 발생 비율은 각각 얼마였는가?",
+  "claim_ko": "6주째 비율은 에스케타민군에서 10.4%(여성 16명), 대조군에서 19.5%(여성 30명)였다.",
+  "context_ko": [
+   "",
+   "6주째 산후우울증(PPD) 선별검사 양성 발생률은 대조군에 비해 에스케타민군에서 유의하게 낮았다(10.4% [16명] 대 19.5% [30명]; RR 0.53; 95% CI 0.30-0.93; P = .02).",
+   "그러나 에스케타민의 이 이점은 산후 1주에는 관찰되지 않았다(15.6% [24명] 대 24.0% [37명]; RR 0.64; 95% CI 0.40-1.03; P = .06). 두 군 사이의 EPDS[산후우울 설문] 점수도 PPD 발생률과 비슷한 양상을 보여, 6주째 중앙값(IQR) 점수가 대조군보다 에스케타민군에서 유의하게 낮았다(5 [2-7] 대 6 [3-9]; MD −1; 95% CI −2~0; P = .02)(표 2)."
+  ]
  },
  {
   "pair_id": "main-094",
@@ -1689,7 +2247,13 @@
   "title": "Brain-derived neurotrophic factor serum levels following ketamine and esketamine intervention for treatment-resistant depression: secondary analysis from a randomized trial",
   "year": 2023,
   "article_type": "research-article",
-  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?"
+  "question_ko": "치료 저항성 우울증 환자가 케타민이나 에스케타민 주사를 맞은 뒤 혈액의 뇌유래신경영양인자(BDNF) 수치가 달라졌는가?",
+  "claim_ko": "주입 후 평가 시점에서 혈청 BDNF 수준의 유의한 변화는 없었다.",
+  "context_ko": [
+   "",
+   "주입 후 평가 시점에서 BDNF 수준의 유의한 변화는 없었고, 케타민과 에스케타민을 비교했을 때 BDNF 수준의 차이도 없었다.",
+   "두 약물은 비슷한 치료 효과를 보였다. BDNF 수준과 치료 반응 또는 우울 증상의 중증도 사이에는 관련이 없었다."
+  ]
  },
  {
   "pair_id": "main-095",
@@ -1707,7 +2271,13 @@
   "title": "Brain Derived Neurotrophic Factor and Cognitive Dysfunction in the Schizophrenia-Bipolar Spectrum: A Systematic Review and Meta-Analysis",
   "year": 2022,
   "article_type": "systematic-review",
-  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?"
+  "question_ko": "조현병의 사고력·기억력 문제와 관련이 있다고 보고된 혈액 검사 수치에는 무엇이 있는가?",
+  "claim_ko": "더 낮은 BDNF 수준은 더 나쁜 지연 기억과 상관이 있다고 보고되었지만, 기저 BDNF 수준이 더 높은 환자에서만 그러했다. 이 문단은 관련성의 강도를 제시하지 않는다.",
+  "context_ko": [
+   "마찬가지로 Wu 등은 약을 복용한 적 없는 첫 삽화 정신증(FEP) 조현병 환자 354명을 대상으로 12주간의 유연 용량 전향적 관찰 시험을 수행했다. 목적은 리스페리돈 치료가 혈청 BDNF 수준과 RBANS로 측정한 인지 기능에 미치는 영향을 평가하는 것이었다. 결과에 따르면, 기저 시점에 환자는 대조군 152명에 비해 인지 기능이 더 나쁘고 혈청 BDNF 수준이 더 낮은 것으로 나타났다. 치료에 대한 반응으로 기억, 지연 기억, RBANS 총점이 유의하게 개선되었고 BDNF 수준도 약간 증가한 것으로 나타났다. 흥미롭게도 환자를 기저 BDNF가 낮은 군과 높은 군으로 나누었을 때, 항정신병 약물에 대한 반응이 서로 달랐다. 리스페리돈 치료 후 저BDNF 군은 혈장 수준이 증가한 반면, 고BDNF 군은 감소했다.",
+   "추가로, 낮은 BDNF 수준과 지연 기억 사이의 상관도 발견되었지만, 기저 BDNF 수준이 높았던 환자에서만 그러했다.",
+   ""
+  ]
  },
  {
   "pair_id": "main-096",
@@ -1725,7 +2295,13 @@
   "title": "Microglial activation and tau burden predict cognitive decline in Alzheimer’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?"
+  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?",
+  "claim_ko": "18F-AV-1451 PET로 측정한 기저 타우 병리와 11C-PK11195 PET로 측정한 신경염증은, 증상이 있는 알츠하이머병 병리를 가진 환자의 이후 인지 저하와 관련이 있었다.",
+  "context_ko": [
+   "타우 병리, 신경염증, 신경퇴행은 알츠하이머병의 핵심 측면이다. 이 특징들이 단독으로 또는 함께 인지 저하를 예측하는지 이해하는 것은, 새로운 예후 척도와 임상시험을 위한 더 나은 환자 분류를 개발하는 데 매우 중요하다. 여기서 우리는 생체 내 타우 병리(18F-AV-1451 PET로 측정), 신경염증(11C-PK11195 PET로 측정), 뇌 위축(구조적 MRI에서 도출)의 기저 평가가 알츠하이머병 병리가 있는 환자의 종단적 인지 변화를 어떻게 예측하는지 연구했다. 환자 26명(임상적으로 유력한 알츠하이머 치매 n = 12, 아밀로이드 양성 경도인지장애 n = 14)과 건강한 대조군 29명이 18F-AV-1451 PET, 11C-PK11195 PET, 구조적 MRI로 기저 평가를 받았다. 이후 3년 동안 매년 개정판 애든브룩 인지 검사로 인지를 조사했다. 알츠하이머병 병리에 특징적으로 영향을 받는 측두-두정 영역 15곳에서 국소 회백질 부피와 18F-AV-1451 및 11C-PK11195의 국소 결합을 얻었다. 각 영상 방식에 따로 주성분 분석을 적용해 병리의 주요 공간 분포를 확인했다. 전체 표본의 종단적 인지 점수에 잠재 성장 곡선 모형을 적용해 각 참가자의 연간 저하 속도를 추정했다. 우리는 개인별 인지 저하 추정 속도를 신경영상 성분에 회귀시키고, 단일 영상 방식 예측 변수를 쓴 단변량 예측 모형과 여러 영상 방식을 쓴 예측 모형을 조사하여 여러 신경영상 지표의 독립적 및 결합된 예후 가치를 확인했다. 주성분 분석에서 회백질 위축은 단일 성분이 확인되었고, 각 PET 리간드는 두 성분이 발견되었다. 하나는 앞쪽 측두엽에, 다른 하나는 뒤쪽 측두-두정 영역에 비중이 있었다. 전체 표본에서 단일 영상 방식 모형들은 인지 저하 속도와 각 영상 방식의 첫 번째 성분 사이에 유의한 상관을 나타냈다. 환자에서는 단계적 후진 제거와 베이즈 모형 선택 모두에서, 18F-AV-1451의 두 성분과 11C-PK11195의 첫 번째(즉 앞쪽 측두) 성분을 포함하는 최적 예측 모형이 나타났다. 그러나 MRI에서 도출한 위축 성분과 인구학적 변수는 인지 저하의 최적 예측 모형에서 제외되었다.",
+   "우리는 측두-두정 타우 병리와 앞쪽 측두 신경염증이, 증상이 있는 알츠하이머병 병리를 가진 환자의 인지 저하를 예측한다고 결론짓는다.",
+   "이는 알츠하이머병의 인지 저하 예측에서 PET 바이오마커가 MRI 뇌 위축 측정값과 인구학적 자료를 넘어서는 추가 가치를 가짐을 나타낸다. 우리의 결과는 또한 알츠하이머병에 대한 질병 조절 치료에서 타우와 신경염증을 표적으로 하는 전략을 뒷받침한다."
+  ]
  },
  {
   "pair_id": "main-097",
@@ -1743,7 +2319,13 @@
   "title": "Microglial activation and tau burden predict cognitive decline in Alzheimer’s disease",
   "year": 2020,
   "article_type": "research-article",
-  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?"
+  "question_ko": "알츠하이머병에서 처음에 찍은 어떤 뇌 영상 지표가 나중의 인지 저하를 예측하는가?",
+  "claim_ko": "결합 모델에서 뒤쪽 측두-두정 영역의 더 높은 타우 병리와 앞쪽 측두 구조의 증가한 신경염증은 인지 저하와 관련이 있었다.",
+  "context_ko": [
+   "이 연구는 알츠하이머병 환자의 종단적 인지 저하를 예측하는 데 있어 타우 병리(18F-AV-1451 PET), 신경염증(11C-PK11195 PET), 뇌 위축(구조적 MRI)에 대한 신경영상 바이오마커의 독립적 및 결합된 가치를 보여 준다. 측두-두정 영역의 타우 병리, 신경염증, 위축의 기저 지표는 MCI부터 알츠하이머 치매까지의 중증도 범위에 걸쳐 각각 개별적으로 인지 저하를 예측했다.",
+   "그러나 다변량 모형에서 인지 저하는 뒤쪽 측두-두정 영역의 더 높은 기저 타우 병리와 앞쪽 측두 구조의 증가한 신경염증하고만 관련이 있었다.",
+   "베이즈 분석은 타우 병리와 신경염증의 PET 지표를 넘어서는 MRI 위축의 예측 가치에 반하는 증거를 확인했다."
+  ]
  },
  {
   "pair_id": "main-098",
@@ -1761,7 +2343,13 @@
   "title": "Pathways to schizophrenia: Divergent effects of childhood trauma and polygenic risk on cognition and subcortical dynamics",
   "year": 2026,
   "article_type": "research-article",
-  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?"
+  "question_ko": "물려받은 유전적 위험과 어린 시절의 어려움은 각각 조현병 위험, 사고 능력, 뇌 기능 차이와 어떤 관련이 있는가?",
+  "claim_ko": "조현병 환자에서 아동기 외상은 더 나쁜 전반적 인지 수행, 그리고 처리 속도, 작업 기억, 언어 이해, 실행 기능을 포함한 과제의 더 낮은 수행과 관련이 있었다.",
+  "context_ko": [
+   "",
+   "조현병 환자에서 우리는 아동기 외상과 인지 기능 사이에 유의한 음의 상관을 관찰했다. 더 높은 CTQ 총점은 인지 주성분(PC)의 더 낮은 점수, 그리고 처리 속도, 작업 기억, 언어 이해, 실행 기능을 포함한 여러 특정 인지 과제의 더 나쁜 수행과 관련이 있었다.",
+   "이 결과는 생애 초기 역경이 정신증이 있는 사람의 인지 결과에 해로운 영향을 준다고 시사한 이전 연구들과 일치한다. CTQ 하위 척도 중에서는 정서적 방임, 신체적 방임, 성적 학대가 인지 기능과 유의한 관련을 보여, 이러한 특정 유형의 외상이 신경인지 발달에 특히 해로울 수 있음을 강조한다. 이 양상은 조현병에서 관찰되는 인지 결손이 질환 자체에만 기인하는 것이 아니라 초기 환경 위험 노출의 영향도 받을 수 있다는 생각을 강화한다. 우리의 결과는 생애 초기 역경의 장기적인 신경발달적·인지적 영향을 강조하는 조현병의 신경 소인-스트레스 모델과 맞는다."
+  ]
  },
  {
   "pair_id": "main-099",
@@ -1779,7 +2367,13 @@
   "title": "Physical activity in preclinical Alzheimer disease: current evidence and implications for multimodal longitudinal research",
   "year": 2026,
   "article_type": "review-article",
-  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?"
+  "question_ko": "몸을 많이 움직이면 치매 위험이 낮아진다는 연구 결과는 무엇이고, 그 결론을 어느 정도까지 믿을 수 있는가?",
+  "claim_ko": "치매와 관련된 변화가 진단 전에 활동을 줄일 수 있으므로 역인과가 확신을 제한한다. 28년간의 한 코호트에서는 중년기 활동이 이후의 치매와 관련이 없었다.",
+  "context_ko": [
+   "역인과[병이 먼저 활동을 줄이는 것]는 끈질긴 문제이다.",
+   "28년간의 화이트홀 II 코호트에서, 중년기 신체 활동(PA)은 이후의 치매와 관련이 없었던 반면, 활동은 진단 전 몇 해 동안 감소했다.",
+   "따라서 노년기의 낮은 활동은 노출 요인일 수도, 질병의 초기 결과일 수도, 둘 다일 수도 있다. 원인, 예후, 진단에 관한 질문은 서로 다른 시간 기준점과 분석이 필요하다. 매주 150~300분의 중강도 활동 또는 75~150분의 고강도 활동이라는 세계보건기구(WHO) 목표는 공중보건 권고이지, AD에 특화된 기준이 아니다."
+  ]
  },
  {
   "pair_id": "main-100",
@@ -1797,6 +2391,12 @@
   "title": "Effects of physical exercise programs on cognitive function in Parkinson’s disease patients: A systematic review of randomized controlled trials of the last 10 years",
   "year": 2018,
   "article_type": "research-article",
-  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?"
+  "question_ko": "운동이나 가상현실 훈련은 파킨슨병에서 움직임뿐 아니라 생각 능력과 기분 문제에도 도움이 되는가?",
+  "claim_ko": "한 체계적 문헌고찰은 주 2~3회의 중강도 유산소 운동이 경증에서 중등도 파킨슨병이 있는 사람의 실행 기능에 유망한 효과를 냈다고 보고하지만, 인용한 증거에는 소규모 예비 사례 연구도 포함된다.",
+  "context_ko": [
+   "",
+   "유산소 운동은 특히 PD의 실행 기능에 영향을 줄 수 있다. 주 2~3회 수행한 중강도 유산소 운동은 PD의 경증에서 중등도 단계에서 실행 기능에 유망한 효과를 냈다.",
+   "소규모 예비 사례 연구들은 20~40분씩 주 3회, 8주간 수행한 유산소 운동이 PD 환자 세 명의 실행 기능, 언어 유창성, 작업 기억을 개선했음을 보였다. 한 명은 인지 수행이 높았고(66세), 두 명은 인지 결손이 있었다(61~72세)."
+  ]
  }
 ]

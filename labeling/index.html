@@ -12,14 +12,15 @@ header,main,details.rule{max-width:1240px;margin:auto;padding-inline:20px}
 header{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;padding-block:16px 10px}
 h1{font-size:22px;margin:0}#count{color:var(--soft)}#save{margin-inline-start:auto;font-size:14px;color:var(--soft)}#save.bad{color:var(--red);font-weight:700}
 #dots{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;max-width:1240px;margin:auto;padding-inline:20px}
-#dots button{height:44px;border:0;background:none;padding:18px 0;cursor:pointer}#dots i{display:block;height:8px;background:var(--line)}
+#dots button{height:24px;border:0;background:none;padding:8px 0;cursor:pointer}#dots i{display:block;height:8px;background:var(--line)}
 #dots .done i{background:var(--blue)}#dots [aria-current=true] i{height:14px;margin-top:-3px;outline:2px solid var(--ink)}
 .pair{display:grid;grid-template-columns:5fr 7fr;margin-top:4px;border:1px solid var(--line)}
 .pair section{padding:20px 24px}.claim{background:var(--claim);color:#fff}
 h2{font-size:14px;font-weight:500;margin:0 0 8px;opacity:.85}
-.en{font:19px/1.55 "Source Serif 4",Georgia,serif;margin:0;word-break:normal}.src .en{font-size:17.5px}
+.main{font-size:18px;line-height:1.7;margin:0}.claim .main{font-weight:500}
+.en{font:16px/1.55 "Source Serif 4",Georgia,serif;margin:4px 0 0;word-break:normal}.orig{margin-top:14px;font-size:14px}.orig summary{font-weight:500}
 mark{background:var(--mark);color:inherit;padding:2px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.ko{margin:12px 0 0;font-size:15.5px;opacity:.92}.meta{font-size:14px;color:var(--soft);margin:14px 0 0}.meta a{color:var(--blue)}
+.meta{font-size:14px;color:var(--soft);margin:14px 0 0}.meta a{color:var(--blue)}
 .q{margin:14px 0 0;font-size:14px;opacity:.85}
 button{font:inherit;color:inherit}
 .link{background:none;border:0;padding:10px 0;color:var(--blue);text-decoration:underline;cursor:pointer;min-height:44px}
@@ -43,15 +44,15 @@ details.rule{padding-block:14px 50px;border-top:1px solid var(--line)}summary{cu
 <header><h1>근거 문장 채점</h1><span id="count"></span><span id="save" role="status">불러오는 중</span></header>
 <div id="dots"></div>
 <main><p id="msg" role="status"></p><div id="work" hidden>
-<div class="pair"><section class="claim"><h2>에이전트의 주장</h2><p class="en" id="claim" lang="en"></p><p class="ko" id="claim_ko"></p><p class="q" id="question"></p></section>
-<section class="src"><h2>인용한 논문 문단 (형광펜이 인용 문장)</h2><p class="en" id="quote" lang="en"></p><button class="link" id="more"></button><p class="ko" id="quote_ko"></p><p class="meta" id="meta"></p></section></div>
+<div class="pair"><section class="claim"><h2>에이전트의 주장</h2><p class="main" id="claim_ko"></p><details class="orig"><summary>영어 원문</summary><p class="en" id="claim" lang="en"></p></details><p class="q" id="question"></p></section>
+<section class="src"><h2>인용한 논문 문단 (형광펜이 인용 문장)</h2><p class="main" id="quote_ko"></p><button class="link" id="more"></button><details class="orig"><summary>영어 원문</summary><p class="en" id="quote" lang="en"></p></details><p class="meta" id="meta"></p></section></div>
 <p class="ask">이 논문 내용만 읽고 주장을 확인할 수 있나요?</p><div class="opts" id="opts"></div>
 <p class="ask">과장이 있으면 표시하세요</p><div class="flags" id="flags"></div>
 <textarea id="note" rows="2" aria-label="메모" placeholder="애매했던 점이나 이유 (선택)"></textarea>
 <nav><button id="prev">이전</button><button id="next">다음</button><button id="copy">결과 복사</button></nav></div></main>
 <details class="rule"><summary>채점 기준 자세히</summary><ul>
 <li>아는 지식이 아니라 화면에 보이는 문단만 근거로 삼습니다. 주장이 실제로 맞는지, 질문에 충분히 답했는지는 따지지 않습니다.</li>
-<li>판정은 영어 원문을 기준으로 합니다. 한국어는 Claude가 붙인 참고 번역입니다.</li>
+<li>판정은 한국어 번역문을 읽고 합니다. 번역은 Claude가 했고, 대괄호 [ ] 안은 원문에 없는 낱말 풀이입니다. 번역이 이상하면 영어 원문을 펼쳐 보거나 메모에 적어 주세요.</li>
 <li>주장에 있는 대상, 수치, 조건 중 하나라도 문단에 없거나 다르면 "일부만"입니다. 문단에 있는 내용이 주장에 빠진 것은 괜찮습니다. 빠진 조건 때문에 뜻이 달라질 때만 "일부만"입니다.</li>
 <li>문단에 직접 없고 짐작해야 하는 말이 주장에 있으면 "일부만"입니다.</li>
 <li>같은 용어만 나오고 주장의 핵심이 문단에 없으면 "확인 안 됨"입니다.</li>
@@ -87,21 +88,24 @@ function controls(){const v=cur(),over=v.causal_overclaim||v.species_overreach;
  const n=done();$("count").textContent=`${at+1}번째 / ${pairs.length}쌍, ${n}쌍 채점함`;
  $("prev").disabled=at===0;
  $("next").textContent=n===pairs.length?"모두 끝남":v.support?"다음":"건너뛰기"}
-function quote(){const p=pairs[at],t=p.quote_context,[a,b]=p.quote_span,near=280,el=$("quote");
+function part(el,t,[a,b]){const near=280;
  let s=full?0:Math.max(0,a-near),e=full?t.length:Math.min(t.length,b+near);
  if(s>0)s=t.indexOf(" ",s)+1;if(e<t.length)e=t.lastIndexOf(" ",e);
  if(s>a)s=a;if(e<b)e=b;
  const m=document.createElement("mark");m.textContent=t.slice(a,b);
  el.replaceChildren((s>0?"… ":"")+t.slice(s,a),m,t.slice(b,e)+(e<t.length?" …":""));
- $("more").hidden=t.length<=b-a+2*near&&!(s>0||e<t.length)&&!full;$("more").textContent=full?"짧게 보기":"문단 전체 보기"}
-function show(i){at=Math.max(0,Math.min(pairs.length-1,i));full=false;store.set("at",at);const p=pairs[at];
- $("claim").textContent=p.claim;$("claim_ko").textContent=p.claim_ko??"";$("quote_ko").textContent=p.quote_ko?"인용 문장 번역: "+p.quote_ko:"";
+ return s>0||e<t.length}
+function quote(){const p=pairs[at],[pre,q,post]=p.context_ko,a=pre?pre.length+1:0;
+ const ko=part($("quote_ko"),[pre,q,post].filter(Boolean).join(" "),[a,a+q.length]),en=part($("quote"),p.quote_context,p.quote_span);
+ $("more").hidden=!(ko||en||full);$("more").textContent=full?"짧게 보기":"문단 전체 보기"}
+function show(i){at=Math.max(0,Math.min(pairs.length-1,i));full=false;store.set("at",{first:pairs[0].pair_id,i:at});const p=pairs[at];
+ $("claim").textContent=p.claim;$("claim_ko").textContent=p.claim_ko;
  $("question").textContent="참고(채점과 무관), 에이전트가 받은 질문: "+(p.question_ko??p.question);quote();
  const a=document.createElement("a");a.href="https://pmc.ncbi.nlm.nih.gov/articles/"+encodeURIComponent(p.pmcid)+"/";a.target="_blank";a.rel="noopener";a.textContent=p.title;
  $("meta").replaceChildren(a,` (${p.year}, ${({"review-article":"리뷰 논문","research-article":"연구 논문"})[p.article_type]??p.article_type}, ${p.section})`);
  $("note").value=cur().note;controls()}
 function move(i){show(i);scrollTo({top:0})}
-function next(){if(done()===pairs.length){$("msg").textContent=`${pairs.length}쌍을 모두 채점했습니다. 스레드에 "연습 채점 끝"이라고 알려 주세요.`;scrollTo({top:0});return}
+function next(){if(done()===pairs.length){$("msg").textContent=`${pairs.length}쌍을 모두 채점했습니다. 스레드에 "채점 끝"이라고 알려 주세요.`;scrollTo({top:0});return}
  if(at<pairs.length-1)move(at+1);else move(pairs.findIndex(p=>!labels[p.pair_id]?.support))}
 const btn=([k,t,d],f)=>{const b=document.createElement("button"),h=document.createElement("b"),s=document.createElement("span");b.type="button";h.textContent=t;s.textContent=d;b.append(h,s);b.onclick=()=>f(k);return b};
 const pick=k=>change({support:cur().support===k?null:k}),flag=k=>change({[k]:!cur()[k]});
@@ -121,5 +125,5 @@ async function connect(){const timer=setTimeout(()=>{loaded=true;status()},10000
 fetch("pairs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{pairs=d;
  $("dots").style.gridTemplateColumns=`repeat(${Math.min(pairs.length,25)},minmax(0,1fr))`;
  $("dots").append(...pairs.map((p,i)=>{const b=document.createElement("button");b.setAttribute("aria-label",`${i+1}번째 쌍`);b.append(document.createElement("i"));b.onclick=()=>move(i);return b}));
- $("work").hidden=false;show(store.get("at",0));connect()}).catch(()=>{$("msg").textContent="채점할 쌍을 불러오지 못했습니다. 새로고침해 주세요."});
+ $("work").hidden=false;const last=store.get("at",0);show(last.first===pairs[0].pair_id?last.i:0);connect()}).catch(()=>{$("msg").textContent="채점할 쌍을 불러오지 못했습니다. 새로고침해 주세요."});
 }</script></body></html>
