@@ -84,6 +84,8 @@ def main(argv=None) -> None:
         if out.exists():
             raise SystemExit(f"{out}가 이미 있습니다. 채점한 쌍이 바뀌지 않게 덮어쓰지 않습니다.")
         rows = pairs.sample(RUNS, store.connect(DB), a.split, a.per_agent, a.seed, a.name)
+        ko = {q["question_id"]: q["question_ko"] for q in _questions(a.split)}
+        rows = [{**r, "question_ko": ko[r["question_id"]]} for r in rows]
         out.parent.mkdir(parents=True)
         out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), "utf-8")
         blind = json.dumps(pairs.for_labeler(rows), ensure_ascii=False, indent=1)

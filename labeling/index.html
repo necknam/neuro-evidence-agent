@@ -93,7 +93,7 @@ function quote(){const p=pairs[at],t=p.quote_context,[a,b]=p.quote_span,near=280
  $("more").hidden=t.length<=b-a+2*near&&!(s>0||e<t.length)&&!full;$("more").textContent=full?"짧게 보기":"문단 전체 보기"}
 function show(i){at=Math.max(0,Math.min(pairs.length-1,i));full=false;store.set("at",at);const p=pairs[at];
  $("claim").textContent=p.claim;$("claim_ko").textContent=p.claim_ko??"";$("quote_ko").textContent=p.quote_ko?"인용 문장 번역: "+p.quote_ko:"";
- $("question").textContent="질문: "+p.question;quote();
+ $("question").textContent="에이전트가 받은 질문: "+(p.question_ko??p.question);quote();
  const a=document.createElement("a");a.href="https://pmc.ncbi.nlm.nih.gov/articles/"+encodeURIComponent(p.pmcid)+"/";a.target="_blank";a.rel="noopener";a.textContent=p.title;
  $("meta").replaceChildren(a,` (${p.year}, ${({"review-article":"리뷰 논문","research-article":"연구 논문"})[p.article_type]??p.article_type}, ${p.section})`);
  $("note").value=cur().note;controls()}
