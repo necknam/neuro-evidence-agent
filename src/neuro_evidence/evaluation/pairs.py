@@ -32,13 +32,17 @@ def span(text: str, quote: str) -> tuple[int, int]:
     return where[start], where[start + len(needle) - 1] + 1
 
 
+def found_claims(runs_dir: Path, split: str, agent: str) -> list[dict]:
+    return [{"run_id": r["run_id"], "question_id": q, "question": r["question"], "claim_index": i, **c}
+            for q, r in latest_runs(runs_dir, split, agent).items()
+            for i, c in enumerate(r["output"]["claims"]) if c["quote_position"] is not None]
+
+
 def sample(runs_dir: Path, db, split: str, per_agent: int, seed: int, prefix: str) -> list[dict]:
     """방식마다 per_agent쌍. 질문이 고르게 들어가고, 같은 문장은 다른 문장이 없을 때만 다시 뽑는다."""
     rng, out = random.Random(seed), []
     for agent in ("B", "C"):
-        pool = [{"run_id": r["run_id"], "question_id": q, "question": r["question"], "claim_index": i, **c}
-                for q, r in latest_runs(runs_dir, split, agent).items()
-                for i, c in enumerate(r["output"]["claims"]) if c["quote_position"] is not None]
+        pool = found_claims(runs_dir, split, agent)
         if len(pool) < per_agent:
             raise SystemExit(f"{agent}에서 원문이 확인된 쌍이 {len(pool)}개라 {per_agent}개를 뽑을 수 없습니다.")
         rng.shuffle(pool)
@@ -50,8 +54,19 @@ def sample(runs_dir: Path, db, split: str, per_agent: int, seed: int, prefix: st
             used[c["pmcid"], c["quote"]] += 1
             out.append(c)
     rng.shuffle(out)
+    return build(out, db, prefix)
+
+
+def every(runs_dir: Path, db, split: str, seed: int, prefix: str) -> list[dict]:
+    """B, C, C+의 원문이 확인된 주장 전부. AI만 채점한다."""
+    out = [c for agent in ("B", "C", "C+") for c in found_claims(runs_dir, split, agent)]
+    random.Random(seed).shuffle(out)
+    return build(out, db, prefix)
+
+
+def build(claims: list[dict], db, prefix: str) -> list[dict]:
     pairs = []
-    for n, c in enumerate(out, 1):
+    for n, c in enumerate(claims, 1):
         p = db.execute("SELECT section, text, title, year, article_type FROM passages JOIN papers USING(pmcid) "
                        "WHERE pmcid=? AND position=?", (c["pmcid"], c["quote_position"])).fetchone()
         start, end = span(p["text"], c["quote"])

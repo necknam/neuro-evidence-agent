@@ -1,3 +1,2 @@
 # AI 채점. 답을 만든 모델과 다른 회사의 모델을 쓴다.
 model = "claude-sonnet-5-6"
-guideline = "docs/labeling_guideline.md"

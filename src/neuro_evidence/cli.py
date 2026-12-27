@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .agents import closed_book, multi, single
 from .corpus import build, quotes, store
-from .evaluation import agreement, judge, pairs, searches
+from .evaluation import agreement, answers, judge, pairs, searches
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
 
@@ -14,6 +14,7 @@ CORPUS = Path("data/corpus")
 DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
 LABELS = Path("data/labels")
+PAIR_GUIDE, ANSWER_GUIDE = Path("docs/labeling_guideline.md"), Path("docs/answer_guideline.md")
 AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run, "C+": multi.run_plus}
 
 
@@ -32,6 +33,41 @@ def _questions(split: str) -> list[dict]:
 
 def _labels(path: Path) -> list[dict]:
     return [json.loads(x) for x in path.read_text("utf-8").splitlines()]
+
+
+def _write(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), "utf-8")
+
+
+def evaluate(split: str, model: str) -> None:
+    db, d = store.connect(DB), LABELS / f"{split}_all"
+    if not (d / "answers.jsonl").exists():  # 채점 대상은 처음 한 번만 정한다
+        evidence = Path(f"data/questions/{split}_evidence.jsonl")
+        _write(d / "answers.jsonl", answers.items(RUNS, db, split, _labels(evidence), 0))
+        _write(d / "pairs.jsonl", pairs.every(RUNS, db, split, 0, "claim"))
+    items, claims = _labels(d / "answers.jsonl"), _labels(d / "pairs.jsonl")
+    judge.run(items, d / "answers_ai.jsonl", "item_id", ANSWER_GUIDE.read_text("utf-8") + judge.ANSWER_TASK, model,
+              judge.answer_prompt, judge.check_answer)
+    judge.run(claims, d / "pairs_ai.jsonl", "pair_id", PAIR_GUIDE.read_text("utf-8") + judge.PAIR_TASK, model,
+              judge.pair_prompt, judge.check_pair)
+    grade = {g["item_id"]: {k: g[k] for k in ("coverage", "contradicts", "overclaims", "withholds")}
+             for g in _labels(d / "answers_ai.jsonl")}
+    support = {g["pair_id"]: g["support"] for g in _labels(d / "pairs_ai.jsonl")}
+    by_run: dict[str, list] = {}
+    for c in claims:
+        by_run.setdefault(c["run_id"], []).append(support[c["pair_id"]])
+    table = answers.per_question(RUNS, split, _questions(split), {x["run_id"]: grade[x["item_id"]] for x in items}, by_run)
+    result = {"model": model, "agents": {a: answers.summary(list(t.values())) for a, t in table.items()},
+              "differences": {f"{new} - {old}, {m}": answers.difference(table, new, old, m)
+                              for new, old, ms in (("B", "A", ["coverage"]), ("C", "B", ["coverage", "claims_supported"]),
+                                                   ("C+", "C", ["coverage", "claims_supported"]))
+                              for m in ms}}
+    for k in ("quotes_found", "claims_supported"):  # A는 인용을 하지 않는다
+        result["agents"]["A"][k] = None
+    text = json.dumps(result, ensure_ascii=False, indent=1)
+    (d / "result.json").write_text(text + "\n", "utf-8")
+    print(text)
 
 
 def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS) -> dict:
@@ -71,11 +107,15 @@ def main(argv=None) -> None:
     t.add_argument("--seed", type=int, required=True)
     for cmd, text in (("judge", "뽑은 쌍을 Claude CLI로 채점"), ("agree", "사람과 AI 채점 비교")):
         sub.add_parser(cmd, help=text).add_argument("name")
+    e = sub.add_parser("evaluate", help="답과 주장 전체를 Claude CLI로 채점하고 방식별로 비교")
+    e.add_argument("--split", choices=["dev", "test"], default="test")
     d = sub.add_parser("searches", help="검색이 질문 주제에서 벗어난 정도")
     d.add_argument("--split", choices=["dev", "test"], default="dev")
     sub.add_parser("cost", help="지금까지 쓴 비용")
     a = p.parse_args(argv)
     cfg = tomllib.loads(Path("configs/default.toml").read_text("utf-8"))
+
+    judge_model = tomllib.loads(Path("configs/judge.toml").read_text("utf-8"))["model"]
 
     if a.cmd == "select":
         build.select(Path("configs/corpus.toml"), MANIFEST, XML)
@@ -94,8 +134,7 @@ def main(argv=None) -> None:
         rows = pairs.sample(RUNS, store.connect(DB), a.split, a.per_agent, a.seed, a.name)
         ko = {q["question_id"]: q["question_ko"] for q in _questions(a.split)}
         rows = [{**r, "question_ko": ko[r["question_id"]]} for r in rows]
-        out.parent.mkdir(parents=True)
-        out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), "utf-8")
+        _write(out, rows)
         blind = json.dumps(pairs.for_labeler(rows), ensure_ascii=False, indent=1)
         (out.parent / "screen.json").write_text(blind + "\n", "utf-8")
         print(f"{len(rows)}쌍: {out}")
@@ -103,9 +142,10 @@ def main(argv=None) -> None:
         human = LABELS / a.name / "human.jsonl"
         if not human.exists():
             raise SystemExit(f"{human}가 없습니다. 사람 채점을 먼저 저장해야 AI 채점을 볼 수 있습니다.")
-        j = tomllib.loads(Path("configs/judge.toml").read_text("utf-8"))
-        judge.run(_labels(LABELS / a.name / "pairs.jsonl"), LABELS / a.name / "ai.jsonl",
-                  Path(j["guideline"]).read_text("utf-8"), j["model"])
+        judge.run(_labels(LABELS / a.name / "pairs.jsonl"), LABELS / a.name / "ai.jsonl", "pair_id",
+                  PAIR_GUIDE.read_text("utf-8") + judge.PAIR_TASK, judge_model, judge.pair_prompt, judge.check_pair)
+    elif a.cmd == "evaluate":
+        evaluate(a.split, judge_model)
     elif a.cmd == "agree":
         d = LABELS / a.name
         human, ai = ({r["pair_id"]: r["support"] for r in _labels(d / f)} for f in ("human.jsonl", "ai.jsonl"))
