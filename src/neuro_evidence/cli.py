@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .agents import closed_book, multi, single
 from .corpus import build, quotes, store
-from .evaluation import pairs, searches
+from .evaluation import agreement, judge, pairs, searches
 from .llm.client import LLM, BadOutput, BudgetExceeded, Ledger
 from .tracing.recorder import Recorder
 
@@ -28,6 +28,10 @@ def _load_env(path=Path(".env")) -> None:
 def _questions(split: str) -> list[dict]:
     lines = Path(f"data/questions/{split}.jsonl").read_text("utf-8").splitlines()
     return [json.loads(x) for x in lines if x.strip()]
+
+
+def _labels(path: Path) -> list[dict]:
+    return [json.loads(x) for x in path.read_text("utf-8").splitlines()]
 
 
 def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS) -> dict:
@@ -65,6 +69,8 @@ def main(argv=None) -> None:
     t.add_argument("--split", choices=["dev", "test"], default="dev")
     t.add_argument("--per-agent", type=int, required=True)
     t.add_argument("--seed", type=int, required=True)
+    for cmd, text in (("judge", "뽑은 쌍을 Claude CLI로 채점"), ("agree", "사람과 AI 채점 비교")):
+        sub.add_parser(cmd, help=text).add_argument("name")
     d = sub.add_parser("searches", help="검색이 질문 주제에서 벗어난 정도")
     d.add_argument("--split", choices=["dev", "test"], default="dev")
     sub.add_parser("cost", help="지금까지 쓴 비용")
@@ -93,6 +99,18 @@ def main(argv=None) -> None:
         blind = json.dumps(pairs.for_labeler(rows), ensure_ascii=False, indent=1)
         (out.parent / "screen.json").write_text(blind + "\n", "utf-8")
         print(f"{len(rows)}쌍: {out}")
+    elif a.cmd == "judge":
+        human = LABELS / a.name / "human.jsonl"
+        if not human.exists():
+            raise SystemExit(f"{human}가 없습니다. 사람 채점을 먼저 저장해야 AI 채점을 볼 수 있습니다.")
+        j = tomllib.loads(Path("configs/judge.toml").read_text("utf-8"))
+        judge.run(_labels(LABELS / a.name / "pairs.jsonl"), LABELS / a.name / "ai.jsonl",
+                  Path(j["guideline"]).read_text("utf-8"), j["model"])
+    elif a.cmd == "agree":
+        d = LABELS / a.name
+        human, ai = ({r["pair_id"]: r["support"] for r in _labels(d / f)} for f in ("human.jsonl", "ai.jsonl"))
+        question = {p["pair_id"]: p["question_id"] for p in _labels(d / "pairs.jsonl")}
+        print(json.dumps(agreement.compare(human, ai, question), ensure_ascii=False, indent=1))
     elif a.cmd == "searches":
         terms = Path(f"data/questions/{a.split}_terms.json")
         terms = json.loads(terms.read_text("utf-8")) if terms.exists() else {}

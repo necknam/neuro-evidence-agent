@@ -25,6 +25,8 @@ nea search "plasma p-tau217 amyloid PET"
 nea run A --limit 1      # 개발용 질문 하나 실행
 nea cost
 nea pairs practice --per-agent 10 --seed 20261227   # 사람이 채점할 쌍 뽑기
+nea judge practice       # 사람 채점을 저장한 뒤 Claude CLI로 채점(로그인된 claude 필요)
+nea agree practice       # 사람과 AI 채점의 일치도
 pytest
 ```
 
@@ -38,6 +40,7 @@ pytest
 - **모든 실행을 남깁니다.** `runs/`에 모델 이름, 프롬프트, 원본 출력, 토큰, 시간을 저장합니다.
 - **채점 기준은 [v1.0](docs/labeling_guideline.md)으로 고정했습니다.**
 - **사람 채점은 방식을 가리고 합니다.** 채점 화면(`labeling/index.html`)에 넣는 `screen.json`에는 실행 번호가 없습니다. 판정은 영어 원문으로 하고, 한국어는 Claude가 붙인 참고 번역입니다.
+- **시험용 질문 30개는 구현하지 않은 AI가 만들고 검사했습니다.** 근거 논문과 문장이 자료에 있는지 확인했지만, 사람이 하나씩 검토하지는 않았습니다.
 - 시험용 질문은 모든 방식을 고정한 뒤에만 엽니다.
 
 ## 데이터
