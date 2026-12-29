@@ -1,0 +1,98 @@
+{
+ "model": "claude-sonnet-5-6",
+ "agents": {
+  "A": {
+   "questions": 30,
+   "failed": 0,
+   "coverage": 0.25925925925925924,
+   "contradicts": 3,
+   "overclaims": 0,
+   "withheld_unanswerable": "1/3",
+   "withheld_answerable": "9/27",
+   "claims": 66,
+   "quotes_found": null,
+   "claims_supported": null,
+   "seconds": 59.1,
+   "usd": 0.0052
+  },
+  "B": {
+   "questions": 30,
+   "failed": 0,
+   "coverage": 0.6481481481481481,
+   "contradicts": 2,
+   "overclaims": 0,
+   "withheld_unanswerable": "3/3",
+   "withheld_answerable": "5/27",
+   "claims": 66,
+   "quotes_found": 0.9242424242424242,
+   "claims_supported": 0.7727272727272727,
+   "seconds": 173.9,
+   "usd": 0.0478
+  },
+  "C": {
+   "questions": 30,
+   "failed": 0,
+   "coverage": 0.5370370370370371,
+   "contradicts": 0,
+   "overclaims": 0,
+   "withheld_unanswerable": "3/3",
+   "withheld_answerable": "8/27",
+   "claims": 53,
+   "quotes_found": 0.9811320754716981,
+   "claims_supported": 0.8113207547169812,
+   "seconds": 474.3,
+   "usd": 0.1005
+  },
+  "C+": {
+   "questions": 30,
+   "failed": 0,
+   "coverage": 0.5925925925925926,
+   "contradicts": 1,
+   "overclaims": 0,
+   "withheld_unanswerable": "3/3",
+   "withheld_answerable": "8/27",
+   "claims": 56,
+   "quotes_found": 0.9821428571428571,
+   "claims_supported": 0.7857142857142857,
+   "seconds": 528.1,
+   "usd": 0.1048
+  }
+ },
+ "differences": {
+  "B - A, coverage": {
+   "diff": 0.3888888888888889,
+   "ci95": [
+    0.2222222222222222,
+    0.5555555555555556
+   ]
+  },
+  "C - B, coverage": {
+   "diff": -0.11111111111111105,
+   "ci95": [
+    -0.2692307692307692,
+    0.034482758620689724
+   ]
+  },
+  "C - B, claims_supported": {
+   "diff": 0.03859348198970847,
+   "ci95": [
+    -0.11669829222011385,
+    0.16714150047483378
+   ]
+  },
+  "C+ - C, coverage": {
+   "diff": 0.05555555555555547,
+   "ci95": [
+    -0.10714285714285715,
+    0.23214285714285715
+   ]
+  },
+  "C+ - C, claims_supported": {
+   "diff": -0.025606469002695476,
+   "ci95": [
+    -0.17272727272727273,
+    0.12745098039215685
+   ]
+  }
+ }
+}
