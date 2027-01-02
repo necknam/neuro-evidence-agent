@@ -7,15 +7,15 @@ from pathlib import Path
 from ..corpus.quotes import normalize
 
 
-def latest_runs(runs_dir: Path, split: str, agent: str) -> dict[str, dict]:
-    """질문마다 가장 최근 실행. 그 실행이 실패했으면 이전 성공으로 되돌아가지 않고 뺀다."""
+def latest_runs(runs_dir: Path, split: str, agent: str, *, failed: bool = False) -> dict[str, dict]:
+    """질문마다 가장 최근 실행. 그 실행이 실패했으면 이전 성공으로 되돌아가지 않고 뺀다(failed면 남긴다)."""
     out = {}
     for path in sorted(runs_dir.glob("2*.jsonl")):
         events = [json.loads(x) for x in path.read_text("utf-8").splitlines()]
         head, last = events[0], events[-1]
         if head["agent"] == agent and head["split"] == split:
             out[head["question_id"]] = {**head, "output": last["output"] if last["event"] == "final" else None}
-    return {q: r for q, r in out.items() if r["output"]}
+    return {q: r for q, r in out.items() if failed or r["output"]}
 
 
 def span(text: str, quote: str) -> tuple[int, int]:

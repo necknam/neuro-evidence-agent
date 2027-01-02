@@ -35,12 +35,17 @@ def _events(runs_dir: Path, run_id: str) -> list[dict]:
 
 
 def per_question(runs_dir: Path, split: str, questions: list[dict], graded: dict, supports: dict) -> dict:
-    """방식 → 질문 → 값. graded: run_id → 답 채점. supports: run_id → 주장 판정 목록. 실패한 실행은 None."""
+    """방식 → 질문 → 값. graded: run_id → 답 채점. supports: run_id → 주장 판정 목록. 실패한 실행은 None.
+
+    비용 한도에 걸려 아예 실행하지 않은 질문은 표에서 뺀다. 실패로 세지 않는다.
+    """
     table = {}
     for agent in PLAN[split][0]:
         runs = latest_runs(runs_dir, split, agent)
-        table[agent] = {}
+        table[agent], tried = {}, latest_runs(runs_dir, split, agent, failed=True)
         for q in questions:
+            if q["question_id"] not in tried:
+                continue
             r = runs.get(q["question_id"])
             if r is None:
                 table[agent][q["question_id"]] = None
@@ -72,8 +77,8 @@ def summary(rows: list[dict | None]) -> dict:
 
 
 def difference(table: dict, new: str, old: str, metric: str, *, draws: int = 5000, seed: int = 0) -> dict:
-    """같은 질문끼리 짝지어 new - old. 질문을 다시 뽑아 95% 구간을 낸다."""
-    ids, rng = sorted(table[new]), random.Random(seed)
+    """두 방식 모두 실행한 질문끼리 짝지어 new - old. 질문을 다시 뽑아 95% 구간을 낸다."""
+    ids, rng = sorted(table[new].keys() & table[old].keys()), random.Random(seed)
 
     def value(sampled):
         a, b = (summary([table[x][q] for q in sampled])[metric] for x in (new, old))

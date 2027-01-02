@@ -37,3 +37,15 @@ def test_failed_latest_run_is_not_replaced_by_an_older_one(tmp_path):
     _run(tmp_path, "20260101T000000", "C", "dev-001", [])
     _run(tmp_path, "20260102T000000", "C", "dev-001", [], event="failed")
     assert pairs.latest_runs(tmp_path, "dev", "C") == {}
+
+
+def test_failed_counts_but_never_run_is_left_out(tmp_path):
+    from neuro_evidence.evaluation import answers
+    good = {"answerable": True, "coverage": "all", "contradicts": False, "overclaims": False, "withholds": False,
+            "claims": 0, "quotes_found": 0, "supported": 0, "seconds": 1, "usd": 0}
+    table = {"new": {"q1": good, "q2": good}, "old": {"q1": None, "q2": good, "q3": None}}  # q3는 new가 실행 안 함
+    assert answers.difference(table, "new", "old", "coverage", draws=20)["diff"] == 0.5
+    (tmp_path / "2.jsonl").write_text('{"agent": "B", "split": "s", "question_id": "q1"}\n{"event": "llm"}\n'.replace(
+        '"split"', '"event": "start", "split"'), "utf-8")
+    from neuro_evidence.evaluation.pairs import latest_runs
+    assert latest_runs(tmp_path, "s", "B") == {} and "q1" in latest_runs(tmp_path, "s", "B", failed=True)
