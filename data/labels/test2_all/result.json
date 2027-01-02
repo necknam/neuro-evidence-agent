@@ -1,0 +1,175 @@
+{
+ "model": "claude-sonnet-5-6",
+ "agents": {
+  "B": {
+   "questions": 50,
+   "failed": 1,
+   "coverage": 0.7222222222222222,
+   "contradicts": 1,
+   "overclaims": 0,
+   "withheld_unanswerable": "5/5",
+   "withheld_answerable": "4/44",
+   "claims": 122,
+   "quotes_found": 0.9836065573770492,
+   "claims_supported": 0.7868852459016393,
+   "seconds": 285.5,
+   "usd": 0.0956
+  },
+  "B-rerank": {
+   "questions": 50,
+   "failed": 0,
+   "coverage": 0.6777777777777778,
+   "contradicts": 1,
+   "overclaims": 0,
+   "withheld_unanswerable": "5/5",
+   "withheld_answerable": "4/45",
+   "claims": 134,
+   "quotes_found": 0.9701492537313433,
+   "claims_supported": 0.7835820895522388,
+   "seconds": 794.1,
+   "usd": 0.1009
+  },
+  "C+": {
+   "questions": 50,
+   "failed": 1,
+   "coverage": 0.5555555555555556,
+   "contradicts": 2,
+   "overclaims": 0,
+   "withheld_unanswerable": "4/5",
+   "withheld_answerable": "11/44",
+   "claims": 97,
+   "quotes_found": 0.9381443298969072,
+   "claims_supported": 0.7525773195876289,
+   "seconds": 819.6,
+   "usd": 0.182
+  },
+  "C-keep": {
+   "questions": 50,
+   "failed": 0,
+   "coverage": 0.5666666666666667,
+   "contradicts": 1,
+   "overclaims": 0,
+   "withheld_unanswerable": "4/5",
+   "withheld_answerable": "7/45",
+   "claims": 113,
+   "quotes_found": 0.9380530973451328,
+   "claims_supported": 0.8053097345132744,
+   "seconds": 887.9,
+   "usd": 0.1968
+  },
+  "C-rerank": {
+   "questions": 40,
+   "failed": 1,
+   "coverage": 0.5555555555555556,
+   "contradicts": 0,
+   "overclaims": 0,
+   "withheld_unanswerable": "2/4",
+   "withheld_answerable": "8/35",
+   "claims": 78,
+   "quotes_found": 0.9487179487179487,
+   "claims_supported": 0.7948717948717948,
+   "seconds": 6266.6,
+   "usd": 0.1716
+  },
+  "C-both": {
+   "questions": 50,
+   "failed": 0,
+   "coverage": 0.6111111111111112,
+   "contradicts": 0,
+   "overclaims": 0,
+   "withheld_unanswerable": "4/5",
+   "withheld_answerable": "7/45",
+   "claims": 116,
+   "quotes_found": 0.9396551724137931,
+   "claims_supported": 0.8017241379310345,
+   "seconds": 1771.4,
+   "usd": 0.2217
+  }
+ },
+ "differences": {
+  "C-both - B-rerank, coverage": {
+   "diff": -0.06666666666666665,
+   "ci95": [
+    -0.15853658536585358,
+    0.021739130434782594
+   ]
+  },
+  "C-both - B-rerank, claims_supported": {
+   "diff": 0.018142048378795628,
+   "ci95": [
+    -0.08358208955223889,
+    0.1225320090941725
+   ]
+  },
+  "C-keep - C+, coverage": {
+   "diff": 0.011111111111111072,
+   "ci95": [
+    -0.09782608695652173,
+    0.125
+   ]
+  },
+  "C-keep - C+, claims_supported": {
+   "diff": 0.05273241492564551,
+   "ci95": [
+    -0.07201800450112528,
+    0.18181818181818177
+   ]
+  },
+  "C-rerank - C+, coverage": {
+   "diff": -0.0015873015873015817,
+   "ci95": [
+    -0.16176470588235292,
+    0.15729166666666666
+   ]
+  },
+  "C-rerank - C+, claims_supported": {
+   "diff": -0.00775978407557365,
+   "ci95": [
+    -0.1316049382716049,
+    0.1281859070464767
+   ]
+  },
+  "C-both - C+, coverage": {
+   "diff": 0.05555555555555558,
+   "ci95": [
+    -0.05555555555555558,
+    0.173469387755102
+   ]
+  },
+  "C-both - C+, claims_supported": {
+   "diff": 0.04914681834340562,
+   "ci95": [
+    -0.07516483516483519,
+    0.17500000000000004
+   ]
+  },
+  "B-rerank - B, coverage": {
+   "diff": -0.0444444444444444,
+   "ci95": [
+    -0.13333333333333341,
+    0.0357142857142857
+   ]
+  },
+  "B-rerank - B, claims_supported": {
+   "diff": -0.0033031563494004823,
+   "ci95": [
+    -0.1002874834144184,
+    0.10053981106612686
+   ]
+  },
+  "C+ - B, coverage": {
+   "diff": -0.16666666666666663,
+   "ci95": [
+    -0.2906976744186046,
+    -0.05102040816326536
+   ]
+  },
+  "C+ - B, claims_supported": {
+   "diff": -0.03430792631401047,
+   "ci95": [
+    -0.16743782533256213,
+    0.09920929083271557
+   ]
+  }
+ }
+}
