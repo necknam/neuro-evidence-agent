@@ -5,7 +5,13 @@ from pathlib import Path
 
 from .pairs import latest_runs
 
-AGENTS = ("A", "B", "C", "C+")
+ALL = ["coverage", "claims_supported"]
+# 질문 묶음마다 비교한 방식과, 결과를 보기 전에 정한 비교(새것, 옛것, 지표)
+PLAN = {
+    "test": (("A", "B", "C", "C+"), (("B", "A", ["coverage"]), ("C", "B", ALL), ("C+", "C", ALL))),
+    "test2": (("B", "B-rerank", "C+", "C-keep", "C-rerank", "C-both"),
+              (("C-both", "B-rerank", ALL), ("C-keep", "C+", ALL), ("C-rerank", "C+", ALL), ("C-both", "C+", ALL),
+               ("B-rerank", "B", ALL), ("C+", "B", ALL)))}
 SCORE = {"all": 1.0, "some": 0.5, "none": 0.0}
 
 
@@ -19,7 +25,7 @@ def items(runs_dir: Path, db, split: str, evidence: list[dict], seed: int) -> li
             refs.setdefault(e["question_id"], []).append({"quote": e["quote"], "passage": text})
     out = [{"run_id": r["run_id"], "question_id": q, "question": r["question"], "answer": r["output"]["answer"],
             "references": refs.get(q, [])}
-           for agent in AGENTS for q, r in latest_runs(runs_dir, split, agent).items()]
+           for agent in PLAN[split][0] for q, r in latest_runs(runs_dir, split, agent).items()]
     random.Random(seed).shuffle(out)
     return [{"item_id": f"answer-{n:03d}", **x} for n, x in enumerate(out, 1)]
 
@@ -31,7 +37,7 @@ def _events(runs_dir: Path, run_id: str) -> list[dict]:
 def per_question(runs_dir: Path, split: str, questions: list[dict], graded: dict, supports: dict) -> dict:
     """방식 → 질문 → 값. graded: run_id → 답 채점. supports: run_id → 주장 판정 목록. 실패한 실행은 None."""
     table = {}
-    for agent in AGENTS:
+    for agent in PLAN[split][0]:
         runs = latest_runs(runs_dir, split, agent)
         table[agent] = {}
         for q in questions:

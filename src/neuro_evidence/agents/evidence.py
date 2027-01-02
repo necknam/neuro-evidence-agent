@@ -3,12 +3,13 @@ from ..corpus import store
 
 
 class Evidence:
-    def __init__(self, db, rec, limits: dict):
-        self.db, self.rec, self.limits = db, rec, limits
+    def __init__(self, db, rec, limits: dict, search=store.search):
+        self.db, self.rec, self.limits, self.find = db, rec, limits, search
+        self.about = getattr(search, "about", "keyword search. Set query to a few specific English keywords.")
         self.seen: set[tuple[str, int]] = set()
 
     def search(self, query: str) -> str:
-        hits = store.search(self.db, query, self.limits["search_results"])
+        hits = self.find(self.db, query, self.limits["search_results"])
         return self._show("search", {"query": query}, hits, "No passages found. Try other words.")
 
     def read(self, pmcid: str, position: int) -> str:

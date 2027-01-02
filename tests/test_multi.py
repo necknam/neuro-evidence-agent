@@ -77,3 +77,29 @@ def test_c_plus_gives_the_main_question_to_every_search(tmp_path, db):  # noqa: 
     assert all(Q["question"] not in t for t in outs["C"])
     assert len(outs["C+"]) == 3 and all(Q["question"] in t for t in outs["C+"])
     assert "s1" in outs["C+"][0] and "is it causal?" in outs["C+"][2]
+
+
+def test_keep_revised_keeps_the_softened_claim(tmp_path, db):  # noqa: F811
+    soft = "In older adults, short sleep was associated with amyloid."
+    reviews = [{**review(0, "drop"), "corrected_claim": None},
+               {**review(1, "revise", "is it causal?"), "corrected_claim": soft}]
+    fake = roles([reviews, []], [0])
+    out = run_one("C-keep", Q, cfg(subquestion_steps=1), fake, db, tmp_path)
+    assert [c["claim"] for c in out["claims"]] == [soft] and out["claims"][0]["quote_position"] == 0
+    assert fake.steps.count("act") == 3  # 남기면서도 다시 찾아본다
+
+
+def test_rerank_is_used_by_every_search(tmp_path, db):  # noqa: F811
+    import numpy as np
+
+    from neuro_evidence.corpus.rerank import Rerank
+    find = Rerank(db, lambda texts: np.ones((len(texts), 1)), lambda q, texts: [-len(t) for t in texts])
+    hits = find(db, "sleep amyloid", 3)
+    assert hits and {"pmcid", "position", "section", "text", "title", "year", "article_type"} <= set(hits[0])
+    fake = roles([[review(0, "keep"), review(1, "keep")]], [0])
+    calls = []
+    def spy(*a):  # noqa: E306
+        calls.append(a[1])
+        return find(*a)
+    run_one("C-rerank", Q, cfg(subquestion_steps=1), fake, db, tmp_path, search=spy)
+    assert len(calls) == 2

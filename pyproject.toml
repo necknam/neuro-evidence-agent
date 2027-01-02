@@ -11,6 +11,7 @@ dependencies = ["lxml>=5", "openai>=2", "langgraph>=1"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+rerank = ["sentence-transformers>=5"]
 
 [project.scripts]
 nea = "neuro_evidence.cli:main"

@@ -1,11 +1,13 @@
 """방식 C: 계획 → 검색 → 검증 → 비판 → 보고. 비판이 고치라고 하면 검색으로 한 번만 돌아간다.
 
 방식 C+는 하나만 다르다. 검색 담당이 작은 질문과 함께 원래 질문도 받는다.
+keep_revised는 "고쳐라"를 받은 주장을 버리지 않고, 비판 담당이 인용에 맞게 낮춘 표현으로 남긴다.
 """
 from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
+from ..corpus import store
 from .answer import CITATION_RULES, COMMON_RULES
 from .evidence import Evidence
 from .single import gather
@@ -27,6 +29,9 @@ CLAIMS_SCHEMA = _obj(claims=_list(_obj(claim=TEXT, pmcid=TEXT, quote=TEXT)))
 REVIEW_SCHEMA = _obj(reviews=_list(_obj(
     id=NUMBER, verdict={"type": "string", "enum": ["keep", "revise", "drop"]}, reason=TEXT,
     follow_up={"type": ["string", "null"]})))
+KEEP_SCHEMA = _obj(reviews=_list(_obj(
+    id=NUMBER, verdict={"type": "string", "enum": ["keep", "revise", "drop"]}, reason=TEXT,
+    follow_up={"type": ["string", "null"]}, corrected_claim={"type": ["string", "null"]})))
 REPORT_SCHEMA = _obj(status={"type": "string", "enum": ["answered", "insufficient_evidence"]},
                      answer=TEXT, claim_ids=_list(NUMBER))
 
@@ -42,6 +47,9 @@ CRITIC = """You review claims written by someone else. Judge each claim only aga
   animal or cell results to humans. Set follow_up to a question whose answer would settle it.
 - drop: the quote does not support the claim, or the claim is off topic or a duplicate.
 Return one review per claim id. Set follow_up to null unless the verdict is revise."""
+KEEP = CRITIC + """
+When the verdict is revise, also set corrected_claim to the same claim reworded so that its quote fully supports
+it, for example by naming the animal model or saying "was associated with". Otherwise set it to null."""
 REPORT = COMMON_RULES + f"""
 - Use only the reviewed claims below. List the ids you used in claim_ids, at most {MAX_CLAIMS}.
 - With "insufficient_evidence", return no claim_ids."""
@@ -62,7 +70,8 @@ def _numbered(claims: list[dict]) -> str:
                        for i, c in enumerate(claims))
 
 
-def build(llm, db, *, main_question_in_search: bool = False):
+def build(llm, db, *, main_question_in_search: bool = False, keep_revised: bool = False,
+          find=store.search):
     limits = llm.cfg["limits"]
 
     def over() -> bool:
@@ -74,7 +83,7 @@ def build(llm, db, *, main_question_in_search: bool = False):
 
     def search(s: State) -> State:
         about = f"\nIt is one part of this main question: {s['question']}" if main_question_in_search else ""
-        logs = [gather(llm, Evidence(db, llm.rec, limits), q + about, limits["subquestion_steps"])
+        logs = [gather(llm, Evidence(db, llm.rec, limits, find), q + about, limits["subquestion_steps"])
                 for q in s["todo"] if not over()]
         return {"passages": "\n\n---\n\n".join(logs), "todo": []}
 
@@ -89,10 +98,15 @@ def build(llm, db, *, main_question_in_search: bool = False):
             llm.rec.log("skipped", step="critic", reason="question_tokens")
             return {"kept": s["kept"] + s["pending"], "pending": []}
         user = f"Question: {s['question']}\n\n{_numbered(s['pending'])}"
-        reviews = {r["id"]: r for r in llm.json("critic", CRITIC, user, REVIEW_SCHEMA)["reviews"]}
+        prompt, schema = (KEEP, KEEP_SCHEMA) if keep_revised else (CRITIC, REVIEW_SCHEMA)
+        reviews = {r["id"]: r for r in llm.json("critic", prompt, user, schema)["reviews"]}
         verdicts = [(c, reviews.get(i, {"verdict": "drop"})) for i, c in enumerate(s["pending"])]
         todo = [r["follow_up"] for _, r in verdicts if r["verdict"] == "revise" and r["follow_up"]]
-        return {"kept": s["kept"] + [c for c, r in verdicts if r["verdict"] == "keep"], "pending": [],
+        kept = [c for c, r in verdicts if r["verdict"] == "keep"]
+        if keep_revised:
+            kept += [{**c, "claim": r["corrected_claim"]} for c, r in verdicts
+                     if r["verdict"] == "revise" and r["corrected_claim"]]
+        return {"kept": s["kept"] + kept, "pending": [],
                 "todo": [] if s["revised"] else todo[:2], "revised": True}
 
     def next_step(s: State) -> str:
@@ -120,5 +134,6 @@ def run(llm, db, question: str) -> dict:
     return build(llm, db).invoke({"question": question})["output"]
 
 
-def run_plus(llm, db, question: str) -> dict:
-    return build(llm, db, main_question_in_search=True).invoke({"question": question})["output"]
+def run_plus(llm, db, question: str, search=store.search, keep_revised: bool = False) -> dict:
+    graph = build(llm, db, main_question_in_search=True, keep_revised=keep_revised, find=search)
+    return graph.invoke({"question": question})["output"]

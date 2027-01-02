@@ -57,9 +57,9 @@ def sample(runs_dir: Path, db, split: str, per_agent: int, seed: int, prefix: st
     return build(out, db, prefix)
 
 
-def every(runs_dir: Path, db, split: str, seed: int, prefix: str) -> list[dict]:
-    """B, C, C+의 원문이 확인된 주장 전부. AI만 채점한다."""
-    out = [c for agent in ("B", "C", "C+") for c in found_claims(runs_dir, split, agent)]
+def every(runs_dir: Path, db, split: str, agents, seed: int, prefix: str) -> list[dict]:
+    """방식마다 원문이 확인된 주장 전부. AI만 채점한다."""
+    out = [c for agent in agents for c in found_claims(runs_dir, split, agent)]
     random.Random(seed).shuffle(out)
     return build(out, db, prefix)
 

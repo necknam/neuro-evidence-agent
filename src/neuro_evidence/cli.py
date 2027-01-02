@@ -2,6 +2,7 @@ import argparse
 import json
 import os
 import tomllib
+from functools import partial
 from pathlib import Path
 
 from .agents import closed_book, multi, single
@@ -15,7 +16,9 @@ DB, MANIFEST, XML = CORPUS / "papers.db", CORPUS / "papers.csv", CORPUS / "xml"
 RUNS = Path("runs")
 LABELS = Path("data/labels")
 PAIR_GUIDE, ANSWER_GUIDE = Path("docs/labeling_guideline.md"), Path("docs/answer_guideline.md")
-AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run, "C+": multi.run_plus}
+AGENTS = {"A": closed_book.run, "B": single.run, "C": multi.run, "C+": multi.run_plus,
+          "C-keep": partial(multi.run_plus, keep_revised=True)}
+RERANKED = {"B-rerank": single.run, "C-rerank": multi.run_plus, "C-both": AGENTS["C-keep"]}
 
 
 def _load_env(path=Path(".env")) -> None:
@@ -45,7 +48,7 @@ def evaluate(split: str, model: str) -> None:
     if not (d / "answers.jsonl").exists():  # 채점 대상은 처음 한 번만 정한다
         evidence = Path(f"data/questions/{split}_evidence.jsonl")
         _write(d / "answers.jsonl", answers.items(RUNS, db, split, _labels(evidence), 0))
-        _write(d / "pairs.jsonl", pairs.every(RUNS, db, split, 0, "claim"))
+        _write(d / "pairs.jsonl", pairs.every(RUNS, db, split, answers.PLAN[split][0], 0, "claim"))
     items, claims = _labels(d / "answers.jsonl"), _labels(d / "pairs.jsonl")
     judge.run(items, d / "answers_ai.jsonl", "item_id", ANSWER_GUIDE.read_text("utf-8") + judge.ANSWER_TASK, model,
               judge.answer_prompt, judge.check_answer)
@@ -60,23 +63,21 @@ def evaluate(split: str, model: str) -> None:
     table = answers.per_question(RUNS, split, _questions(split), {x["run_id"]: grade[x["item_id"]] for x in items}, by_run)
     result = {"model": model, "agents": {a: answers.summary(list(t.values())) for a, t in table.items()},
               "differences": {f"{new} - {old}, {m}": answers.difference(table, new, old, m)
-                              for new, old, ms in (("B", "A", ["coverage"]), ("C", "B", ["coverage", "claims_supported"]),
-                                                   ("C+", "C", ["coverage", "claims_supported"]))
-                              for m in ms}}
-    for k in ("quotes_found", "claims_supported"):  # A는 인용을 하지 않는다
-        result["agents"]["A"][k] = None
+                              for new, old, ms in answers.PLAN[split][1] for m in ms}}
+    if "A" in result["agents"]:  # A는 인용을 하지 않는다
+        result["agents"]["A"].update(quotes_found=None, claims_supported=None)
     text = json.dumps(result, ensure_ascii=False, indent=1)
     (d / "result.json").write_text(text + "\n", "utf-8")
     print(text)
 
 
-def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS) -> dict:
+def run_one(agent: str, q: dict, cfg: dict, client, db, runs_dir: Path = RUNS, search=None) -> dict:
     rec = Recorder(runs_dir, agent=agent, question_id=q["question_id"], split=q["split"],
                    question=q["question"], config=cfg,
                    corpus=store.fingerprint(db) if db is not None else None)
     llm = LLM(client, cfg, Ledger(runs_dir / "ledger.jsonl", cfg["price"], cfg["budget"]["max_usd"]), rec)
     try:
-        out = AGENTS[agent](llm, db, q["question"])
+        out = RERANKED[agent](llm, db, q["question"], search=search) if search else AGENTS[agent](llm, db, q["question"])
     except (BadOutput, BudgetExceeded) as e:
         rec.log("failed", kind=type(e).__name__, message=str(e), tokens=llm.tokens)
         if isinstance(e, BudgetExceeded):
@@ -97,20 +98,20 @@ def main(argv=None) -> None:
     s = sub.add_parser("search", help="문단 검색")
     s.add_argument("query")
     r = sub.add_parser("run", help="질문 묶음 실행")
-    r.add_argument("agent", choices=AGENTS)
-    r.add_argument("--split", choices=["dev", "test"], default="dev")
+    r.add_argument("agent", choices=[*AGENTS, *RERANKED])
+    r.add_argument("--split", choices=["dev", "test", "test2"], default="dev")
     r.add_argument("--limit", type=int)
     t = sub.add_parser("pairs", help="채점할 주장과 인용 문장 뽑기")
     t.add_argument("name", help="쌍 이름 앞부분이자 파일 이름. 예: practice")
-    t.add_argument("--split", choices=["dev", "test"], default="dev")
+    t.add_argument("--split", choices=["dev", "test", "test2"], default="dev")
     t.add_argument("--per-agent", type=int, required=True)
     t.add_argument("--seed", type=int, required=True)
     for cmd, text in (("judge", "뽑은 쌍을 Claude CLI로 채점"), ("agree", "사람과 AI 채점 비교")):
         sub.add_parser(cmd, help=text).add_argument("name")
     e = sub.add_parser("evaluate", help="답과 주장 전체를 Claude CLI로 채점하고 방식별로 비교")
-    e.add_argument("--split", choices=["dev", "test"], default="test")
+    e.add_argument("--split", choices=["dev", "test", "test2"], default="test")
     d = sub.add_parser("searches", help="검색이 질문 주제에서 벗어난 정도")
-    d.add_argument("--split", choices=["dev", "test"], default="dev")
+    d.add_argument("--split", choices=["dev", "test", "test2"], default="dev")
     sub.add_parser("cost", help="지금까지 쓴 비용")
     a = p.parse_args(argv)
     cfg = tomllib.loads(Path("configs/default.toml").read_text("utf-8"))
@@ -165,6 +166,10 @@ def main(argv=None) -> None:
             raise SystemExit("papers.db가 없습니다. 먼저 nea build를 실행해 주세요.")
         db = store.connect(DB)
         client = OpenAI()
+        find = None
+        if a.agent in RERANKED:
+            from .corpus.rerank import Rerank, models
+            find = Rerank(db, *models())
         for q in _questions(a.split)[:a.limit]:
-            out = run_one(a.agent, q, cfg, client, db)
+            out = run_one(a.agent, q, cfg, client, db, search=find)
             print(q["question_id"], out.get("failed") or out["status"], out["run_id"])
