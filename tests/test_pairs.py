@@ -49,3 +49,10 @@ def test_failed_counts_but_never_run_is_left_out(tmp_path):
         '"split"', '"event": "start", "split"'), "utf-8")
     from neuro_evidence.evaluation.pairs import latest_runs
     assert latest_runs(tmp_path, "s", "B") == {} and "q1" in latest_runs(tmp_path, "s", "B", failed=True)
+
+
+def test_run_stopped_by_budget_is_not_a_failure(tmp_path):
+    from neuro_evidence.evaluation.pairs import latest_runs
+    (tmp_path / "2.jsonl").write_text('{"event": "start", "agent": "B", "split": "s", "question_id": "q1"}\n'
+                                      '{"event": "failed", "kind": "BudgetExceeded"}\n', "utf-8")
+    assert latest_runs(tmp_path, "s", "B", failed=True) == {}

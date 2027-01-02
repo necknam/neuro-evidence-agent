@@ -8,11 +8,14 @@ from ..corpus.quotes import normalize
 
 
 def latest_runs(runs_dir: Path, split: str, agent: str, *, failed: bool = False) -> dict[str, dict]:
-    """질문마다 가장 최근 실행. 그 실행이 실패했으면 이전 성공으로 되돌아가지 않고 뺀다(failed면 남긴다)."""
+    """질문마다 가장 최근 실행. 그 실행이 실패했으면 이전 성공으로 되돌아가지 않고 뺀다(failed면 남긴다).
+    비용 한도로 끊긴 실행은 방식의 실패가 아니므로 실행하지 않은 것으로 본다."""
     out = {}
     for path in sorted(runs_dir.glob("2*.jsonl")):
         events = [json.loads(x) for x in path.read_text("utf-8").splitlines()]
         head, last = events[0], events[-1]
+        if last.get("kind") == "BudgetExceeded":
+            continue
         if head["agent"] == agent and head["split"] == split:
             out[head["question_id"]] = {**head, "output": last["output"] if last["event"] == "final" else None}
     return {q: r for q, r in out.items() if failed or r["output"]}
