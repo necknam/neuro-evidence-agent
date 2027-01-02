@@ -39,7 +39,9 @@ def pair_prompt(pair: dict) -> str:
 def answer_prompt(item: dict) -> str:
     refs = "\n\n".join(f"Reference {i}\nEvidence sentence: {r['quote']}\nIts passage: {r['passage']}"
                        for i, r in enumerate(item["references"], 1))
-    return f"Question:\n{item['question']}\n\nAnswer:\n{item['answer']}\n\n{refs or 'No reference passages (coverage must be null).'}"
+    if refs:
+        refs = f"Pre-selected reference passages (chosen by the graders, not part of the answer):\n\n{refs}"
+    return f"Question:\n{item['question']}\n\nAnswer:\n{item['answer']}\n\n---\n\n{refs or 'No reference passages (coverage must be null).'}"
 
 
 def check_pair(pair: dict, out: dict) -> None:
